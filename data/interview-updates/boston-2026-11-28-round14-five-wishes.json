@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "classification": "research",
+  "project": "Culture Passport",
+  "roundId": "boston-jbf-2026-five-2026-11-28-14",
+  "area": "Greater Boston",
+  "recordedOn": "2026-11-28",
+  "attendanceConvention": "Wishlist = not visited, wants to go",
+  "answers": [
+    {
+      "candidateId": "candidate-boston-la-padrona",
+      "name": "La Padrona",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonattendance_by_wishlist_convention",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "La Padrona Boston: Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "awardType": "jbf_semifinalist",
+          "category": "Best Chef: Northeast",
+          "result": "semifinalist",
+          "recipient": "Amarilys Colón, La Padrona, Boston, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "relationship": "Chef Amarilys Colón was a semifinalist while at La Padrona. Not a restaurant-level JBF award or proof of visit."
+        }
+      ],
+      "notes": "Individual chef/beverage professional recognition, not an award to the venue or evidence of attendance."
+    },
+    {
+      "candidateId": "candidate-boston-lenox-sophia",
+      "name": "Lenox Sophia",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonattendance_by_wishlist_convention",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "Lenox Sophia: Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "awardType": "jbf_semifinalist",
+          "category": "Best Chef: Northeast",
+          "result": "semifinalist",
+          "recipient": "Shi Mei, Lenox Sophia, Boston, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "relationship": "Chef Shi Mei individually recognized, not a venue-level prize and not proof of attendance."
+        }
+      ],
+      "notes": "Individual chef/beverage professional recognition, not an award to the venue or evidence of attendance."
+    },
+    {
+      "candidateId": "candidate-quincy-le-madeline",
+      "name": "Lê Madeline",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonattendance_by_wishlist_convention",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "Lê Madeline: Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "awardType": "jbf_semifinalist",
+          "category": "Best Chef: Northeast",
+          "result": "semifinalist",
+          "recipient": "Peter Nguyen, Lê Madeline, Quincy, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "relationship": "Chef Peter Nguyen individually recognized while at the named restaurant, not a venue-level prize or visit."
+        }
+      ],
+      "notes": "Individual chef/beverage professional recognition, not an award to the venue or evidence of attendance."
+    },
+    {
+      "candidateId": "candidate-boston-zurito",
+      "name": "Zurito",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonattendance_by_wishlist_convention",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "ZURiTO: Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "awardType": "jbf_semifinalist",
+          "category": "Outstanding Professional in Beverage Service",
+          "result": "semifinalist",
+          "recipient": "Nader Asgari-Tari, Zurito, Boston, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "relationship": "Wine director Nader Asgari-Tari individually recognized, not a restaurant/bar trophy or attendance proof."
+        }
+      ],
+      "notes": "Individual chef/beverage professional recognition, not an award to the venue or evidence of attendance."
+    },
+    {
+      "candidateId": "candidate-boston-koji-club",
+      "name": "The Koji Club",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonattendance_by_wishlist_convention",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "The Koji Club: Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "awardType": "jbf_semifinalist",
+          "category": "Outstanding Professional in Beverage Service",
+          "result": "semifinalist",
+          "recipient": "Alyssa Mikiko DiPasquale, The Koji Club, Boston, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "relationship": "Owner/sake professional Alyssa Mikiko DiPasquale individually recognized, not a standalone venue award or visit."
+        }
+      ],
+      "notes": "Individual chef/beverage professional recognition, not an award to the venue or evidence of attendance."
+    }
+  ],
+  "publicVisitorCandidateAdditions": [],
+  "reason": "No confirmed attendance in Round 14",
+  "nextRoundScreening": {
+    "sourceUrls": [
+      "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
+      "https://www.jamesbeard.org/stories/2025-james-beard-awards-restaurant-and-chef-nominees"
+    ],
+    "deduplication": "Compared against existing wishlist, interview, confirmed records, restaurant-award watchlist, and dining audit.",
+    "excluded": [
+      {
+        "name": "Chickadee",
+        "reason": "Closed; deferred from active-venue round",
+        "sourceUrl": "https://www.chickadeerestaurant.com/"
+      }
+    ]
+  }
+}
