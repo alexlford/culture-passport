@@ -10994,6 +10994,272 @@
       ],
       "futureVisitStatus": "want_to_visit",
       "wishlistEntryId": "want-to-visit-maui-mamas-fish-house-paia"
+    },
+    {
+      "id": "candidate-maui-merrimans-kapalua",
+      "area": "Maui, Hawaiʻi",
+      "name": "Merriman’s Kapalua",
+      "category": "dining",
+      "venueType": "restaurant",
+      "sourceUrl": "https://www.merrimanshawaii.com/kapalua/",
+      "addressHint": "1 Bay Club Place, Kapalua, HI",
+      "interviewCue": "Open-air dining on the point at Kapalua Bay.",
+      "visitStatus": "not_visited",
+      "researchStatus": "published_venue_award_verified",
+      "awardFamily": "hale_aina",
+      "recognitionYear": 2026,
+      "recognition": "HONOLULU Magazine 2026, Best Maui Restaurant, bronze.",
+      "screening": {
+        "status": "award_qualified",
+        "basis": "hale_aina",
+        "evidenceUrl": "https://www.honolulumagazine.com/hale-aina-award-winners-the-best-restaurants-in-hawaii/",
+        "sourceTier": "primary_publisher",
+        "verifiedAt": "2026-11-29"
+      },
+      "recognitions": [
+        {
+          "organization": "HONOLULU Magazine",
+          "year": 2026,
+          "awardType": "hale_aina",
+          "category": "Best Maui Restaurant",
+          "result": "bronze",
+          "recipient": "Merriman’s Kapalua",
+          "sourceUrl": "https://www.honolulumagazine.com/hale-aina-award-winners-the-best-restaurants-in-hawaii/",
+          "relationship": "Named restaurant or exact branch."
+        }
+      ],
+      "photographicEvidence": [
+        {
+          "id": "merrimans-kapalua-venue",
+          "label": "Merriman’s Kapalua venue photographs",
+          "caption": "Venue reference photographs. The location shown may reflect a later operating period.",
+          "photoSubject": "Merriman’s Kapalua",
+          "sourceUrl": "https://www.merrimanshawaii.com/kapalua/",
+          "sourceOrganization": "Merriman’s Kapalua",
+          "imageRights": "unverified",
+          "renderMode": "source_link_only"
+        }
+      ],
+      "wantsToVisit": true,
+      "futureVisitStatus": "want_to_visit",
+      "wishlistEntryId": "want-to-visit-maui-merrimans-kapalua",
+      "reviewedOn": "2026-11-29",
+      "reviewSource": "Culture Passport Maui Round 2: Merriman’s · Wishlist",
+      "reviewCertainty": "explicit_nonvisit_with_wishlist_intent",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null
+    },
+    {
+      "id": "candidate-maui-monkeypod-kitchen-kaanapali",
+      "area": "Maui, Hawaiʻi",
+      "name": "Monkeypod Kitchen Kā‘anapali",
+      "category": "dining",
+      "venueType": "restaurant",
+      "sourceUrl": "https://www.whalersvillage.com/en/events/20684/",
+      "addressHint": "2435 Kā‘anapali Parkway, Kā‘anapali, HI",
+      "interviewCue": "The Whalers Village location, with live music and the Monkeypod Mai Tai.",
+      "visitStatus": "not_visited",
+      "researchStatus": "published_venue_award_verified",
+      "awardFamily": "hale_aina",
+      "recognitionYear": 2026,
+      "recognition": "HONOLULU Magazine 2026, Best Maui Restaurant, finalist.",
+      "screening": {
+        "status": "award_qualified",
+        "basis": "hale_aina",
+        "evidenceUrl": "https://www.honolulumagazine.com/hale-aina-award-winners-the-best-restaurants-in-hawaii/",
+        "sourceTier": "primary_publisher",
+        "verifiedAt": "2026-11-29"
+      },
+      "recognitions": [
+        {
+          "organization": "HONOLULU Magazine",
+          "year": 2026,
+          "awardType": "hale_aina",
+          "category": "Best Maui Restaurant",
+          "result": "finalist",
+          "recipient": "Monkeypod Kitchen Kā‘anapali",
+          "sourceUrl": "https://www.honolulumagazine.com/hale-aina-award-winners-the-best-restaurants-in-hawaii/",
+          "relationship": "Named restaurant or exact branch."
+        }
+      ],
+      "photographicEvidence": [
+        {
+          "id": "monkeypod-kitchen-kaanapali-venue",
+          "label": "Monkeypod Kitchen Kā‘anapali venue photographs",
+          "caption": "Venue reference photographs. The location shown may reflect a later operating period.",
+          "photoSubject": "Monkeypod Kitchen Kā‘anapali",
+          "sourceUrl": "https://www.whalersvillage.com/en/events/20684/",
+          "sourceOrganization": "Monkeypod Kitchen Kā‘anapali",
+          "imageRights": "unverified",
+          "renderMode": "source_link_only"
+        }
+      ],
+      "wantsToVisit": true,
+      "futureVisitStatus": "want_to_visit",
+      "wishlistEntryId": "want-to-visit-maui-monkeypod-kitchen-kaanapali",
+      "reviewedOn": "2026-11-29",
+      "reviewSource": "Culture Passport Maui Round 2: Monkeypod · Wishlist",
+      "reviewCertainty": "explicit_nonvisit_with_wishlist_intent",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null
+    },
+    {
+      "id": "candidate-maui-aloha-mixed-plate-lahaina",
+      "area": "Maui, Hawaiʻi",
+      "name": "Aloha Mixed Plate",
+      "category": "dining",
+      "venueType": "restaurant",
+      "sourceUrl": "https://alohamixedplate.com/",
+      "addressHint": "1285 Front Street, Lahaina, HI",
+      "interviewCue": "Oceanfront Hawaiian plate lunches on Front Street.",
+      "visitStatus": "not_visited",
+      "researchStatus": "published_venue_award_verified",
+      "awardFamily": "hawaii_magazine_readers_choice",
+      "recognitionYear": 2026,
+      "recognition": "HAWAIʻI Magazine 2026, Best Plate Lunch, first place.",
+      "screening": {
+        "status": "award_qualified",
+        "basis": "hawaii_magazine_readers_choice",
+        "evidenceUrl": "https://www.hawaiimagazine.com/2026-readers-choice-awards-maui/",
+        "sourceTier": "primary_publisher",
+        "verifiedAt": "2026-11-29"
+      },
+      "recognitions": [
+        {
+          "organization": "HAWAIʻI Magazine",
+          "year": 2026,
+          "awardType": "hawaii_magazine_readers_choice",
+          "category": "Best Plate Lunch",
+          "result": "first place",
+          "recipient": "Aloha Mixed Plate",
+          "sourceUrl": "https://www.hawaiimagazine.com/2026-readers-choice-awards-maui/",
+          "relationship": "Named restaurant or exact branch."
+        }
+      ],
+      "photographicEvidence": [
+        {
+          "id": "aloha-mixed-plate-lahaina-venue",
+          "label": "Aloha Mixed Plate venue photographs",
+          "caption": "Venue reference photographs. The location shown may reflect a later operating period.",
+          "photoSubject": "Aloha Mixed Plate",
+          "sourceUrl": "https://alohamixedplate.com/",
+          "sourceOrganization": "Aloha Mixed Plate",
+          "imageRights": "unverified",
+          "renderMode": "source_link_only"
+        }
+      ],
+      "wantsToVisit": true,
+      "futureVisitStatus": "want_to_visit",
+      "wishlistEntryId": "want-to-visit-maui-aloha-mixed-plate-lahaina",
+      "reviewedOn": "2026-11-29",
+      "reviewSource": "Culture Passport Maui Round 2: Aloha Mixed Plate · Wishlist",
+      "reviewCertainty": "explicit_nonvisit_with_wishlist_intent",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null
+    },
+    {
+      "id": "candidate-maui-star-noodle-lahaina",
+      "area": "Maui, Hawaiʻi",
+      "name": "Star Noodle",
+      "category": "dining",
+      "venueType": "restaurant",
+      "sourceUrl": "https://starnoodle.com/",
+      "addressHint": "1287 Front Street, Lahaina, HI",
+      "interviewCue": "Fresh noodles and share plates. The current Front Street address differs from earlier Lahaina locations.",
+      "visitStatus": "unreviewed",
+      "researchStatus": "published_venue_award_verified",
+      "awardFamily": "hawaii_magazine_readers_choice",
+      "recognitionYear": 2026,
+      "recognition": "HAWAIʻI Magazine 2026, Best Noodle, first place.",
+      "screening": {
+        "status": "award_qualified",
+        "basis": "hawaii_magazine_readers_choice",
+        "evidenceUrl": "https://www.hawaiimagazine.com/2026-readers-choice-awards-maui/",
+        "sourceTier": "primary_publisher",
+        "verifiedAt": "2026-11-29"
+      },
+      "recognitions": [
+        {
+          "organization": "HAWAIʻI Magazine",
+          "year": 2026,
+          "awardType": "hawaii_magazine_readers_choice",
+          "category": "Best Noodle",
+          "result": "first place",
+          "recipient": "Star Noodle",
+          "sourceUrl": "https://www.hawaiimagazine.com/2026-readers-choice-awards-maui/",
+          "relationship": "Named restaurant or exact branch."
+        }
+      ],
+      "photographicEvidence": [
+        {
+          "id": "star-noodle-lahaina-venue",
+          "label": "Star Noodle venue photographs",
+          "caption": "Venue reference photographs. The location shown may reflect a later operating period.",
+          "photoSubject": "Star Noodle",
+          "sourceUrl": "https://starnoodle.com/",
+          "sourceOrganization": "Star Noodle",
+          "imageRights": "unverified",
+          "renderMode": "source_link_only"
+        }
+      ]
+    },
+    {
+      "id": "candidate-maui-haliimaile-general-store",
+      "area": "Maui, Hawaiʻi",
+      "name": "Haliʻimaile General Store",
+      "category": "dining",
+      "venueType": "restaurant",
+      "sourceUrl": "https://hgsmaui.com/",
+      "addressHint": "900 Haliʻimaile Road, Haliʻimaile, HI",
+      "interviewCue": "Upcountry restaurant in a yellow former general store.",
+      "visitStatus": "not_visited",
+      "researchStatus": "published_venue_award_verified",
+      "awardFamily": "hawaii_magazine_readers_choice",
+      "recognitionYear": 2026,
+      "recognition": "HAWAIʻI Magazine 2026, Best Farm-to-Table Restaurant, second place.",
+      "screening": {
+        "status": "award_qualified",
+        "basis": "hawaii_magazine_readers_choice",
+        "evidenceUrl": "https://www.hawaiimagazine.com/2026-readers-choice-awards-maui/",
+        "sourceTier": "primary_publisher",
+        "verifiedAt": "2026-11-29"
+      },
+      "recognitions": [
+        {
+          "organization": "HAWAIʻI Magazine",
+          "year": 2026,
+          "awardType": "hawaii_magazine_readers_choice",
+          "category": "Best Farm-to-Table Restaurant",
+          "result": "second place",
+          "recipient": "Haliʻimaile General Store",
+          "sourceUrl": "https://www.hawaiimagazine.com/2026-readers-choice-awards-maui/",
+          "relationship": "Named restaurant or exact branch."
+        }
+      ],
+      "photographicEvidence": [
+        {
+          "id": "haliimaile-general-store-venue",
+          "label": "Haliʻimaile General Store venue photographs",
+          "caption": "Venue reference photographs. The location shown may reflect a later operating period.",
+          "photoSubject": "Haliʻimaile General Store",
+          "sourceUrl": "https://hgsmaui.com/",
+          "sourceOrganization": "Haliʻimaile General Store",
+          "imageRights": "unverified",
+          "renderMode": "source_link_only"
+        }
+      ],
+      "wantsToVisit": true,
+      "futureVisitStatus": "want_to_visit",
+      "wishlistEntryId": "want-to-visit-maui-haliimaile-general-store",
+      "reviewedOn": "2026-11-29",
+      "reviewSource": "Culture Passport Maui Round 2: Wishlist",
+      "reviewCertainty": "explicit_nonvisit_with_wishlist_intent",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null
     }
   ],
   "source": {
@@ -12118,7 +12384,12 @@
         "candidate-maui-sale-pepe-lahaina",
         "candidate-maui-tiffanys-wailuku",
         "candidate-maui-mamas-fish-house-paia",
-        "candidate-maui-paia-fish-market-front-street"
+        "candidate-maui-paia-fish-market-front-street",
+        "candidate-maui-merrimans-kapalua",
+        "candidate-maui-monkeypod-kitchen-kaanapali",
+        "candidate-maui-aloha-mixed-plate-lahaina",
+        "candidate-maui-star-noodle-lahaina",
+        "candidate-maui-haliimaile-general-store"
       ]
     },
     "baltimore": {
