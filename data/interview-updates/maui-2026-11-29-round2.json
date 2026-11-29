@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "classification": "research",
+  "project": "Culture Passport",
+  "roundId": "maui-dining-five-2026-11-29-2",
+  "area": "Maui, Hawaiʻi",
+  "recordedOn": "2026-11-29",
+  "attendanceConvention": "Wishlist = not visited, wants to go",
+  "answers": [
+    {
+      "candidateId": "candidate-maui-merrimans-kapalua",
+      "name": "Merriman’s Kapalua",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonvisit_with_wishlist_intent",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "Merriman’s · Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "HONOLULU Magazine",
+          "year": 2026,
+          "awardType": "hale_aina",
+          "category": "Best Maui Restaurant",
+          "result": "bronze",
+          "recipient": "Merriman’s Kapalua",
+          "sourceUrl": "https://www.honolulumagazine.com/hale-aina-award-winners-the-best-restaurants-in-hawaii/",
+          "relationship": "Named restaurant or exact branch."
+        }
+      ]
+    },
+    {
+      "candidateId": "candidate-maui-monkeypod-kitchen-kaanapali",
+      "name": "Monkeypod Kitchen Kā‘anapali",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonvisit_with_wishlist_intent",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "Monkeypod · Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "HONOLULU Magazine",
+          "year": 2026,
+          "awardType": "hale_aina",
+          "category": "Best Maui Restaurant",
+          "result": "finalist",
+          "recipient": "Monkeypod Kitchen Kā‘anapali",
+          "sourceUrl": "https://www.honolulumagazine.com/hale-aina-award-winners-the-best-restaurants-in-hawaii/",
+          "relationship": "Named restaurant or exact branch."
+        }
+      ]
+    },
+    {
+      "candidateId": "candidate-maui-aloha-mixed-plate-lahaina",
+      "name": "Aloha Mixed Plate",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonvisit_with_wishlist_intent",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "Aloha Mixed Plate · Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "HAWAIʻI Magazine",
+          "year": 2026,
+          "awardType": "hawaii_magazine_readers_choice",
+          "category": "Best Plate Lunch",
+          "result": "first place",
+          "recipient": "Aloha Mixed Plate",
+          "sourceUrl": "https://www.hawaiimagazine.com/2026-readers-choice-awards-maui/",
+          "relationship": "Named restaurant or exact branch."
+        }
+      ]
+    },
+    {
+      "candidateId": "candidate-maui-haliimaile-general-store",
+      "name": "Haliʻimaile General Store",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonvisit_with_wishlist_intent",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "HAWAIʻI Magazine",
+          "year": 2026,
+          "awardType": "hawaii_magazine_readers_choice",
+          "category": "Best Farm-to-Table Restaurant",
+          "result": "second place",
+          "recipient": "Haliʻimaile General Store",
+          "sourceUrl": "https://www.hawaiimagazine.com/2026-readers-choice-awards-maui/",
+          "relationship": "Named restaurant or exact branch."
+        }
+      ]
+    }
+  ],
+  "unansweredCandidateIds": [
+    "candidate-maui-star-noodle-lahaina"
+  ]
+}

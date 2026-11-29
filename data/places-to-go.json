@@ -5178,6 +5178,174 @@
           "relationship": "Restaurant-level regional award."
         }
       ]
+    },
+    {
+      "id": "want-to-visit-maui-merrimans-kapalua",
+      "candidateId": "candidate-maui-merrimans-kapalua",
+      "name": "Merriman’s Kapalua",
+      "category": "dining",
+      "venueType": "restaurant",
+      "status": "want_to_visit",
+      "visitStatus": "not_visited",
+      "addedOn": "2026-11-29",
+      "area": "Maui, Hawaiʻi",
+      "venueScope": "specific_venue",
+      "location": {
+        "address": "1 Bay Club Place",
+        "city": "Kapalua",
+        "region": "Hawaiʻi",
+        "country": "USA"
+      },
+      "website": "https://www.merrimanshawaii.com/kapalua/",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "desiredVisitDate": null,
+      "source": {
+        "type": "direct_user_response",
+        "date": "2026-11-29",
+        "quote": "Merriman’s · Wishlist",
+        "context": "Culture Passport Maui Round 2"
+      },
+      "userNote": "I have not visited, but want to go.",
+      "recognitions": [
+        {
+          "organization": "HONOLULU Magazine",
+          "year": 2026,
+          "awardType": "hale_aina",
+          "category": "Best Maui Restaurant",
+          "result": "bronze",
+          "recipient": "Merriman’s Kapalua",
+          "sourceUrl": "https://www.honolulumagazine.com/hale-aina-award-winners-the-best-restaurants-in-hawaii/",
+          "relationship": "Named restaurant or exact branch."
+        }
+      ]
+    },
+    {
+      "id": "want-to-visit-maui-monkeypod-kitchen-kaanapali",
+      "candidateId": "candidate-maui-monkeypod-kitchen-kaanapali",
+      "name": "Monkeypod Kitchen Kā‘anapali",
+      "category": "dining",
+      "venueType": "restaurant",
+      "status": "want_to_visit",
+      "visitStatus": "not_visited",
+      "addedOn": "2026-11-29",
+      "area": "Maui, Hawaiʻi",
+      "venueScope": "specific_venue",
+      "location": {
+        "address": "2435 Kā‘anapali Parkway",
+        "city": "Kā‘anapali",
+        "region": "Hawaiʻi",
+        "country": "USA"
+      },
+      "website": "https://www.whalersvillage.com/en/events/20684/",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "desiredVisitDate": null,
+      "source": {
+        "type": "direct_user_response",
+        "date": "2026-11-29",
+        "quote": "Monkeypod · Wishlist",
+        "context": "Culture Passport Maui Round 2"
+      },
+      "userNote": "I have not visited, but want to go.",
+      "recognitions": [
+        {
+          "organization": "HONOLULU Magazine",
+          "year": 2026,
+          "awardType": "hale_aina",
+          "category": "Best Maui Restaurant",
+          "result": "finalist",
+          "recipient": "Monkeypod Kitchen Kā‘anapali",
+          "sourceUrl": "https://www.honolulumagazine.com/hale-aina-award-winners-the-best-restaurants-in-hawaii/",
+          "relationship": "Named restaurant or exact branch."
+        }
+      ]
+    },
+    {
+      "id": "want-to-visit-maui-aloha-mixed-plate-lahaina",
+      "candidateId": "candidate-maui-aloha-mixed-plate-lahaina",
+      "name": "Aloha Mixed Plate",
+      "category": "dining",
+      "venueType": "restaurant",
+      "status": "want_to_visit",
+      "visitStatus": "not_visited",
+      "addedOn": "2026-11-29",
+      "area": "Maui, Hawaiʻi",
+      "venueScope": "specific_venue",
+      "location": {
+        "address": "1285 Front Street",
+        "city": "Lahaina",
+        "region": "Hawaiʻi",
+        "country": "USA"
+      },
+      "website": "https://alohamixedplate.com/",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "desiredVisitDate": null,
+      "source": {
+        "type": "direct_user_response",
+        "date": "2026-11-29",
+        "quote": "Aloha Mixed Plate · Wishlist",
+        "context": "Culture Passport Maui Round 2"
+      },
+      "userNote": "I have not visited, but want to go.",
+      "recognitions": [
+        {
+          "organization": "HAWAIʻI Magazine",
+          "year": 2026,
+          "awardType": "hawaii_magazine_readers_choice",
+          "category": "Best Plate Lunch",
+          "result": "first place",
+          "recipient": "Aloha Mixed Plate",
+          "sourceUrl": "https://www.hawaiimagazine.com/2026-readers-choice-awards-maui/",
+          "relationship": "Named restaurant or exact branch."
+        }
+      ]
+    },
+    {
+      "id": "want-to-visit-maui-haliimaile-general-store",
+      "candidateId": "candidate-maui-haliimaile-general-store",
+      "name": "Haliʻimaile General Store",
+      "category": "dining",
+      "venueType": "restaurant",
+      "status": "want_to_visit",
+      "visitStatus": "not_visited",
+      "addedOn": "2026-11-29",
+      "area": "Maui, Hawaiʻi",
+      "venueScope": "specific_venue",
+      "location": {
+        "address": "900 Haliʻimaile Road",
+        "city": "Haliʻimaile",
+        "region": "Hawaiʻi",
+        "country": "USA"
+      },
+      "website": "https://hgsmaui.com/",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "desiredVisitDate": null,
+      "source": {
+        "type": "direct_user_response",
+        "date": "2026-11-29",
+        "quote": "Wishlist",
+        "context": "Culture Passport Maui Round 2"
+      },
+      "userNote": "I have not visited, but want to go.",
+      "recognitions": [
+        {
+          "organization": "HAWAIʻI Magazine",
+          "year": 2026,
+          "awardType": "hawaii_magazine_readers_choice",
+          "category": "Best Farm-to-Table Restaurant",
+          "result": "second place",
+          "recipient": "Haliʻimaile General Store",
+          "sourceUrl": "https://www.hawaiimagazine.com/2026-readers-choice-awards-maui/",
+          "relationship": "Named restaurant or exact branch."
+        }
+      ]
     }
   ],
   "interviewConvention": {
