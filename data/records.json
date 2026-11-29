@@ -1836,6 +1836,24 @@
         "precision": "city-centroid",
         "sourceUrl": "https://www.geonames.org/5855927/hilo.html"
       }
+    },
+    {
+      "id": "venue-paia-fish-market-front-street-lahaina",
+      "name": "Paʻia Fish Market (Front Street)",
+      "city": "Lahaina",
+      "region": "Hawaiʻi",
+      "country": "USA",
+      "neighborhood": "Historic Lahaina town",
+      "address": "632 Front Street",
+      "location": {
+        "lat": 20.87526,
+        "lng": -156.67982,
+        "precision": "city-centroid",
+        "sourceUrl": "https://www.geonames.org/5849996/lahaina.html"
+      },
+      "locationAttribution": "The Front Street site is assigned from the Lahaina context.",
+      "operatingStatus": "closed",
+      "operatingStatusSourceUrl": "https://paiafishmarket.com/about/"
     }
   ],
   "records": [
@@ -10822,6 +10840,58 @@
         "basis": "direct_user_attendance",
         "verifiedForPublication": false
       }
+    },
+    {
+      "id": "dining-paia-fish-market-front-street-lahaina-date-unknown",
+      "type": "dining",
+      "title": "Paʻia Fish Market (Front Street)",
+      "venueId": "venue-paia-fish-market-front-street-lahaina",
+      "status": "confirmed",
+      "favorite": false,
+      "visit": {
+        "date": null,
+        "year": null,
+        "possibleYears": [],
+        "label": "Lahaina · visit date unknown",
+        "precision": "unknown",
+        "source": "Alex directly confirmed visiting Paʻia Fish Market. Front Street is inferred from the immediately preceding Lahaina discussion. The date was not specified.",
+        "evidenceType": "direct_user_confirmation"
+      },
+      "summary": "I visited Paʻia Fish Market in Lahaina, across Front Street from the banyan tree. The Front Street location has since closed.",
+      "memory": {
+        "headline": "Paʻia Fish Market in Lahaina",
+        "teaser": "A visit to the Front Street fish market across from the banyan tree.",
+        "story": "I visited Paʻia Fish Market in Lahaina, across Front Street from the banyan tree. The Front Street location has since closed.",
+        "period": "Date unknown"
+      },
+      "sourceUrl": "https://paiafishmarket.com/locations/front-street/",
+      "editorial": {
+        "awardQualified": false,
+        "officialFeature": false,
+        "featuredException": false,
+        "publicInclusionRequested": true,
+        "collection": "confirmed_visitor_candidate",
+        "basis": "direct_user_confirmation"
+      },
+      "curation": {
+        "status": "confirmed_visitor_candidate_pending_story_review",
+        "verifiedForPublication": false,
+        "evidenceUrls": [
+          "https://paiafishmarket.com/locations/front-street/",
+          "https://paiafishmarket.com/about/"
+        ]
+      },
+      "brandRecognitionContext": [
+        {
+          "organization": "HAWAIʻI Magazine",
+          "year": 2026,
+          "category": "Maui Best Seafood Restaurant",
+          "result": "second place",
+          "recipient": "Pā‘ia Fish Market",
+          "sourceUrl": "https://www.hawaiimagazine.com/2026-readers-choice-awards-maui/",
+          "relationship": "The readers’ choice list does not specify the Front Street branch."
+        }
+      ]
     }
   ],
   "origin": {
