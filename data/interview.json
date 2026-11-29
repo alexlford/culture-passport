@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-11-05",
+  "updated": "2026-11-28",
   "purpose": "Interview leads only, not evidence of actual visit",
   "periods": {
     "Baltimore": "2018–2021",
@@ -17,7 +17,7 @@
     "Vail / Beaver Creek": "Historical restaurant interview; visits not yet established",
     "Telluride": "Historical restaurant interview; visits not yet established",
     "Boston": "Period not yet established; user remembers visits in Boston, Massachusetts.",
-    "Cape Cod": "Period not yet established; user remembers a great fish/seafood restaurant in Boston or on Cape Cod.",
+    "Cape Cod": "Confirmed seafood restaurant visit to Fishermen's View in Sandwich; visit date unknown.",
     "Cambridge, UK": "Cambridge, England (work/GMI visit; actual venue visits confirmed, dates not yet specified).",
     "Los Angeles / West Hollywood": "Confirmed République meal October 24, 2026. Other trips with friend Jay near/around West Hollywood; dates and venue names not yet established. An unidentified Taiwanese meal is explicitly remembered, but no precise venue is confirmed.",
     "South Bay / Space Park": "Visits to restaurants near Northrop Grumman's Space Park campus, 1 Space Park Blvd, Redondo Beach, CA. Exact periods are unknown. Candidate geography: Redondo/Manhattan/Hermosa/Torrance/Gardena, with Palos Verdes as extended scope.",
@@ -3445,7 +3445,7 @@
       "awardFamily": "beard",
       "interviewCue": "Inside Hotel Kansas City at 1228 Baltimore: intimate mahogany and indigo dining room with long oxblood tufted-leather banquette, gold accents and an open white-oak live-fire kitchen/hearth. This restaurant is not the separate hotel lobby bar. Ask whether user dined at this exact restaurant.",
       "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
-      "visitStatus": "not_visited",
+      "visitStatus": "confirmed",
       "researchStatus": "official_2026_james_beard_dual_chef_in_post_semifinalists_verified",
       "addedOn": "2026-10-25",
       "priority": "reviewed",
@@ -3464,9 +3464,9 @@
         "screenedOn": "2026-10-25",
         "verifiedForPublication": false
       },
-      "reviewSource": "Direct user statement 2026-11-03: Culture Passport Kansas City-region interview: I have never visited The Town Company restaurant inside Hotel Kansas City at 1228 Baltimore Avenue, but want to go. Record nonattendance, add the exact restaurant to my private future-visit wishlist, preserve Johnny Leach and Helen Jo Leach's separate 2026 James Beard semifinalist recognitions, and continue with the next eligible venue, photos and four buttons.",
-      "reviewedOn": "2026-11-03",
-      "reviewCertainty": "explicit_nonvisit_with_wishlist_intent",
+      "reviewSource": "Direct user 2026-11-28: \"We went to The Town Company tonight.\"",
+      "reviewedOn": "2026-11-28",
+      "reviewCertainty": "direct_user_confirmed_exact_restaurant_and_date",
       "addressHint": "1228 Baltimore Avenue, Hotel Kansas City, Kansas City, MO 64105",
       "subregion": "Downtown Kansas City; Hotel Kansas City, historic Kansas City Club building",
       "venueType": "restaurant",
@@ -3506,7 +3506,7 @@
           "altText": "Warm wood chef counter and open kitchen with small tables in downtown Kansas City"
         }
       ],
-      "wantsToVisit": true,
+      "wantsToVisit": false,
       "wishlistEntryId": "want-to-visit-the-town-company-hotel-kansas-city",
       "reconfirmationResolvedOn": "2026-11-03",
       "recognitions": [
@@ -3528,7 +3528,31 @@
           "relationship": "Executive pastry chef at The Town Company; separate individual pastry-chef recognition, not restaurant-level award or win",
           "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026"
         }
-      ]
+      ],
+      "attendanceHistory": [
+        {
+          "formerStatus": "not_visited",
+          "formerReviewCertainty": "explicit_nonvisit_with_wishlist_intent",
+          "formerSource": "Direct user statement 2026-11-03: Culture Passport Kansas City-region interview: I have never visited The Town Company restaurant inside Hotel Kansas City at 1228 Baltimore Avenue, but want to go. Record nonattendance, add the exact restaurant to my private future-visit wishlist, preserve Johnny Leach and Helen Jo Leach's separate 2026 James Beard semifinalist recognitions, and continue with the next eligible venue, photos and four buttons.",
+          "formerlyWantedToVisit": true,
+          "formerReviewOn": "2026-11-03",
+          "formerWishlistId": "want-to-visit-the-town-company-hotel-kansas-city",
+          "note": "The exact-venue 2026-11-03 nonvisit was true when recorded; it has now been superseded by an actual 2026-11-28 visit. Keep the original quote as historical provenance, not contradictory attendance."
+        }
+      ],
+      "visitDate": "2026-11-28",
+      "visitPrecision": "day",
+      "confirmedVisitId": "dining-the-town-company-kansas-city-2026-11-28",
+      "lastInterviewResponse": "Visited The Town Company restaurant tonight, 2026-11-28.",
+      "visitConfirmationSource": {
+        "type": "direct_user_recollection",
+        "reportedOn": "2026-11-28",
+        "quote": "We went to The Town Company tonight.",
+        "scope": "The Town Company restaurant within Hotel Kansas City",
+        "visitDate": "2026-11-28",
+        "precision": "day"
+      },
+      "wishlistState": "historical_wish_fulfilled"
     },
     {
       "id": "candidate-kansas-city-metro-gram-dun",
@@ -10608,6 +10632,65 @@
         "verifiedForPublication": false
       },
       "addedOn": "2026-11-05"
+    },
+    {
+      "id": "candidate-cape-cod-fishermens-view-sandwich",
+      "area": "Cape Cod",
+      "name": "Fishermen's View",
+      "subregion": "Sandwich / Cape Cod Canal",
+      "addressHint": "20 Freezer Road, Sandwich, MA 02563",
+      "venueType": "restaurant",
+      "category": "dining",
+      "recognition": "2018 Boston Magazine Best of Boston: Best Restaurant, Cape Cod (venue award); 2022 OnCape Magazine Best Seafood (Fine Dining) winner. No Michelin Star or James Beard award asserted.",
+      "recognitionYear": 2018,
+      "awardFamily": "editorial_venue_award",
+      "sourceUrl": "https://www.bostonmagazine.com/best-of-boston-archive/2018/fishermens-view/",
+      "sourceUrls": [
+        "https://www.fvcapecod.com/",
+        "https://www.bostonmagazine.com/best-of-boston-archive/2018/fishermens-view/",
+        "https://oncapemagazine.com/2022-winners/"
+      ],
+      "visitStatus": "confirmed",
+      "confirmedVisitId": "dining-fishermens-view-sandwich-cape-cod-date-unknown",
+      "visitDate": null,
+      "visitPrecision": "unknown",
+      "reviewedOn": "2026-11-28",
+      "reviewCertainty": "direct_user_confirmed_identity_historic_visit_date_unknown",
+      "wantsToVisit": false,
+      "interviewCue": "Waterfront sea-to-table restaurant with Sandwich Marina and Cape Cod Canal views, distinct from the adjacent seafood market.",
+      "recognitions": [
+        {
+          "organization": "Boston Magazine",
+          "year": 2018,
+          "category": "Best of Boston — Best Restaurant, Cape Cod",
+          "result": "winner",
+          "recipient": "Fishermen's View (Sandwich)",
+          "awardType": "editorial_restaurant_award",
+          "sourceUrl": "https://www.bostonmagazine.com/best-of-boston-archive/2018/fishermens-view/",
+          "relationship": "Award presented to the named restaurant; not evidence of date, dish, or personal attendance."
+        },
+        {
+          "organization": "OnCape Magazine",
+          "year": 2022,
+          "category": "Best Seafood (Fine Dining)",
+          "result": "winner",
+          "recipient": "Fishermen's View",
+          "awardType": "editorial_restaurant_award",
+          "sourceUrl": "https://oncapemagazine.com/2022-winners/",
+          "relationship": "Named winner in publisher's Cape Cod dining category; not a Michelin/JBF honor nor visit timing."
+        }
+      ],
+      "screening": {
+        "status": "regional_editorial_award_qualified",
+        "sourceTier": "publisher_official_winner_archive",
+        "verifiedAt": "2026-11-28",
+        "note": "Distinct from Michelin/JBF; direct attendance confirmation is sufficient for public visitor candidate inclusion regardless."
+      },
+      "eligibility": {
+        "status": "eligible_candidate",
+        "basis": "regional_editorial_venue_award_and_direct_attendance",
+        "verifiedForPublication": false
+      }
     }
   ],
   "source": {
@@ -10641,9 +10724,9 @@
     {
       "id": "boston-cape-cod-seafood-unknown",
       "category": "dining",
-      "name": "Unidentified excellent fish restaurant — Boston or Cape Cod",
-      "status": "unidentified",
-      "venueIdentityConfirmed": false,
+      "name": "Fishermen's View — Sandwich, Cape Cod",
+      "status": "resolved_confirmed",
+      "venueIdentityConfirmed": true,
       "visitDate": null,
       "visitPeriod": null,
       "possibleRegions": [
@@ -10651,35 +10734,44 @@
         "Cape Cod, Massachusetts"
       ],
       "cuisine": "fish/seafood",
-      "source": "Alex's recollection on October 25, 2026",
-      "note": "User remembers an excellent fish/seafood restaurant somewhere in Boston or Cape Cod, with waterfront harbor/ocean views. Woods Hill Pier 4 identity is still uncertain. User intends to ask a friend. Do not infer that a particular restaurant was visited, use any exact date, or publish an experience entry.",
-      "publishAsExperience": false,
+      "source": "Direct user 2026-11-28: \"I also figured out the restaurant I went to on the Cape: Fisherman’s View.\"",
+      "note": "User directly identified Fishermen's View, Sandwich, as the previously unidentified Cape Cod seafood visit. Harbor/canal setting matches prior memory. Date and dishes remain unknown; recognition is separate.",
+      "publishAsExperience": true,
       "setting": "Waterfront restaurant with harbor or ocean views",
       "settingConfidence": "user_recalled",
-      "identityResolution": "pending_friend_confirmation",
+      "identityResolution": "direct_user_confirmation_2026-11-28",
       "identificationCandidates": [
         {
           "name": "Woods Hill Pier 4",
           "area": "Boston",
-          "status": "unresolved_not_confirmed",
+          "status": "other_unconfirmed_alternative",
           "reviewedOn": "2026-10-25",
-          "note": "User did not recognize sufficiently to confirm; will ask a friend. Do not classify as visited or not visited."
+          "note": "Earlier identity alternative, not a confirmed visit; do not infer negative attendance."
         },
         {
           "name": "Fishermen's View",
           "area": "Cape Cod",
-          "status": "not_reviewed",
-          "note": "Waterfront/marina view match, but venue award eligibility unverified."
+          "status": "confirmed_visited",
+          "note": "User identified this venue, exact historic visit date unknown.",
+          "reviewedOn": "2026-11-28"
         },
         {
           "name": "The Lobster Pot",
           "area": "Cape Cod",
-          "status": "not_reviewed",
-          "note": "Provincetown bay-view restaurant possibility; award eligibility unverified."
+          "status": "other_unconfirmed_alternative",
+          "note": "Earlier identity alternative, not a confirmed visit; do not infer negative attendance."
         }
       ],
-      "lastInterviewResponse": "Not sure which restaurant; will text a friend for confirmation.",
-      "updatedOn": "2026-10-25"
+      "lastInterviewResponse": "Confirmed Fishermen's View as Cape seafood restaurant, date unknown.",
+      "updatedOn": "2026-11-28",
+      "originalUnidentifiedName": "Unidentified excellent fish restaurant — Boston or Cape Cod",
+      "originalStatus": "unidentified",
+      "originalSource": "Alex's recollection on October 25, 2026",
+      "area": "Cape Cod",
+      "venueName": "Fishermen's View",
+      "confirmedVisitId": "dining-fishermens-view-sandwich-cape-cod-date-unknown",
+      "venueAddress": "20 Freezer Road, Sandwich, Massachusetts",
+      "identityResolvedOn": "2026-11-28"
     },
     {
       "id": "cambridge-uk-restaurants-unknown",

@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "auditedOn": "2026-11-05",
+  "auditedOn": "2026-11-28",
   "classification": "private_research",
   "title": "Expanded Michelin and James Beard Recognition Audit of Confirmed Culture Passport Restaurants",
   "scope": {
     "source": "data/records.json confirmed dining experiences plus data/dining-awards-audit.json confirmedArchiveOnly entries not represented as canonical dining records",
-    "restaurantEntriesReviewed": 63,
-    "canonicalDistinctVenues": 58,
+    "restaurantEntriesReviewed": 65,
+    "canonicalDistinctVenues": 60,
     "archiveOnlyAdditionalEntries": 5,
-    "note": "Includes a Jack Stack restaurant-group memory covering as-yet-unidentified branches in addition to its separately confirmed Overland Park location. Excludes J-Bar (cocktail bar, not restaurant) and all unconfirmed interview candidates. Repeated visits to one venue count once. October 31: added a new separately confirmed Rye Plaza visit to the private award archive, without transferring Bluestem/Leawood awards. November 3: Salt Tavern 2018 confirmed first visit, editorial/personal exception with no national award asserted. November 3: Water for Chocolate confirmed as restaurant visit, date unknown, archived without verified formal honor; Ministry of Brewing is a bar and excluded from these restaurant totals. Direct November 3 Baltimore triple confirmation includes Rye Street Tavern at Sagamore, alongside Water for Chocolate and Ministry of Brewing. Salt Tavern separately previously confirmed. Rye visit date and era unknown. November 5: Officina DC directly confirmed, exact venue section and date unknown; added to archival recognition sweep and watchlist without claiming awards.",
+    "note": "Includes a Jack Stack restaurant-group memory covering as-yet-unidentified branches in addition to its separately confirmed Overland Park location. Excludes J-Bar (cocktail bar, not restaurant) and all unconfirmed interview candidates. Repeated visits to one venue count once. October 31: added a new separately confirmed Rye Plaza visit to the private award archive, without transferring Bluestem/Leawood awards. November 3: Salt Tavern 2018 confirmed first visit, editorial/personal exception with no national award asserted. November 3: Water for Chocolate confirmed as restaurant visit, date unknown, archived without verified formal honor; Ministry of Brewing is a bar and excluded from these restaurant totals. Direct November 3 Baltimore triple confirmation includes Rye Street Tavern at Sagamore, alongside Water for Chocolate and Ministry of Brewing. Salt Tavern separately previously confirmed. Rye visit date and era unknown. November 5: Officina DC directly confirmed, exact venue section and date unknown; added to archival recognition sweep and watchlist without claiming awards. November 28: The Town Company Kansas City exact-day dinner confirmed (former wish fulfilled) and Fishermen's View Sandwich Cape Cod seafood visit identity resolved with date unknown. Local editorial venue awards and individual 2026 JBF chef semifinalists are attributed precisely; both included in national-award watchlist without claiming venue-level JBF/Michelin honors.",
     "coverageLimitation": "Targeted verified official-source sweep and secondary 5280 discovery index, not an exhaustive audit of historical years. 'Not verified' is not 'never honored'; the 2026 Colorado Michelin list should not be generalized to other years or areas. Cambridge additions on 2026-10-28 are coverage placeholders with recognitionReviewStatus pending, not completed recognition reviews.",
-    "restaurantEntriesTracked": 63,
+    "restaurantEntriesTracked": 65,
     "restaurantEntriesPendingRecognitionReview": 0
   },
   "rules": {
@@ -80,7 +80,7 @@
     }
   },
   "countsByTier": {
-    "archived_pending_recognition": 22,
+    "archived_pending_recognition": 24,
     "formal_michelin_jbf_recognition": 26,
     "personal_featured_exception": 10,
     "official_program_or_editorial_connection": 5
@@ -2097,6 +2097,99 @@
       "reviewResult": "Confirmed DC visit; specific branch, room and date unknown. No Officina-specific Michelin or James Beard award verified in targeted update; do not transfer chef awards from other venues.",
       "watchlistId": "venue-officina-washington-dc-site-unconfirmed",
       "reviewedOn": "2026-11-05",
+      "recognitionReviewStatus": "reviewed"
+    },
+    {
+      "venueId": "venue-the-town-company-hotel-kansas-city",
+      "restaurantName": "The Town Company",
+      "city": "Kansas City",
+      "region": "Missouri",
+      "venueScope": "exact_restaurant_inside_hotel_kansas_city",
+      "personalVisitStatus": "confirmed",
+      "experienceIds": [
+        "dining-the-town-company-kansas-city-2026-11-28"
+      ],
+      "repeatCountRecords": 1,
+      "collectionTier": "archived_pending_recognition",
+      "formalAwardOrGuideQualified": false,
+      "personalFeaturedException": false,
+      "officialProgramConnection": false,
+      "officialSourceUrls": [
+        "https://www.hyatt.com/unbound-collection/en-US/mcijd-hotel-kansas-city/dining",
+        "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026"
+      ],
+      "historicalGuide": "not_verified",
+      "formalRecognitions": [],
+      "officialFeatures": [],
+      "otherHospitalityRecognitions": [],
+      "associatedProfessionalRecognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "category": "Best Chef: Midwest",
+          "result": "semifinalist",
+          "recipient": "Johnny Leach",
+          "relationship": "Chef-in-post distinction, not award to restaurant"
+        },
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "category": "Outstanding Pastry Chef or Baker",
+          "result": "semifinalist",
+          "recipient": "Helen Jo Leach",
+          "relationship": "Individual pastry chef distinction, not award to venue"
+        }
+      ],
+      "reviewResult": "Direct dinner Nov 28, 2026; previously unvisited Nov 3 and wanted to go. Both distinct James Beard 2026 semifinalists are individual chefs, not venue awards. No food or companions' identities inferred.",
+      "watchlistId": "venue-the-town-company-hotel-kansas-city",
+      "reviewedOn": "2026-11-28",
+      "recognitionReviewStatus": "reviewed"
+    },
+    {
+      "venueId": "venue-fishermens-view-sandwich-cape-cod",
+      "restaurantName": "Fishermen's View",
+      "city": "Sandwich",
+      "region": "Massachusetts",
+      "venueScope": "sandwich_marina_cape_cod_canal_restaurant_not_seafood_market",
+      "personalVisitStatus": "confirmed",
+      "experienceIds": [
+        "dining-fishermens-view-sandwich-cape-cod-date-unknown"
+      ],
+      "repeatCountRecords": 1,
+      "collectionTier": "archived_pending_recognition",
+      "formalAwardOrGuideQualified": false,
+      "personalFeaturedException": false,
+      "officialProgramConnection": false,
+      "officialSourceUrls": [
+        "https://www.fvcapecod.com/",
+        "https://www.bostonmagazine.com/best-of-boston-archive/2018/fishermens-view/",
+        "https://oncapemagazine.com/2022-winners/"
+      ],
+      "historicalGuide": "not_verified",
+      "formalRecognitions": [],
+      "officialFeatures": [],
+      "otherHospitalityRecognitions": [
+        {
+          "organization": "Boston Magazine",
+          "year": 2018,
+          "category": "Best of Boston — Best Restaurant, Cape Cod",
+          "result": "winner",
+          "recipient": "Fishermen's View",
+          "sourceUrl": "https://www.bostonmagazine.com/best-of-boston-archive/2018/fishermens-view/"
+        },
+        {
+          "organization": "OnCape Magazine",
+          "year": 2022,
+          "category": "Best Seafood (Fine Dining)",
+          "result": "winner",
+          "recipient": "Fishermen's View",
+          "sourceUrl": "https://oncapemagazine.com/2022-winners/"
+        }
+      ],
+      "associatedProfessionalRecognitions": [],
+      "reviewResult": "User explicitly identified Sandwich's Fishermen's View as previously unidentified Cape Cod seafood restaurant. Date remains unknown. Two publisher category wins are for the named venue, not Michelin or JBF.",
+      "watchlistId": "venue-fishermens-view-sandwich-cape-cod",
+      "reviewedOn": "2026-11-28",
       "recognitionReviewStatus": "reviewed"
     }
   ],

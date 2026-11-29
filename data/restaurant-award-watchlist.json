@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asOf": "2026-11-03",
+  "asOf": "2026-11-28",
   "classification": "private_research",
   "purpose": "Permanent watchlist of user-confirmed restaurant visits without currently verified qualifying Michelin or James Beard recognition. Preserve here even if they later qualify; change status to promoted and append dated recognition evidence rather than deleting.",
   "scope": "Restaurants only. Cocktail bars such as J-Bar stay in the existing bar/research ledger and should be monitored separately if a bar watchlist is created.",
@@ -1721,6 +1721,121 @@
       "recognitionEvents": [],
       "officialConnections": [],
       "expandedReviewTier": "archived_pending_recognition"
+    },
+    {
+      "id": "venue-the-town-company-hotel-kansas-city",
+      "venueId": "venue-the-town-company-hotel-kansas-city",
+      "venueName": "The Town Company",
+      "city": "Kansas City",
+      "region": "Missouri",
+      "experienceIds": [
+        "dining-the-town-company-kansas-city-2026-11-28"
+      ],
+      "visitPeriods": [
+        "Confirmed dining November 28, 2026"
+      ],
+      "status": "monitoring",
+      "reviewStatus": "visit_confirmed_chefs_individually_recognized_no_venue_michelin_jbf_award_verified",
+      "lastReviewedOn": "2026-11-28",
+      "featuredException": false,
+      "evidenceRefs": [
+        "data/records.json",
+        "data/interview.json",
+        "data/interview-updates/2026-11-28-town-company-fishermens-view-confirmed.json"
+      ],
+      "sourceNotes": "Direct dinner Nov 28, 2026; previously unvisited Nov 3 and wanted to go. Both distinct James Beard 2026 semifinalists are individual chefs, not venue awards. No food or companions' identities inferred.",
+      "reviewHistory": [
+        {
+          "date": "2026-11-28",
+          "result": "visit_confirmed_chefs_individually_recognized_no_venue_michelin_jbf_award_verified",
+          "note": "Direct dinner Nov 28, 2026; previously unvisited Nov 3 and wanted to go. Both distinct James Beard 2026 semifinalists are individual chefs, not venue awards. No food or companions' identities inferred.",
+          "evidenceUrls": [
+            "https://www.hyatt.com/unbound-collection/en-US/mcijd-hotel-kansas-city/dining",
+            "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026"
+          ]
+        }
+      ],
+      "recognitionEvents": [],
+      "officialConnections": [],
+      "expandedReviewTier": "archived_pending_recognition",
+      "otherHospitalityRecognitions": [],
+      "associatedProfessionalRecognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "category": "Best Chef: Midwest",
+          "result": "semifinalist",
+          "recipient": "Johnny Leach",
+          "relationship": "Chef-in-post distinction, not award to restaurant"
+        },
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "category": "Outstanding Pastry Chef or Baker",
+          "result": "semifinalist",
+          "recipient": "Helen Jo Leach",
+          "relationship": "Individual pastry chef distinction, not award to venue"
+        }
+      ],
+      "expandedRecognitionAuditRef": "data/expanded-recognition-audit-2026-10-27.json"
+    },
+    {
+      "id": "venue-fishermens-view-sandwich-cape-cod",
+      "venueId": "venue-fishermens-view-sandwich-cape-cod",
+      "venueName": "Fishermen's View",
+      "city": "Sandwich",
+      "region": "Massachusetts",
+      "experienceIds": [
+        "dining-fishermens-view-sandwich-cape-cod-date-unknown"
+      ],
+      "visitPeriods": [
+        "Confirmed historical Cape Cod restaurant visit; exact date unknown"
+      ],
+      "status": "monitoring",
+      "reviewStatus": "confirmed_historical_visit_named_local_publisher_venue_awards_no_national_award_assumed",
+      "lastReviewedOn": "2026-11-28",
+      "featuredException": false,
+      "evidenceRefs": [
+        "data/records.json",
+        "data/interview.json",
+        "data/interview-updates/2026-11-28-town-company-fishermens-view-confirmed.json"
+      ],
+      "sourceNotes": "User explicitly identified Sandwich's Fishermen's View as previously unidentified Cape Cod seafood restaurant. Date remains unknown. Two publisher category wins are for the named venue, not Michelin or JBF.",
+      "reviewHistory": [
+        {
+          "date": "2026-11-28",
+          "result": "confirmed_historical_visit_named_local_publisher_venue_awards_no_national_award_assumed",
+          "note": "User explicitly identified Sandwich's Fishermen's View as previously unidentified Cape Cod seafood restaurant. Date remains unknown. Two publisher category wins are for the named venue, not Michelin or JBF.",
+          "evidenceUrls": [
+            "https://www.fvcapecod.com/",
+            "https://www.bostonmagazine.com/best-of-boston-archive/2018/fishermens-view/",
+            "https://oncapemagazine.com/2022-winners/"
+          ]
+        }
+      ],
+      "recognitionEvents": [],
+      "officialConnections": [],
+      "expandedReviewTier": "archived_pending_recognition",
+      "otherHospitalityRecognitions": [
+        {
+          "organization": "Boston Magazine",
+          "year": 2018,
+          "category": "Best of Boston — Best Restaurant, Cape Cod",
+          "result": "winner",
+          "recipient": "Fishermen's View",
+          "sourceUrl": "https://www.bostonmagazine.com/best-of-boston-archive/2018/fishermens-view/"
+        },
+        {
+          "organization": "OnCape Magazine",
+          "year": 2022,
+          "category": "Best Seafood (Fine Dining)",
+          "result": "winner",
+          "recipient": "Fishermen's View",
+          "sourceUrl": "https://oncapemagazine.com/2022-winners/"
+        }
+      ],
+      "associatedProfessionalRecognitions": [],
+      "expandedRecognitionAuditRef": "data/expanded-recognition-audit-2026-10-27.json"
     }
   ]
 }

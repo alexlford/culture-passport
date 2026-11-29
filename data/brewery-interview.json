@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "classification": "private_research",
   "title": "Culture Passport — brewery experiences and historical interview",
-  "updated": "2026-11-06",
+  "updated": "2026-11-28",
   "purpose": "Brewery visits and Boston-area venue-by-venue interview; hospitality and beer awards recorded independently from the visit, without inferring a particular taproom, exact date or beer ordered.",
   "userDirective": "Interview Boston-area breweries and treat brewery visits as qualifying cultural-experience candidates alongside recognized pubs, with no Michelin/JBF-only gate.",
   "countingPolicy": {
@@ -263,8 +263,8 @@
       "candidate-boston-brewery-twisted-fate-danvers"
     ],
     "guidelines": "Preserve user-answered Boston brewery history. For previously unmentioned venues, first downselect by Culture Passport award criteria; do not continue generic directory-only brewery lists. Use verified historical photos, descriptions, four answer choices and a submit control; never infer attendance or exact site from beer recognition. User-confirmed visits remain public visitor candidates regardless of awards, subject to story review.",
-    "lastAnsweredCandidateId": "candidate-cambridge-jahunger",
-    "lastWishlistCandidateId": "candidate-cambridge-jahunger",
+    "lastAnsweredCandidateId": "candidate-cambridge-verveine-cafe-bakery",
+    "lastWishlistCandidateId": "candidate-cambridge-verveine-cafe-bakery",
     "notVisitedWishlistBrands": [
       "Night Shift Brewing (Greater Boston)",
       "Lamplighter Brewing Co. (Greater Boston)",
@@ -321,7 +321,12 @@
       "Bar Volpe",
       "Mahaniyom",
       "Pagu",
-      "Jahunger"
+      "Jahunger",
+      "Sumiao Hunan Kitchen",
+      "Talulla",
+      "Comfort Kitchen",
+      "Tonino",
+      "Verveine Cafe & Bakery"
     ],
     "outOfOrderAnswers": [
       {
@@ -363,11 +368,11 @@
       }
     ],
     "nextFiveCandidates": [
-      "Sumiao Hunan Kitchen",
-      "Talulla",
-      "Comfort Kitchen",
-      "Tonino",
-      "Verveine Cafe & Bakery"
+      "La Padrona",
+      "Lenox Sophia",
+      "Lê Madeline",
+      "Zurito",
+      "The Koji Club"
     ],
     "rapidFireRounds": [
       {
@@ -2143,6 +2148,142 @@
             "notes": "2025 Michelin Bib Gourmand belongs to the named restaurant. A future wish is not an attended visit."
           }
         ]
+      },
+      {
+        "id": "boston-criteria-qualified-mixed-2026-11-28-13",
+        "recordedOn": "2026-11-28",
+        "answers": [
+          {
+            "candidateId": "candidate-cambridge-sumiao-hunan-kitchen",
+            "name": "Sumiao Hunan Kitchen",
+            "attendance": "not_visited",
+            "futureWishlist": true,
+            "certainty": "explicit_nonattendance_by_wishlist_convention",
+            "siteVisited": null,
+            "visitDate": null,
+            "visitPeriod": null,
+            "sourceQuote": "Sumiao Hunan Kitchen: Wishlist",
+            "recognitionEvidence": [
+              {
+                "organization": "MICHELIN Guide",
+                "year": 2025,
+                "awardType": "michelin_bib_gourmand",
+                "category": "Bib Gourmand",
+                "result": "selected",
+                "recipient": "Sumiao Hunan Kitchen",
+                "sourceUrl": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/all-the-stars-and-bib-gourmands-in-the-michelin-guide-boston-2025",
+                "relationship": "Restaurant-level Bib Gourmand, not a Star or personal attendance."
+              }
+            ],
+            "notes": "No attendance or visit date; selected Wishlist. Award recipient may be a chef or a venue; do not transfer individual award to the restaurant."
+          },
+          {
+            "candidateId": "candidate-cambridge-talulla",
+            "name": "Talulla",
+            "attendance": "not_visited",
+            "futureWishlist": true,
+            "certainty": "explicit_nonattendance_by_wishlist_convention",
+            "siteVisited": null,
+            "visitDate": null,
+            "visitPeriod": null,
+            "sourceQuote": "Talulla: Wishlist",
+            "recognitionEvidence": [
+              {
+                "organization": "James Beard Foundation",
+                "year": 2026,
+                "awardType": "jbf_semifinalist",
+                "category": "Outstanding Wine and Other Beverages Program",
+                "result": "semifinalist",
+                "recipient": "Talulla, Cambridge, MA",
+                "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+                "relationship": "Venue's beverage program recognized; not a win, and does not imply dining attendance."
+              }
+            ],
+            "notes": "No attendance or visit date; selected Wishlist. Award recipient may be a chef or a venue; do not transfer individual award to the restaurant."
+          },
+          {
+            "candidateId": "candidate-dorchester-comfort-kitchen",
+            "name": "Comfort Kitchen",
+            "attendance": "not_visited",
+            "futureWishlist": true,
+            "certainty": "explicit_nonattendance_by_wishlist_convention",
+            "siteVisited": null,
+            "visitDate": null,
+            "visitPeriod": null,
+            "sourceQuote": "Comfort Kitchen: Wishlist",
+            "recognitionEvidence": [
+              {
+                "organization": "James Beard Foundation",
+                "year": 2024,
+                "awardType": "jbf_finalist",
+                "category": "Best New Restaurant",
+                "result": "finalist",
+                "recipient": "Comfort Kitchen, Dorchester, MA",
+                "sourceUrl": "https://www.jamesbeard.org/stories/the-2024-restaurant-and-chef-award-nominees",
+                "relationship": "Restaurant-level finalist, not winner or attendance."
+              },
+              {
+                "organization": "James Beard Foundation",
+                "year": 2026,
+                "awardType": "jbf_semifinalist",
+                "category": "Best Chef: Northeast",
+                "result": "semifinalist",
+                "recipient": "Sāsha Coleman, Comfort Kitchen",
+                "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+                "relationship": "Chef-specific semifinalist associated with venue; not a restaurant trophy or evidence of a visit."
+              }
+            ],
+            "notes": "No attendance or visit date; selected Wishlist. Award recipient may be a chef or a venue; do not transfer individual award to the restaurant."
+          },
+          {
+            "candidateId": "candidate-boston-tonino-jamaica-plain",
+            "name": "Tonino",
+            "attendance": "not_visited",
+            "futureWishlist": true,
+            "certainty": "explicit_nonattendance_by_wishlist_convention",
+            "siteVisited": null,
+            "visitDate": null,
+            "visitPeriod": null,
+            "sourceQuote": "Tonino: Wishlist",
+            "recognitionEvidence": [
+              {
+                "organization": "James Beard Foundation",
+                "year": 2026,
+                "awardType": "jbf_semifinalist",
+                "category": "Best Chef: Northeast",
+                "result": "semifinalist",
+                "recipient": "Luke Fetbroth, Tonino, Boston, MA",
+                "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+                "relationship": "Individual chef recognition, not restaurant-level award or visit evidence."
+              }
+            ],
+            "notes": "No attendance or visit date; selected Wishlist. Award recipient may be a chef or a venue; do not transfer individual award to the restaurant."
+          },
+          {
+            "candidateId": "candidate-cambridge-verveine-cafe-bakery",
+            "name": "Verveine Cafe & Bakery",
+            "attendance": "not_visited",
+            "futureWishlist": true,
+            "certainty": "explicit_nonattendance_by_wishlist_convention",
+            "siteVisited": null,
+            "visitDate": null,
+            "visitPeriod": null,
+            "sourceQuote": "Verveine Cafe & Bakery: Wishlist",
+            "recognitionEvidence": [
+              {
+                "organization": "James Beard Foundation",
+                "year": 2026,
+                "awardType": "jbf_semifinalist",
+                "category": "Outstanding Pastry Chef or Baker",
+                "result": "semifinalist",
+                "recipient": "Monica Glass, Verveine Cafe & Bakery",
+                "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+                "relationship": "Chef/baker recognition associated with named café; not a site-level award or visit evidence."
+              }
+            ],
+            "notes": "No attendance or visit date; selected Wishlist. Award recipient may be a chef or a venue; do not transfer individual award to the restaurant."
+          }
+        ]
       }
     ],
     "historicalInterestOnly": [
@@ -2249,105 +2390,17 @@
     ],
     "nextFiveVerifiedLeadSources": [
       {
-        "id": "candidate-cambridge-sumiao-hunan-kitchen",
-        "name": "Sumiao Hunan Kitchen",
+        "id": "candidate-boston-la-padrona",
+        "name": "La Padrona",
         "category": "dining",
         "location": {
-          "address": "270 Third Street",
-          "city": "Cambridge",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://www.sumiaohunan.com/",
-        "feature": "Colorful Kendall Square Hunan restaurant with punchy chili flavors, fish, spicy vegetables and cocktails.",
-        "recognitions": [
-          {
-            "organization": "MICHELIN Guide",
-            "year": 2025,
-            "awardType": "michelin_bib_gourmand",
-            "category": "Bib Gourmand",
-            "result": "selected",
-            "recipient": "Sumiao Hunan Kitchen",
-            "sourceUrl": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/all-the-stars-and-bib-gourmands-in-the-michelin-guide-boston-2025",
-            "relationship": "Restaurant-level Bib Gourmand, not a Star or personal attendance."
-          }
-        ],
-        "screeningTier": "michelin_bib_gourmand"
-      },
-      {
-        "id": "candidate-cambridge-talulla",
-        "name": "Talulla",
-        "category": "dining",
-        "location": {
-          "address": "377 Walden Street",
-          "city": "Cambridge",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://www.talullacambridge.com/",
-        "feature": "Small white-tablecloth Huron Village restaurant with seasonal tasting menus and optional wine pairings.",
-        "recognitions": [
-          {
-            "organization": "James Beard Foundation",
-            "year": 2026,
-            "awardType": "jbf_semifinalist",
-            "category": "Outstanding Wine and Other Beverages Program",
-            "result": "semifinalist",
-            "recipient": "Talulla, Cambridge, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
-            "relationship": "Venue's beverage program recognized; not a win, and does not imply dining attendance."
-          }
-        ],
-        "screeningTier": "james_beard_venue_program_semifinalist"
-      },
-      {
-        "id": "candidate-dorchester-comfort-kitchen",
-        "name": "Comfort Kitchen",
-        "category": "dining",
-        "location": {
-          "address": "611 Columbia Road",
-          "city": "Dorchester, Boston",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://www.comfortkitchenbos.com/",
-        "feature": "Diaspora-inspired global comfort food in a converted 1912 historic streetcar comfort station; jerk duck, roti and cocktails.",
-        "recognitions": [
-          {
-            "organization": "James Beard Foundation",
-            "year": 2024,
-            "awardType": "jbf_finalist",
-            "category": "Best New Restaurant",
-            "result": "finalist",
-            "recipient": "Comfort Kitchen, Dorchester, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/the-2024-restaurant-and-chef-award-nominees",
-            "relationship": "Restaurant-level finalist, not winner or attendance."
-          },
-          {
-            "organization": "James Beard Foundation",
-            "year": 2026,
-            "awardType": "jbf_semifinalist",
-            "category": "Best Chef: Northeast",
-            "result": "semifinalist",
-            "recipient": "Sāsha Coleman, Comfort Kitchen",
-            "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
-            "relationship": "Chef-specific semifinalist associated with venue; not a restaurant trophy or evidence of a visit."
-          }
-        ],
-        "screeningTier": "james_beard_venue_finalist"
-      },
-      {
-        "id": "candidate-boston-tonino-jamaica-plain",
-        "name": "Tonino",
-        "category": "dining",
-        "location": {
-          "address": "669A Centre Street",
+          "address": "38 Trinity Place",
           "city": "Boston",
           "region": "Massachusetts",
           "country": "USA"
         },
-        "website": "https://www.toninojp.com/",
-        "feature": "Intimate Jamaica Plain Roman-inspired trattoria with taleggio cappelletti, pizzas, handmade pasta and aperitivi.",
+        "website": "https://www.lapadronaboston.com/",
+        "feature": "Glamorous two-level Italian dining room at Raffles Boston, with handmade pasta, large-format mains, cocktails and dramatic interiors.",
         "recognitions": [
           {
             "organization": "James Beard Foundation",
@@ -2355,38 +2408,116 @@
             "awardType": "jbf_semifinalist",
             "category": "Best Chef: Northeast",
             "result": "semifinalist",
-            "recipient": "Luke Fetbroth, Tonino, Boston, MA",
+            "recipient": "Amarilys Colón, La Padrona, Boston, MA",
             "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
-            "relationship": "Individual chef recognition, not restaurant-level award or visit evidence."
+            "relationship": "Chef Amarilys Colón was a semifinalist while at La Padrona. Not a restaurant-level JBF award or proof of visit."
           }
         ],
         "screeningTier": "james_beard_chef_semifinalist"
       },
       {
-        "id": "candidate-cambridge-verveine-cafe-bakery",
-        "name": "Verveine Cafe & Bakery",
-        "category": "cafe_bakery",
+        "id": "candidate-boston-lenox-sophia",
+        "name": "Lenox Sophia",
+        "category": "dining",
         "location": {
-          "address": "298 Massachusetts Avenue",
-          "city": "Cambridge",
+          "address": "87 A Street",
+          "city": "Boston",
           "region": "Massachusetts",
           "country": "USA"
         },
-        "website": "https://www.verveinecafe.com/",
-        "feature": "Bright dedicated gluten-free bakery-café with pastries, breads, breakfast and lunch from chef-owner Monica Glass.",
+        "website": "https://www.lenoxsophia.com/",
+        "feature": "Very small South Boston BYOB prix-fixe restaurant with a five-course seasonal menu and chef's counter.",
         "recognitions": [
           {
             "organization": "James Beard Foundation",
             "year": 2026,
             "awardType": "jbf_semifinalist",
-            "category": "Outstanding Pastry Chef or Baker",
+            "category": "Best Chef: Northeast",
             "result": "semifinalist",
-            "recipient": "Monica Glass, Verveine Cafe & Bakery",
+            "recipient": "Shi Mei, Lenox Sophia, Boston, MA",
             "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
-            "relationship": "Chef/baker recognition associated with named café; not a site-level award or visit evidence."
+            "relationship": "Chef Shi Mei individually recognized, not a venue-level prize and not proof of attendance."
           }
         ],
         "screeningTier": "james_beard_chef_semifinalist"
+      },
+      {
+        "id": "candidate-quincy-le-madeline",
+        "name": "Lê Madeline",
+        "category": "dining",
+        "location": {
+          "address": "409 Hancock Street",
+          "city": "Quincy",
+          "region": "Massachusetts",
+          "country": "USA"
+        },
+        "website": "https://www.lemadeline.com/",
+        "feature": "Contemporary Vietnamese seafood-forward cooking evolving from Pho Linh, featuring creative Vietnamese-Cajun noodles and cocktails.",
+        "recognitions": [
+          {
+            "organization": "James Beard Foundation",
+            "year": 2026,
+            "awardType": "jbf_semifinalist",
+            "category": "Best Chef: Northeast",
+            "result": "semifinalist",
+            "recipient": "Peter Nguyen, Lê Madeline, Quincy, MA",
+            "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+            "relationship": "Chef Peter Nguyen individually recognized while at the named restaurant, not a venue-level prize or visit."
+          }
+        ],
+        "screeningTier": "james_beard_chef_semifinalist"
+      },
+      {
+        "id": "candidate-boston-zurito",
+        "name": "Zurito",
+        "category": "dining",
+        "location": {
+          "address": "26 Charles Street",
+          "city": "Boston",
+          "region": "Massachusetts",
+          "country": "USA"
+        },
+        "website": "https://www.zuritoboston.com/",
+        "feature": "Basque-inspired Beacon Hill pintxos bar with wines, vermouth and tapas-sized plates.",
+        "recognitions": [
+          {
+            "organization": "James Beard Foundation",
+            "year": 2026,
+            "awardType": "jbf_semifinalist",
+            "category": "Outstanding Professional in Beverage Service",
+            "result": "semifinalist",
+            "recipient": "Nader Asgari-Tari, Zurito, Boston, MA",
+            "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+            "relationship": "Wine director Nader Asgari-Tari individually recognized, not a restaurant/bar trophy or attendance proof."
+          }
+        ],
+        "screeningTier": "james_beard_beverage_professional_semifinalist"
+      },
+      {
+        "id": "candidate-boston-koji-club",
+        "name": "The Koji Club",
+        "category": "bar",
+        "location": {
+          "address": "525 Western Avenue",
+          "city": "Boston",
+          "region": "Massachusetts",
+          "country": "USA"
+        },
+        "website": "https://www.thekojiclub.com/",
+        "feature": "Small sake-focused bar at Charles River Speedway in Brighton, offering sake flights, Japanese-style bar snacks and tasting events.",
+        "recognitions": [
+          {
+            "organization": "James Beard Foundation",
+            "year": 2026,
+            "awardType": "jbf_semifinalist",
+            "category": "Outstanding Professional in Beverage Service",
+            "result": "semifinalist",
+            "recipient": "Alyssa Mikiko DiPasquale, The Koji Club, Boston, MA",
+            "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+            "relationship": "Owner/sake professional Alyssa Mikiko DiPasquale individually recognized, not a standalone venue award or visit."
+          }
+        ],
+        "screeningTier": "james_beard_beverage_professional_semifinalist"
       }
     ]
   },
@@ -2396,7 +2527,7 @@
     "Greater Boston brewery retrospective",
     "Other named cities and historical craft brewery venues"
   ],
-  "lastUserStatement": "Boston Round 12: Fox & The Knife, Bar Volpe, Mahaniyom, Pagu, Jahunger all Wishlist (not visited, want to go); no confirmed visits or public additions. Next Round 13 five new Michelin Bib/JBF award-screened Greater Boston venues.",
+  "lastUserStatement": "Boston Round 13 all five explicit not-visited future wishes: Sumiao Hunan Kitchen, Talulla, Comfort Kitchen, Tonino, Verveine Cafe & Bakery. Round 14 prequalified five new JBF chef/beverage-professional venues. Independently, The Town Company now confirmed visited Nov 28, 2026.",
   "confirmedSiteVisits": [
     {
       "id": "brewery-site-harpoon-seaport",
@@ -2566,108 +2697,20 @@
         "previousAnswersUnchanged": true
       }
     ],
-    "nextCuratedBatchId": "boston-criteria-qualified-mixed-2026-11-06-13",
+    "nextCuratedBatchId": "boston-jbf-2026-five-2026-11-28-14",
     "nextCuratedBatch": [
       {
-        "id": "candidate-cambridge-sumiao-hunan-kitchen",
-        "name": "Sumiao Hunan Kitchen",
+        "id": "candidate-boston-la-padrona",
+        "name": "La Padrona",
         "category": "dining",
         "location": {
-          "address": "270 Third Street",
-          "city": "Cambridge",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://www.sumiaohunan.com/",
-        "feature": "Colorful Kendall Square Hunan restaurant with punchy chili flavors, fish, spicy vegetables and cocktails.",
-        "recognitions": [
-          {
-            "organization": "MICHELIN Guide",
-            "year": 2025,
-            "awardType": "michelin_bib_gourmand",
-            "category": "Bib Gourmand",
-            "result": "selected",
-            "recipient": "Sumiao Hunan Kitchen",
-            "sourceUrl": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/all-the-stars-and-bib-gourmands-in-the-michelin-guide-boston-2025",
-            "relationship": "Restaurant-level Bib Gourmand, not a Star or personal attendance."
-          }
-        ],
-        "screeningTier": "michelin_bib_gourmand"
-      },
-      {
-        "id": "candidate-cambridge-talulla",
-        "name": "Talulla",
-        "category": "dining",
-        "location": {
-          "address": "377 Walden Street",
-          "city": "Cambridge",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://www.talullacambridge.com/",
-        "feature": "Small white-tablecloth Huron Village restaurant with seasonal tasting menus and optional wine pairings.",
-        "recognitions": [
-          {
-            "organization": "James Beard Foundation",
-            "year": 2026,
-            "awardType": "jbf_semifinalist",
-            "category": "Outstanding Wine and Other Beverages Program",
-            "result": "semifinalist",
-            "recipient": "Talulla, Cambridge, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
-            "relationship": "Venue's beverage program recognized; not a win, and does not imply dining attendance."
-          }
-        ],
-        "screeningTier": "james_beard_venue_program_semifinalist"
-      },
-      {
-        "id": "candidate-dorchester-comfort-kitchen",
-        "name": "Comfort Kitchen",
-        "category": "dining",
-        "location": {
-          "address": "611 Columbia Road",
-          "city": "Dorchester, Boston",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://www.comfortkitchenbos.com/",
-        "feature": "Diaspora-inspired global comfort food in a converted 1912 historic streetcar comfort station; jerk duck, roti and cocktails.",
-        "recognitions": [
-          {
-            "organization": "James Beard Foundation",
-            "year": 2024,
-            "awardType": "jbf_finalist",
-            "category": "Best New Restaurant",
-            "result": "finalist",
-            "recipient": "Comfort Kitchen, Dorchester, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/the-2024-restaurant-and-chef-award-nominees",
-            "relationship": "Restaurant-level finalist, not winner or attendance."
-          },
-          {
-            "organization": "James Beard Foundation",
-            "year": 2026,
-            "awardType": "jbf_semifinalist",
-            "category": "Best Chef: Northeast",
-            "result": "semifinalist",
-            "recipient": "Sāsha Coleman, Comfort Kitchen",
-            "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
-            "relationship": "Chef-specific semifinalist associated with venue; not a restaurant trophy or evidence of a visit."
-          }
-        ],
-        "screeningTier": "james_beard_venue_finalist"
-      },
-      {
-        "id": "candidate-boston-tonino-jamaica-plain",
-        "name": "Tonino",
-        "category": "dining",
-        "location": {
-          "address": "669A Centre Street",
+          "address": "38 Trinity Place",
           "city": "Boston",
           "region": "Massachusetts",
           "country": "USA"
         },
-        "website": "https://www.toninojp.com/",
-        "feature": "Intimate Jamaica Plain Roman-inspired trattoria with taleggio cappelletti, pizzas, handmade pasta and aperitivi.",
+        "website": "https://www.lapadronaboston.com/",
+        "feature": "Glamorous two-level Italian dining room at Raffles Boston, with handmade pasta, large-format mains, cocktails and dramatic interiors.",
         "recognitions": [
           {
             "organization": "James Beard Foundation",
@@ -2675,40 +2718,118 @@
             "awardType": "jbf_semifinalist",
             "category": "Best Chef: Northeast",
             "result": "semifinalist",
-            "recipient": "Luke Fetbroth, Tonino, Boston, MA",
+            "recipient": "Amarilys Colón, La Padrona, Boston, MA",
             "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
-            "relationship": "Individual chef recognition, not restaurant-level award or visit evidence."
+            "relationship": "Chef Amarilys Colón was a semifinalist while at La Padrona. Not a restaurant-level JBF award or proof of visit."
           }
         ],
         "screeningTier": "james_beard_chef_semifinalist"
       },
       {
-        "id": "candidate-cambridge-verveine-cafe-bakery",
-        "name": "Verveine Cafe & Bakery",
-        "category": "cafe_bakery",
+        "id": "candidate-boston-lenox-sophia",
+        "name": "Lenox Sophia",
+        "category": "dining",
         "location": {
-          "address": "298 Massachusetts Avenue",
-          "city": "Cambridge",
+          "address": "87 A Street",
+          "city": "Boston",
           "region": "Massachusetts",
           "country": "USA"
         },
-        "website": "https://www.verveinecafe.com/",
-        "feature": "Bright dedicated gluten-free bakery-café with pastries, breads, breakfast and lunch from chef-owner Monica Glass.",
+        "website": "https://www.lenoxsophia.com/",
+        "feature": "Very small South Boston BYOB prix-fixe restaurant with a five-course seasonal menu and chef's counter.",
         "recognitions": [
           {
             "organization": "James Beard Foundation",
             "year": 2026,
             "awardType": "jbf_semifinalist",
-            "category": "Outstanding Pastry Chef or Baker",
+            "category": "Best Chef: Northeast",
             "result": "semifinalist",
-            "recipient": "Monica Glass, Verveine Cafe & Bakery",
+            "recipient": "Shi Mei, Lenox Sophia, Boston, MA",
             "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
-            "relationship": "Chef/baker recognition associated with named café; not a site-level award or visit evidence."
+            "relationship": "Chef Shi Mei individually recognized, not a venue-level prize and not proof of attendance."
           }
         ],
         "screeningTier": "james_beard_chef_semifinalist"
+      },
+      {
+        "id": "candidate-quincy-le-madeline",
+        "name": "Lê Madeline",
+        "category": "dining",
+        "location": {
+          "address": "409 Hancock Street",
+          "city": "Quincy",
+          "region": "Massachusetts",
+          "country": "USA"
+        },
+        "website": "https://www.lemadeline.com/",
+        "feature": "Contemporary Vietnamese seafood-forward cooking evolving from Pho Linh, featuring creative Vietnamese-Cajun noodles and cocktails.",
+        "recognitions": [
+          {
+            "organization": "James Beard Foundation",
+            "year": 2026,
+            "awardType": "jbf_semifinalist",
+            "category": "Best Chef: Northeast",
+            "result": "semifinalist",
+            "recipient": "Peter Nguyen, Lê Madeline, Quincy, MA",
+            "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+            "relationship": "Chef Peter Nguyen individually recognized while at the named restaurant, not a venue-level prize or visit."
+          }
+        ],
+        "screeningTier": "james_beard_chef_semifinalist"
+      },
+      {
+        "id": "candidate-boston-zurito",
+        "name": "Zurito",
+        "category": "dining",
+        "location": {
+          "address": "26 Charles Street",
+          "city": "Boston",
+          "region": "Massachusetts",
+          "country": "USA"
+        },
+        "website": "https://www.zuritoboston.com/",
+        "feature": "Basque-inspired Beacon Hill pintxos bar with wines, vermouth and tapas-sized plates.",
+        "recognitions": [
+          {
+            "organization": "James Beard Foundation",
+            "year": 2026,
+            "awardType": "jbf_semifinalist",
+            "category": "Outstanding Professional in Beverage Service",
+            "result": "semifinalist",
+            "recipient": "Nader Asgari-Tari, Zurito, Boston, MA",
+            "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+            "relationship": "Wine director Nader Asgari-Tari individually recognized, not a restaurant/bar trophy or attendance proof."
+          }
+        ],
+        "screeningTier": "james_beard_beverage_professional_semifinalist"
+      },
+      {
+        "id": "candidate-boston-koji-club",
+        "name": "The Koji Club",
+        "category": "bar",
+        "location": {
+          "address": "525 Western Avenue",
+          "city": "Boston",
+          "region": "Massachusetts",
+          "country": "USA"
+        },
+        "website": "https://www.thekojiclub.com/",
+        "feature": "Small sake-focused bar at Charles River Speedway in Brighton, offering sake flights, Japanese-style bar snacks and tasting events.",
+        "recognitions": [
+          {
+            "organization": "James Beard Foundation",
+            "year": 2026,
+            "awardType": "jbf_semifinalist",
+            "category": "Outstanding Professional in Beverage Service",
+            "result": "semifinalist",
+            "recipient": "Alyssa Mikiko DiPasquale, The Koji Club, Boston, MA",
+            "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+            "relationship": "Owner/sake professional Alyssa Mikiko DiPasquale individually recognized, not a standalone venue award or visit."
+          }
+        ],
+        "screeningTier": "james_beard_beverage_professional_semifinalist"
       }
     ],
-    "lastCompletedBatchId": "boston-michelin-bib-2026-11-06-12"
+    "lastCompletedBatchId": "boston-criteria-qualified-mixed-2026-11-28-13"
   }
 }

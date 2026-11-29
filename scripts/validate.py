@@ -348,9 +348,9 @@ assert not any(w["candidateId"] == fox_alias["id"] for w in wishlist["entries"])
 town = next(x for x in candidates if x["id"] == "candidate-kansas-city-metro-the-town-company")
 assert town["name"] == "The Town Company"
 assert town["addressHint"].startswith("1228 Baltimore Avenue")
-assert town["visitStatus"] == "not_visited" and town["reviewCertainty"] == "explicit_nonvisit_with_wishlist_intent"
-assert town["reviewedOn"] == town["reconfirmationResolvedOn"] == "2026-11-03"
-assert town["wantsToVisit"] is True
+assert town["visitStatus"] == "confirmed" and town["reviewCertainty"] == "direct_user_confirmed_exact_restaurant_and_date"
+assert town["reviewedOn"] == "2026-11-28" and town["reconfirmationResolvedOn"] == "2026-11-03"
+assert town["wantsToVisit"] is False and town["visitDate"] == "2026-11-28"
 assert town["wishlistEntryId"] == "want-to-visit-the-town-company-hotel-kansas-city"
 assert town["screening"]["status"] == "award_qualified"
 assert town["recognitionYear"] == 2026
@@ -359,7 +359,7 @@ assert len(town["photographicEvidence"]) == 2
 assert all(p["renderMode"] == "source_link_only" for p in town["photographicEvidence"])
 town_wish = next(w for w in wishlist["entries"] if w["candidateId"] == town["id"])
 assert town_wish["id"] == town["wishlistEntryId"]
-assert town_wish["status"] == "want_to_visit" and town_wish["visitStatus"] == "not_visited"
+assert town_wish["status"] == "fulfilled" and town_wish["visitStatus"] == "visited" and town_wish["fulfilledOn"] == "2026-11-28"
 assert town_wish["location"]["address"] == "1228 Baltimore Avenue"
 assert town_wish["location"]["postalCode"] == "64105"
 assert town_wish["location"]["venue"] == "Hotel Kansas City"
@@ -374,7 +374,20 @@ assert all(r["organization"] == "James Beard Foundation" and r["year"] == 2026
            and r["result"] == "semifinalist" and "jamesbeard.org" in r["sourceUrl"]
            and "not restaurant-level award or win" in r["relationship"]
            for r in town_wish["recognitions"])
-assert not any(r["title"] == town["name"] and r["status"] == "confirmed" for r in records)
+assert sum(r["id"] == "dining-the-town-company-kansas-city-2026-11-28" and r["status"] == "confirmed" and r["visit"]["date"] == "2026-11-28" for r in records) == 1
+assert town["confirmedVisitId"] == "dining-the-town-company-kansas-city-2026-11-28"
+cape = next(c for c in candidates if c["id"] == "candidate-cape-cod-fishermens-view-sandwich")
+assert cape["visitStatus"] == "confirmed" and cape["visitDate"] is None
+assert cape["confirmedVisitId"] == "dining-fishermens-view-sandwich-cape-cod-date-unknown"
+cape_record = next(r for r in records if r["id"] == cape["confirmedVisitId"])
+assert cape_record["status"] == "confirmed" and cape_record["visit"]["date"] is None
+assert {x["year"] for x in cape_record["recognitions"]} == {2018, 2022}
+assert {x["result"] for x in cape_record["recognitions"]} == {"winner"}
+assert all(x["id"] in publication_reviews and publication_reviews[x["id"]]["status"] == "pending" for x in (cape_record, next(r for r in records if r["id"] == town["confirmedVisitId"])))
+cape_memory = next(m for m in interview_data["memoryLeads"] if m["id"] == "boston-cape-cod-seafood-unknown")
+assert cape_memory["venueIdentityConfirmed"] and cape_memory["confirmedVisitId"] == cape_record["id"] and cape_memory["visitDate"] is None
+assert sum(w["candidateId"] == town["id"] for w in wishlist["entries"]) == 1
+assert not any(w["candidateId"] == town["id"] and w["status"] == "want_to_visit" for w in wishlist["entries"])
 # Salt: confirmed Baltimore first visit tied to the date of the UMBC/UVA upset.
 salt_candidate = next(c for c in candidates if c["id"] == "candidate-baltimore-salt-tavern-pratt-street")
 salt_record = next(r for r in records if r["id"] == "dining-salt-tavern-baltimore-2018-03-16")
@@ -756,10 +769,10 @@ assert all(any(c["area"] == active_batch["area"] and c["name"] == name for c in 
 kc_not_recalled = ["Corvino Supper Club & Tasting Room", "The Antler Room", "Bluestem", "Rye (Leawood)", "The Town Company", "Fox & Pearl", "Waldo Thai", "The American Restaurant"]
 kc_reviewed = [c for c in candidates if c["area"] == "Kansas City Metro" and (c["name"] in kc_not_recalled or c["name"] == "Fox and Pearl")]
 assert len(kc_reviewed) == 9
-# The October 25 batch was only a tentative recollection. Preserve the seven
-# other venues' tentative status, while honoring the user's later direct correction.
+# The October 25 batch was only a tentative recollection. Preserve other
+# nonvisit answers, while honoring the user's later Town Company visit on Nov 28.
 assert all(c["visitStatus"] == "not_visited" and c["reviewCertainty"] == ("explicit_nonattendance" if c["name"] in {"The Antler Room", "The American Restaurant", "Corvino Supper Club & Tasting Room"} else "explicit_nonvisit_with_wishlist_intent" if c["name"] in {"Fox and Pearl", "Fox & Pearl", "The Town Company"} else "explicit_nonattendance" if c["name"] == "Waldo Thai" else "tentative_negative")
-           for c in kc_reviewed if c["name"] not in {"Bluestem", "Rye (Leawood)"})
+           for c in kc_reviewed if c["name"] not in {"Bluestem", "Rye (Leawood)", "The Town Company"})
 bluestem = next(c for c in kc_reviewed if c["name"] == "Bluestem")
 assert bluestem["visitStatus"] == "not_visited" and bluestem["reviewCertainty"] == "explicit_nonattendance"
 assert bluestem["reviewedOn"] == "2026-11-03"
@@ -1138,9 +1151,12 @@ assert {"The Book of Mormon", "SIX", "The Second City — Chicago holiday outing
 
 # Provenance and geography integrity for the new Boston / Cape Cod memory lead.
 assert {"Boston", "Cape Cod", "Cambridge, UK"}.issubset(interview_data["periods"])
+# This previously unidentified Cape Cod memory was resolved by direct user
+# confirmation on Nov 28. Preserve the unknown historical visit date.
 assert any(lead["id"] == "boston-cape-cod-seafood-unknown"
-           and lead["venueIdentityConfirmed"] is False
-           and lead["publishAsExperience"] is False
+           and lead["venueIdentityConfirmed"] is True
+           and lead["publishAsExperience"] is True
+           and lead["confirmedVisitId"] == "dining-fishermens-view-sandwich-cape-cod-date-unknown"
            and lead["visitDate"] is None
            for lead in interview_data["memoryLeads"])
 assert not any(r["title"].startswith("Unidentified excellent fish restaurant") for r in records)
@@ -1215,6 +1231,8 @@ for venue in venues:
             "venue-brewery-brand-mighty-squirrel-boston-metro-site-unconfirmed": "Boston",
             "venue-cambridge-brewing-company-kendall-square": "Cambridge",
             "venue-officina-washington-dc-site-unconfirmed": "Washington, DC",
+            "venue-the-town-company-hotel-kansas-city": "Kansas City",
+            "venue-fishermens-view-sandwich-cape-cod": "Sandwich",
         }
         assert venue["id"] in unmapped_cities, "Document venues awaiting trustworthy map coordinates"
         assert venue["city"] == unmapped_cities[venue["id"]]

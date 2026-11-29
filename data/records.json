@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "Culture Passport",
-  "updated": "2026-11-05",
+  "updated": "2026-11-28",
   "categories": [
     {
       "id": "dining",
@@ -1582,6 +1582,32 @@
       "sourceId": "officina-washington-dc-brand-level",
       "venueScope": "Confirmed Washington, DC Officina visit; which floor/restaurant area and exact site were not specified by user.",
       "locationAttribution": "Officina's Wharf address is official contextual information, not a confirmed visit to a specific room or dining floor."
+    },
+    {
+      "id": "venue-the-town-company-hotel-kansas-city",
+      "name": "The Town Company",
+      "city": "Kansas City",
+      "region": "Missouri",
+      "country": "USA",
+      "neighborhood": "Downtown Kansas City / Hotel Kansas City",
+      "address": "1228 Baltimore Avenue",
+      "location": null,
+      "sourceId": "candidate-kansas-city-metro-the-town-company",
+      "venueScope": "Exact Town Company restaurant within Hotel Kansas City; separate from lobby or other hotel bars.",
+      "locationAttribution": "User named and attended the restaurant; visit occurred Nov 28, 2026."
+    },
+    {
+      "id": "venue-fishermens-view-sandwich-cape-cod",
+      "name": "Fishermen's View",
+      "city": "Sandwich",
+      "region": "Massachusetts",
+      "country": "USA",
+      "neighborhood": "Sandwich Marina / Cape Cod Canal",
+      "address": "20 Freezer Road",
+      "location": null,
+      "sourceId": "candidate-cape-cod-fishermens-view-sandwich",
+      "venueScope": "Restaurant in Sandwich, not merely the adjacent seafood market.",
+      "locationAttribution": "Official restaurant address and user-confirmed restaurant identity; exact date unknown."
     }
   ],
   "records": [
@@ -9511,6 +9537,167 @@
           "https://officinadc.com/page/the-wharf"
         ],
         "reviewedOn": "2026-11-05",
+        "verifiedForPublication": false
+      }
+    },
+    {
+      "id": "dining-the-town-company-kansas-city-2026-11-28",
+      "type": "dining",
+      "title": "The Town Company",
+      "venueId": "venue-the-town-company-hotel-kansas-city",
+      "status": "confirmed",
+      "favorite": false,
+      "visit": {
+        "date": "2026-11-28",
+        "year": 2026,
+        "possibleYears": [
+          2026
+        ],
+        "label": "Confirmed dinner · November 28, 2026",
+        "precision": "day",
+        "source": "Direct user 2026-11-28: \"We went to The Town Company tonight.\" Local date November 28.",
+        "evidenceType": "direct_user_confirmation",
+        "attendanceCertainty": "confirmed_exact_venue_and_day",
+        "companions": "we; identities unspecified",
+        "orders": null
+      },
+      "summary": "I dined at The Town Company restaurant inside Hotel Kansas City on November 28, 2026. This fulfilled an earlier November 3 wish. What I ordered and other details are not yet recorded.",
+      "memory": {
+        "headline": "Dinner at The Town Company",
+        "teaser": "A November 2026 visit to Hotel Kansas City's live-fire restaurant.",
+        "story": "We went to The Town Company at Hotel Kansas City on November 28, 2026. Earlier in the month, I had wanted to try it. I have not recorded our dishes, impressions or the companions' identities.",
+        "period": "November 28, 2026",
+        "source": "Direct user confirmation November 28, 2026."
+      },
+      "recognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "category": "Best Chef: Midwest",
+          "result": "semifinalist",
+          "recipient": "Johnny Leach",
+          "relationship": "Executive chef at The Town Company; individual chef-in-post recognition, not restaurant-level award or win",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "timingRelativeToVisit": "2026 award year; user visit 2026-11-28; not evidence of chefs present that night"
+        },
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "category": "Outstanding Pastry Chef or Baker",
+          "result": "semifinalist",
+          "recipient": "Helen Jo Leach",
+          "relationship": "Executive pastry chef at The Town Company; separate individual pastry-chef recognition, not restaurant-level award or win",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "timingRelativeToVisit": "2026 award year; user visit 2026-11-28; not evidence of chefs present that night"
+        }
+      ],
+      "guide": {
+        "distinction": "not_verified",
+        "stars": 0,
+        "sourceUrl": null,
+        "note": "The 2026 James Beard semifinalist honors belong individually to Johnny Leach and Helen Jo Leach. No Michelin Star or venue-level James Beard win is asserted."
+      },
+      "sourceUrl": "https://www.hyatt.com/unbound-collection/en-US/mcijd-hotel-kansas-city/dining",
+      "editorial": {
+        "awardQualified": false,
+        "officialFeature": false,
+        "featuredException": false,
+        "culturalSpotlight": true,
+        "publicInclusionRequested": true,
+        "collection": "confirmed_dining_visitor_candidate",
+        "basis": "direct_user_confirmation",
+        "note": "User explicitly confirmed dining November 28, 2026. Chef-specific honors retained with correct recipients, no assumption chefs cooked that night."
+      },
+      "curation": {
+        "status": "included_in_visitor_candidate_pending_story_review",
+        "basis": "direct_user_attendance_regardless_of_award",
+        "reason": "Exact restaurant and date directly confirmed; historical wishlist now fulfilled. No automatic publication approval.",
+        "evidenceUrls": [
+          "https://www.hyatt.com/unbound-collection/en-US/mcijd-hotel-kansas-city/dining",
+          "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026"
+        ],
+        "reviewedOn": "2026-11-28",
+        "verifiedForPublication": false
+      }
+    },
+    {
+      "id": "dining-fishermens-view-sandwich-cape-cod-date-unknown",
+      "type": "dining",
+      "title": "Fishermen's View",
+      "venueId": "venue-fishermens-view-sandwich-cape-cod",
+      "status": "confirmed",
+      "favorite": false,
+      "visit": {
+        "date": null,
+        "year": null,
+        "possibleYears": [],
+        "label": "Confirmed Cape Cod waterfront seafood visit · date unknown",
+        "precision": "unknown",
+        "source": "Direct user 2026-11-28: \"I also figured out the restaurant I went to on the Cape: Fisherman’s View.\"",
+        "evidenceType": "direct_user_confirmation",
+        "attendanceCertainty": "confirmed_identified_restaurant_date_unknown",
+        "companions": null,
+        "orders": null
+      },
+      "summary": "I visited Fishermen's View, the seafood restaurant at Sandwich Marina on the Cape Cod Canal. The waterfront setting resolves my previously unidentified Cape Cod fish restaurant memory. The exact date and meal details remain unknown.",
+      "memory": {
+        "headline": "A seafood dinner overlooking the Cape Cod Canal",
+        "teaser": "The remembered waterfront Cape Cod seafood restaurant was Fishermen's View in Sandwich.",
+        "story": "I remember a seafood restaurant with waterfront views on the Cape. I identified it later as Fishermen's View at Sandwich Marina. The visit date, what I ordered, and who was with me have not yet been established.",
+        "period": "Cape Cod · date unknown",
+        "source": "Identity confirmed November 28, 2026; visit date remains unknown."
+      },
+      "recognitions": [
+        {
+          "organization": "Boston Magazine",
+          "year": 2018,
+          "category": "Best of Boston — Best Restaurant, Cape Cod",
+          "result": "winner",
+          "recipient": "Fishermen's View (Sandwich)",
+          "awardType": "editorial_restaurant_award",
+          "sourceUrl": "https://www.bostonmagazine.com/best-of-boston-archive/2018/fishermens-view/",
+          "relationship": "Award presented to the named restaurant; not evidence of date, dish, or personal attendance.",
+          "timingRelativeToVisit": "award predates a visit of unknown date; no visit-era inference"
+        },
+        {
+          "organization": "OnCape Magazine",
+          "year": 2022,
+          "category": "Best Seafood (Fine Dining)",
+          "result": "winner",
+          "recipient": "Fishermen's View",
+          "awardType": "editorial_restaurant_award",
+          "sourceUrl": "https://oncapemagazine.com/2022-winners/",
+          "relationship": "Named winner in publisher's Cape Cod dining category; not a Michelin/JBF honor nor visit timing.",
+          "timingRelativeToVisit": "award predates a visit of unknown date; no visit-era inference"
+        }
+      ],
+      "guide": {
+        "distinction": "not_verified",
+        "stars": 0,
+        "sourceUrl": null,
+        "note": "Publisher restaurant category wins are distinct from Michelin Stars and James Beard awards. No guide distinction is asserted."
+      },
+      "sourceUrl": "https://www.fvcapecod.com/",
+      "editorial": {
+        "awardQualified": false,
+        "officialFeature": false,
+        "featuredException": false,
+        "culturalSpotlight": true,
+        "publicInclusionRequested": true,
+        "collection": "confirmed_dining_visitor_candidate",
+        "basis": "direct_user_confirmation",
+        "note": "User-confirmed visit regardless of award. 2018 Boston Magazine and 2022 OnCape category winners retained as independently sourced context."
+      },
+      "curation": {
+        "status": "included_in_visitor_candidate_pending_story_review",
+        "basis": "direct_user_attendance_regardless_of_award",
+        "reason": "Direct identity confirmation resolves previously unidentified memory. Date unknown and story still pending review.",
+        "evidenceUrls": [
+          "https://www.fvcapecod.com/",
+          "https://www.bostonmagazine.com/best-of-boston-archive/2018/fishermens-view/",
+          "https://oncapemagazine.com/2022-winners/"
+        ],
+        "reviewedOn": "2026-11-28",
         "verifiedForPublication": false
       }
     }

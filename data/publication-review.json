@@ -937,6 +937,22 @@
       "status": "approved",
       "approvedDigest": "b47da716f06f4a200ac2ad6053caa985629e04f2846d61e9e8f97726cac41c62",
       "reviewedOn": "2026-11-07"
+    },
+    {
+      "id": "dining-the-town-company-kansas-city-2026-11-28",
+      "title": "The Town Company",
+      "category": "dining",
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
+    },
+    {
+      "id": "dining-fishermens-view-sandwich-cape-cod-date-unknown",
+      "title": "Fishermen's View",
+      "category": "dining",
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
     }
   ]
 }

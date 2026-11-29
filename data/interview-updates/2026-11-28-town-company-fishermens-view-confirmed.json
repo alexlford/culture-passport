@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "recordedOn": "2026-11-28",
+  "project": "Culture Passport",
+  "sourceType": "direct_user_confirmation",
+  "sourceQuote": "We went to The Town Company tonight. I also figured out the restaurant I went to on the Cape: Fisherman’s View.",
+  "confirmedVisits": [
+    {
+      "venue": "The Town Company",
+      "visitDate": "2026-11-28",
+      "precision": "day",
+      "recordId": "dining-the-town-company-kansas-city-2026-11-28",
+      "originalWishlistDate": "2026-11-03",
+      "wishlistStatus": "fulfilled",
+      "recognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "category": "Best Chef: Midwest",
+          "result": "semifinalist",
+          "recipient": "Johnny Leach",
+          "relationship": "Executive chef at The Town Company; individual chef-in-post recognition, not restaurant-level award or win",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "timingRelativeToVisit": "2026 award year; user visit 2026-11-28; not evidence of chefs present that night"
+        },
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "category": "Outstanding Pastry Chef or Baker",
+          "result": "semifinalist",
+          "recipient": "Helen Jo Leach",
+          "relationship": "Executive pastry chef at The Town Company; separate individual pastry-chef recognition, not restaurant-level award or win",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "timingRelativeToVisit": "2026 award year; user visit 2026-11-28; not evidence of chefs present that night"
+        }
+      ]
+    },
+    {
+      "venue": "Fishermen's View",
+      "place": "Sandwich, Cape Cod",
+      "visitDate": null,
+      "precision": "unknown",
+      "recordId": "dining-fishermens-view-sandwich-cape-cod-date-unknown",
+      "identityLeadResolved": "boston-cape-cod-seafood-unknown",
+      "recognitions": [
+        {
+          "organization": "Boston Magazine",
+          "year": 2018,
+          "category": "Best of Boston — Best Restaurant, Cape Cod",
+          "result": "winner",
+          "recipient": "Fishermen's View (Sandwich)",
+          "awardType": "editorial_restaurant_award",
+          "sourceUrl": "https://www.bostonmagazine.com/best-of-boston-archive/2018/fishermens-view/",
+          "relationship": "Award presented to the named restaurant; not evidence of date, dish, or personal attendance.",
+          "timingRelativeToVisit": "award predates a visit of unknown date; no visit-era inference"
+        },
+        {
+          "organization": "OnCape Magazine",
+          "year": 2022,
+          "category": "Best Seafood (Fine Dining)",
+          "result": "winner",
+          "recipient": "Fishermen's View",
+          "awardType": "editorial_restaurant_award",
+          "sourceUrl": "https://oncapemagazine.com/2022-winners/",
+          "relationship": "Named winner in publisher's Cape Cod dining category; not a Michelin/JBF honor nor visit timing.",
+          "timingRelativeToVisit": "award predates a visit of unknown date; no visit-era inference"
+        }
+      ]
+    }
+  ],
+  "publicCandidateRecordsAdded": [
+    "dining-the-town-company-kansas-city-2026-11-28",
+    "dining-fishermens-view-sandwich-cape-cod-date-unknown"
+  ],
+  "publicationReview": "pending; not approved by automation",
+  "guards": [
+    "Do not infer dishes/party beyond 'we'",
+    "Cape visit date unknown, not today's date",
+    "Chef awards are not Town Company restaurant awards",
+    "Regional publication distinctions for Fishermen's View are venue awards but not Michelin/JBF"
+  ]
+}
