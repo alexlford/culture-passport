@@ -953,6 +953,14 @@
       "status": "approved",
       "approvedDigest": "fcdde7d197fc98cf0525c1d6e606dae04d57aeab38c8ef3b1325dd27a127883f",
       "reviewedOn": "2026-11-28"
+    },
+    {
+      "id": "bar-muddy-charles-pub-mit-date-unknown",
+      "title": "The Muddy Charles Pub",
+      "category": "bar",
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
     }
   ]
 }
