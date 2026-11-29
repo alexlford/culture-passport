@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "classification": "research",
+  "project": "Culture Passport",
+  "roundId": "boston-criteria-qualified-mixed-2026-11-28-13",
+  "area": "Greater Boston",
+  "recordedOn": "2026-11-28",
+  "attendanceConvention": "Wishlist = not visited and future intent",
+  "answers": [
+    {
+      "candidateId": "candidate-cambridge-sumiao-hunan-kitchen",
+      "name": "Sumiao Hunan Kitchen",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonattendance_by_wishlist_convention",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "Sumiao Hunan Kitchen: Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "MICHELIN Guide",
+          "year": 2025,
+          "awardType": "michelin_bib_gourmand",
+          "category": "Bib Gourmand",
+          "result": "selected",
+          "recipient": "Sumiao Hunan Kitchen",
+          "sourceUrl": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/all-the-stars-and-bib-gourmands-in-the-michelin-guide-boston-2025",
+          "relationship": "Restaurant-level Bib Gourmand, not a Star or personal attendance."
+        }
+      ],
+      "notes": "No attendance or visit date; selected Wishlist. Award recipient may be a chef or a venue; do not transfer individual award to the restaurant."
+    },
+    {
+      "candidateId": "candidate-cambridge-talulla",
+      "name": "Talulla",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonattendance_by_wishlist_convention",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "Talulla: Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "awardType": "jbf_semifinalist",
+          "category": "Outstanding Wine and Other Beverages Program",
+          "result": "semifinalist",
+          "recipient": "Talulla, Cambridge, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "relationship": "Venue's beverage program recognized; not a win, and does not imply dining attendance."
+        }
+      ],
+      "notes": "No attendance or visit date; selected Wishlist. Award recipient may be a chef or a venue; do not transfer individual award to the restaurant."
+    },
+    {
+      "candidateId": "candidate-dorchester-comfort-kitchen",
+      "name": "Comfort Kitchen",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonattendance_by_wishlist_convention",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "Comfort Kitchen: Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2024,
+          "awardType": "jbf_finalist",
+          "category": "Best New Restaurant",
+          "result": "finalist",
+          "recipient": "Comfort Kitchen, Dorchester, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/the-2024-restaurant-and-chef-award-nominees",
+          "relationship": "Restaurant-level finalist, not winner or attendance."
+        },
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "awardType": "jbf_semifinalist",
+          "category": "Best Chef: Northeast",
+          "result": "semifinalist",
+          "recipient": "Sāsha Coleman, Comfort Kitchen",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "relationship": "Chef-specific semifinalist associated with venue; not a restaurant trophy or evidence of a visit."
+        }
+      ],
+      "notes": "No attendance or visit date; selected Wishlist. Award recipient may be a chef or a venue; do not transfer individual award to the restaurant."
+    },
+    {
+      "candidateId": "candidate-boston-tonino-jamaica-plain",
+      "name": "Tonino",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonattendance_by_wishlist_convention",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "Tonino: Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "awardType": "jbf_semifinalist",
+          "category": "Best Chef: Northeast",
+          "result": "semifinalist",
+          "recipient": "Luke Fetbroth, Tonino, Boston, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "relationship": "Individual chef recognition, not restaurant-level award or visit evidence."
+        }
+      ],
+      "notes": "No attendance or visit date; selected Wishlist. Award recipient may be a chef or a venue; do not transfer individual award to the restaurant."
+    },
+    {
+      "candidateId": "candidate-cambridge-verveine-cafe-bakery",
+      "name": "Verveine Cafe & Bakery",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonattendance_by_wishlist_convention",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "Verveine Cafe & Bakery: Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "awardType": "jbf_semifinalist",
+          "category": "Outstanding Pastry Chef or Baker",
+          "result": "semifinalist",
+          "recipient": "Monica Glass, Verveine Cafe & Bakery",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "relationship": "Chef/baker recognition associated with named café; not a site-level award or visit evidence."
+        }
+      ],
+      "notes": "No attendance or visit date; selected Wishlist. Award recipient may be a chef or a venue; do not transfer individual award to the restaurant."
+    }
+  ],
+  "publicVisitorCandidateAdditions": [],
+  "reason": "Five wishlists, no direct attendance reported",
+  "recognitionAttribution": "Separate 2025 Michelin Bib Gourmand at Sumiao, 2026 JBF beverage-program semifinalist at Talulla, 2024 JBF Best New Restaurant finalist at Comfort Kitchen, and 2026 individual chef/baker semifinalists as source-scoped."
+}
