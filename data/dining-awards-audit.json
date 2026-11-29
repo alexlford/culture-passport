@@ -11,9 +11,9 @@
     "officialConnection": "Directly documented venue-specific James Beard Foundation / Michelin editorial features and program connections support the separate Official Foundation / Guide Connection tier; they are not awards."
   },
   "summary": {
-    "canonExperienceRecords": 60,
-    "distinctPublishedVenues": 57,
-    "recognized": 29,
+    "canonExperienceRecords": 61,
+    "distinctPublishedVenues": 58,
+    "recognized": 30,
     "featuredPersonal": 17,
     "officiallyFeatured": 6,
     "unfeaturedOther": 6,
@@ -1290,6 +1290,27 @@
       ],
       "recognitionSummary": [
         "Affäre was a 2024 James Beard beverage-program semifinalist. Chef Martin Heuser was a 2013 Best Chef: Midwest semifinalist."
+      ],
+      "visitConfidence": "direct_user_confirmation"
+    },
+    {
+      "venueId": "venue-moon-and-turtle-hilo",
+      "name": "Moon & Turtle",
+      "city": "Hilo",
+      "region": "Hawaiʻi",
+      "experienceIds": [
+        "dining-moon-and-turtle-hilo-2021"
+      ],
+      "rememberedPeriods": [
+        "2021"
+      ],
+      "recognitionStatus": "qualifies",
+      "sourceUrls": [
+        "https://archive.jamesbeard.org/blog/the-2022-james-beard-award-semifinalists",
+        "https://www.honolulumagazine.com/listings/2020-hawaii-restaurant-guide/moon-and-turtle/"
+      ],
+      "recognitionSummary": [
+        "Mark Pomaski was a 2022 James Beard Best Chef: Northwest and Pacific semifinalist. The restaurant earned 2018 Hale ʻAina bronze for Best Big Island Restaurant."
       ],
       "visitConfidence": "direct_user_confirmation"
     }
