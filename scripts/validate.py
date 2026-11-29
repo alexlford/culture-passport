@@ -348,9 +348,9 @@ assert not any(w["candidateId"] == fox_alias["id"] for w in wishlist["entries"])
 town = next(x for x in candidates if x["id"] == "candidate-kansas-city-metro-the-town-company")
 assert town["name"] == "The Town Company"
 assert town["addressHint"].startswith("1228 Baltimore Avenue")
-assert town["visitStatus"] == "not_visited" and town["reviewCertainty"] == "explicit_nonvisit_with_wishlist_intent"
-assert town["reviewedOn"] == town["reconfirmationResolvedOn"] == "2026-11-03"
-assert town["wantsToVisit"] is True
+assert town["visitStatus"] == "confirmed" and town["reviewCertainty"] == "direct_user_confirmed_exact_restaurant_and_date"
+assert town["reviewedOn"] == "2026-11-28" and town["reconfirmationResolvedOn"] == "2026-11-03"
+assert town["wantsToVisit"] is False and town["visitDate"] == "2026-11-28"
 assert town["wishlistEntryId"] == "want-to-visit-the-town-company-hotel-kansas-city"
 assert town["screening"]["status"] == "award_qualified"
 assert town["recognitionYear"] == 2026
@@ -359,7 +359,7 @@ assert len(town["photographicEvidence"]) == 2
 assert all(p["renderMode"] == "source_link_only" for p in town["photographicEvidence"])
 town_wish = next(w for w in wishlist["entries"] if w["candidateId"] == town["id"])
 assert town_wish["id"] == town["wishlistEntryId"]
-assert town_wish["status"] == "want_to_visit" and town_wish["visitStatus"] == "not_visited"
+assert town_wish["status"] == "fulfilled" and town_wish["visitStatus"] == "visited" and town_wish["fulfilledOn"] == "2026-11-28"
 assert town_wish["location"]["address"] == "1228 Baltimore Avenue"
 assert town_wish["location"]["postalCode"] == "64105"
 assert town_wish["location"]["venue"] == "Hotel Kansas City"
@@ -374,7 +374,20 @@ assert all(r["organization"] == "James Beard Foundation" and r["year"] == 2026
            and r["result"] == "semifinalist" and "jamesbeard.org" in r["sourceUrl"]
            and "not restaurant-level award or win" in r["relationship"]
            for r in town_wish["recognitions"])
-assert not any(r["title"] == town["name"] and r["status"] == "confirmed" for r in records)
+assert sum(r["id"] == "dining-the-town-company-kansas-city-2026-11-28" and r["status"] == "confirmed" and r["visit"]["date"] == "2026-11-28" for r in records) == 1
+assert town["confirmedVisitId"] == "dining-the-town-company-kansas-city-2026-11-28"
+cape = next(c for c in candidates if c["id"] == "candidate-cape-cod-fishermens-view-sandwich")
+assert cape["visitStatus"] == "confirmed" and cape["visitDate"] is None
+assert cape["confirmedVisitId"] == "dining-fishermens-view-sandwich-cape-cod-date-unknown"
+cape_record = next(r for r in records if r["id"] == cape["confirmedVisitId"])
+assert cape_record["status"] == "confirmed" and cape_record["visit"]["date"] is None
+assert {x["year"] for x in cape_record["recognitions"]} == {2018, 2022}
+assert {x["result"] for x in cape_record["recognitions"]} == {"winner"}
+assert all(x["id"] in publication_reviews and publication_reviews[x["id"]]["status"] == "pending" for x in (cape_record, next(r for r in records if r["id"] == town["confirmedVisitId"])))
+cape_memory = next(m for m in interview_data["memoryLeads"] if m["id"] == "boston-cape-cod-seafood-unknown")
+assert cape_memory["venueIdentityConfirmed"] and cape_memory["confirmedVisitId"] == cape_record["id"] and cape_memory["visitDate"] is None
+assert sum(w["candidateId"] == town["id"] for w in wishlist["entries"]) == 1
+assert not any(w["candidateId"] == town["id"] and w["status"] == "want_to_visit" for w in wishlist["entries"])
 # Salt: confirmed Baltimore first visit tied to the date of the UMBC/UVA upset.
 salt_candidate = next(c for c in candidates if c["id"] == "candidate-baltimore-salt-tavern-pratt-street")
 salt_record = next(r for r in records if r["id"] == "dining-salt-tavern-baltimore-2018-03-16")
