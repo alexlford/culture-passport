@@ -62,9 +62,9 @@
       "id": "dining-gunther-and-co-baltimore-2020-02-14",
       "title": "Gunther & Co.",
       "category": "dining",
-      "status": "approved",
-      "approvedDigest": "000e5e36ec549f17a0499f5bfee18f8f25c86b7513533e0d7cb15e6f8763174d",
-      "reviewedOn": "2026-11-07"
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
     },
     {
       "id": "dining-majestic-kansas-city",
@@ -142,9 +142,9 @@
       "id": "dining-barolo-grill-denver",
       "title": "Barolo Grill",
       "category": "dining",
-      "status": "approved",
-      "approvedDigest": "a26386e7000b67d23e0cab0df1af5b9b0071b12145b75d72fc704cdd1f59e592",
-      "reviewedOn": "2026-11-07"
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
     },
     {
       "id": "dining-north-pond-chicago-2021",
@@ -398,9 +398,9 @@
       "id": "dining-fino-denver-2026",
       "title": "FiNO",
       "category": "dining",
-      "status": "approved",
-      "approvedDigest": "f20ab532e322dd79f84d6a22278bca416584fd6c2cf8a49385a7e857ede17686",
-      "reviewedOn": "2026-11-07"
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
     },
     {
       "id": "dining-untitled-supper-club-chicago-year-unknown",
@@ -478,17 +478,17 @@
       "id": "dining-allreds-telluride-date-unknown",
       "title": "Allred's Restaurant",
       "category": "dining",
-      "status": "approved",
-      "approvedDigest": "01d22ee284ff1975d8b2f802562be0d0efaa8b270fc82b7fdb47c8aaa8983675",
-      "reviewedOn": "2026-11-07"
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
     },
     {
       "id": "dining-jack-stack-overland-park-multiple-visits",
       "title": "Jack Stack Barbecue (Overland Park)",
       "category": "dining",
-      "status": "approved",
-      "approvedDigest": "70da4c9735bfd9d2190631975421a5119c06480f404cafb583b9678edcc1ba3f",
-      "reviewedOn": "2026-11-07"
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
     },
     {
       "id": "dining-pierponts-union-station-multiple-visits",
@@ -838,9 +838,9 @@
       "id": "dining-rye-street-tavern-sagamore-baltimore-date-unknown",
       "title": "Rye Street Tavern (Sagamore Spirit campus)",
       "category": "dining",
-      "status": "approved",
-      "approvedDigest": "81392a293c610eac68c3413604f4b9ccf6a35db8a7ff1d2ae213d6e2b8448106",
-      "reviewedOn": "2026-11-07"
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
     },
     {
       "id": "bar-brewery-brand-maui-brewing-company-visit-date-unknown",
@@ -961,6 +961,142 @@
       "status": "approved",
       "approvedDigest": "df77d52acb50f539c60c018c90c11310538dad13f6bec5f3efd0c6405aee3a78",
       "reviewedOn": "2026-11-28"
+    },
+    {
+      "id": "dining-savinas-downtown-denver-date-unknown",
+      "title": "Savina’s Mexican Kitchen (Downtown Denver)",
+      "category": "dining",
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
+    },
+    {
+      "id": "dining-bearleek-denver-2026-08-21",
+      "title": "BearLeek",
+      "category": "dining",
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
+    },
+    {
+      "id": "dining-gaetanos-denver-2026-01-13",
+      "title": "Gaetano’s",
+      "category": "dining",
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
+    },
+    {
+      "id": "dining-bao-brewhouse-denver-2024-12-24",
+      "title": "Bao Brewhouse",
+      "category": "dining",
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
+    },
+    {
+      "id": "dining-bistro-barbes-denver-2024-10-26",
+      "title": "Bistro Barbès",
+      "category": "dining",
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
+    },
+    {
+      "id": "bar-guinness-open-gate-taproom-halethorpe-2019-03-29",
+      "title": "Guinness Open Gate Brewery Taproom",
+      "category": "bar",
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
+    },
+    {
+      "id": "dining-fig-and-olive-meatpacking-2019-01-26",
+      "title": "FIG & OLIVE Meatpacking",
+      "category": "dining",
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
+    },
+    {
+      "id": "bar-louies-wine-dive-kansas-city-2019-01-18",
+      "title": "Louie’s Wine Dive (Kansas City)",
+      "category": "bar",
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
+    },
+    {
+      "id": "dining-affare-kansas-city-2018-12-08",
+      "title": "Affäre",
+      "category": "dining",
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
+    },
+    {
+      "id": "dining-le-bilboquet-denver-2023-07-14",
+      "title": "Le Bilboquet (Denver)",
+      "category": "dining",
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
+    },
+    {
+      "id": "dining-takashi-salt-lake-city-2022-10-26",
+      "title": "Takashi",
+      "category": "dining",
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
+    },
+    {
+      "id": "dining-il-posto-denver-2022-08-24",
+      "title": "Il Posto",
+      "category": "dining",
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
+    },
+    {
+      "id": "dining-benzina-denver-2022-03-20",
+      "title": "Benzina",
+      "category": "dining",
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
+    },
+    {
+      "id": "bar-volcano-winery-hawaii-2021-10-31",
+      "title": "Volcano Winery",
+      "category": "bar",
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
+    },
+    {
+      "id": "dining-sol-mexican-cocina-denver-2024-05-25",
+      "title": "SOL Mexican Cocina (Denver)",
+      "category": "dining",
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
+    },
+    {
+      "id": "dining-tabrizis-baltimore-2020-10-08",
+      "title": "Tabrizi’s",
+      "category": "dining",
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
+    },
+    {
+      "id": "dining-stellar-jay-denver-2025-01-04",
+      "title": "Stellar Jay",
+      "category": "dining",
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
     }
   ]
 }

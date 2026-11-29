@@ -485,11 +485,11 @@ assert "esquire.com" in ministry_record["editorialRecognitions"][0]["sourceUrl"]
 sagamore = next(c for c in candidates if c["id"] == "candidate-baltimore-rye-street-tavern-sagamore")
 assert sagamore["visitStatus"] == "confirmed" and sagamore["wantsToVisit"] is False
 assert sagamore["confirmedVisitId"] == "dining-rye-street-tavern-sagamore-baltimore-date-unknown"
-assert sagamore["visitDate"] is None and sagamore["visitEra"].startswith("unverified")
+assert sagamore["visitDate"] == "2020-02-23" and sagamore["visitEra"] == "original_2017_2020"
 assert sagamore["eligibility"]["status"] == "eligible_expanded_culture_private"
 sagamore_record = next(r for r in records if r["id"] == sagamore["confirmedVisitId"])
 assert sagamore_record["status"] == "confirmed" and sagamore_record["type"] == "dining"
-assert sagamore_record["visit"]["date"] is None and sagamore_record["visit"]["operatingEra"] == "unverified"
+assert sagamore_record["visit"]["date"] == "2020-02-23" and sagamore_record["visit"]["operatingEra"] == "original_2017_2020"
 assert sagamore_record["editorial"]["awardQualified"] is False
 assert sagamore_record["curation"]["verifiedForPublication"] is False
 assert "Rye Street Tavern" in water_record["visit"]["source"]
@@ -906,7 +906,9 @@ assert yuan["editorial"]["awardQualified"] is True and yuan["visit"]["date"] is 
 assert yuan["recognitions"][0]["recipient"] == "Penelope Wong" and yuan["recognitions"][0]["year"] == 2026
 assert yuan["recognitions"][0]["timingRelativeToVisit"] == "unknown_visit_date"
 assert next(q for q in candidates if q["name"] == "Yuan Wonton")["confirmedVisitId"] == yuan["id"]
-assert not any(r["title"] == "Bistro Barbès" for r in records)
+barbes = next(r for r in records if r["title"] == "Bistro Barbès")
+assert barbes["status"] == "confirmed" and barbes["visit"]["date"] == "2024-10-26"
+assert barbes["editorial"]["awardQualified"] is False
 excluded = json.loads((ROOT / "data/excluded-dining-memories.json").read_text(encoding="utf-8"))
 assert any(r["name"] == "Bistro Barbès" and r["qualifies"] is False for r in excluded["entries"])
 
@@ -1002,7 +1004,8 @@ assert next(x for x in aud["publishedVenues"] if x["name"] == "North Pond")["rec
 for name in ("Annette", "Mercantile Dining & Provision", "Barolo Grill"):
     row = next(r for r in records if r["title"] == name)
     assert row["status"] == "confirmed" and row["editorial"]["awardQualified"] is True
-    assert row["visit"]["date"] is None and row["memory"]["headline"]
+    expected_date = "2025-10-25" if name == "Barolo Grill" else None
+    assert row["visit"]["date"] == expected_date and row["memory"]["headline"]
 for name in ("Q39", "Joe's Kansas City Bar-B-Que", "Arthur Bryant's Barbeque"):
     candidate = next(q for q in candidates if q["name"] == name)
     assert candidate["visitStatus"] == "confirmed" and candidate["screening"]["status"] == "memory_only"
@@ -1233,6 +1236,10 @@ for venue in venues:
             "venue-officina-washington-dc-site-unconfirmed": "Washington, DC",
             "venue-the-town-company-hotel-kansas-city": "Kansas City",
             "venue-fishermens-view-sandwich-cape-cod": "Sandwich",
+            "venue-guinness-open-gate-taproom-halethorpe": "Halethorpe",
+            "venue-fig-and-olive-meatpacking": "New York",
+            "venue-takashi-salt-lake-city": "Salt Lake City",
+            "venue-volcano-winery-hawaii": "Volcano",
         }
         assert venue["id"] in unmapped_cities, "Document venues awaiting trustworthy map coordinates"
         assert venue["city"] == unmapped_cities[venue["id"]]
@@ -1251,7 +1258,7 @@ for venue in venues:
 sap = next(r for r in records if r["id"] == "dining-sap-sua-denver-2024")
 fino = next(r for r in records if r["id"] == "dining-fino-denver-2026")
 assert sap["visit"]["year"] == 2024 and sap["visit"]["date"] is None
-assert fino["visit"]["year"] == 2026 and fino["visit"]["date"] is None
+assert fino["visit"]["year"] == 2026 and fino["visit"]["date"] == "2026-08-23"
 assert sap["status"] == fino["status"] == "confirmed"
 assert sap["editorial"]["awardQualified"] is True and sap["editorial"]["featuredException"] is False
 assert fino["editorial"]["awardQualified"] is False and fino["editorial"]["featuredException"] is True

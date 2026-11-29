@@ -3871,12 +3871,12 @@
       "id": "candidate-kansas-city-metro-affare",
       "area": "Kansas City Metro",
       "name": "Affäre",
-      "recognition": "Affäre was a 2024 James Beard Outstanding Wine and Other Beverages Program semifinalist; chef Martin Heuser was nominated in 2013.",
+      "recognition": "Affäre was a 2024 James Beard beverage-program semifinalist. Chef Martin Heuser was a 2013 Best Chef: Midwest semifinalist.",
       "recognitionYear": 2024,
       "awardFamily": "beard",
       "interviewCue": "Crossroads restaurant with contemporary German cooking and an extensive wine program.",
       "sourceUrl": "https://www.jamesbeard.org/stories/the-2024-james-beard-awards-semifinalists",
-      "visitStatus": "not_visited",
+      "visitStatus": "confirmed",
       "researchStatus": "award_screened",
       "addedOn": "2026-10-25",
       "priority": "high",
@@ -3887,10 +3887,14 @@
         "screenedOn": "2026-10-25",
         "verifiedForPublication": false
       },
-      "reviewedOn": "2026-10-28",
-      "reviewSource": "Direct user answer: Add it to the list — haven’t been, want to go",
-      "futureVisitStatus": "want_to_visit",
-      "wishlistEntryId": "want-to-visit-affare-kansas-city"
+      "reviewedOn": "2026-11-28",
+      "reviewSource": "Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
+      "futureVisitStatus": "fulfilled",
+      "wishlistEntryId": "want-to-visit-affare-kansas-city",
+      "visitDate": "2018-12-08",
+      "visitPrecision": "day",
+      "confirmedVisitId": "dining-affare-kansas-city-2018-12-08",
+      "wantsToVisit": false
     },
     {
       "id": "candidate-kansas-city-metro-chewology",
@@ -5839,7 +5843,9 @@
       "confirmedVisitId": "dining-barolo-grill-denver",
       "reviewedOn": "2026-10-25",
       "reviewSource": "Alex marked visited in the rapid-fire Culture Passport interview",
-      "visitPeriod": "Visit confirmed; date not specified"
+      "visitPeriod": "Visit confirmed; date not specified",
+      "visitDate": "2025-10-25",
+      "visitPrecision": "day"
     },
     {
       "id": "candidate-denver-metro-heretik",
@@ -5998,7 +6004,9 @@
         "reason": "User expressly selected this personal dining memory, award not verified.",
         "screenedOn": "2026-10-25",
         "verifiedForPublication": false
-      }
+      },
+      "visitDate": "2026-08-23",
+      "visitPrecision": "day"
     },
     {
       "id": "candidate-chicago-untitled-supper-club",
@@ -6314,7 +6322,9 @@
         "screenedOn": "2026-10-27",
         "verifiedForPublication": false
       },
-      "confirmedVisitId": "dining-allreds-telluride-date-unknown"
+      "confirmedVisitId": "dining-allreds-telluride-date-unknown",
+      "visitDate": "2023-10-14",
+      "visitPrecision": "day"
     },
     {
       "id": "candidate-crested-butte-the-sunflower",
@@ -9805,13 +9815,14 @@
         }
       ],
       "priority": "deferred_user_requested",
-      "visitDate": null,
+      "visitDate": "2020-02-23",
       "visitPeriod": "Confirmed visit, exact date and operating era unknown",
-      "visitEra": "unverified_original_2017_to_2020_or_reopened_2024_onward",
+      "visitEra": "original_2017_2020",
       "reviewCertainty": "explicit_first_person_confirmation",
       "reviewSource": "Direct user 2026-11-03: \"I have been to all three of those Baltimore places.\" referring to Water for Chocolate, Ministry of Brewing, and Rye Street Tavern at the Sagamore Spirit distillery. Salt Tavern is separately confirmed from an earlier direct statement.",
       "reviewedOn": "2026-11-03",
-      "confirmedVisitId": "dining-rye-street-tavern-sagamore-baltimore-date-unknown"
+      "confirmedVisitId": "dining-rye-street-tavern-sagamore-baltimore-date-unknown",
+      "visitPrecision": "day"
     },
     {
       "id": "candidate-boston-brewery-trillium-boston-metro",

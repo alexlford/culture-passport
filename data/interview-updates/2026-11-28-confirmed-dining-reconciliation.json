@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "recordedOn": "2026-11-28",
+  "source": "Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
+  "confirmedVenues": [
+    {
+      "venue": "Savina’s Mexican Kitchen (Downtown Denver)",
+      "recordId": "dining-savinas-downtown-denver-date-unknown",
+      "visitDates": []
+    },
+    {
+      "venue": "BearLeek",
+      "recordId": "dining-bearleek-denver-2026-08-21",
+      "visitDates": [
+        "2026-08-21"
+      ]
+    },
+    {
+      "venue": "Gaetano’s",
+      "recordId": "dining-gaetanos-denver-2026-01-13",
+      "visitDates": [
+        "2026-01-13"
+      ]
+    },
+    {
+      "venue": "Bao Brewhouse",
+      "recordId": "dining-bao-brewhouse-denver-2024-12-24",
+      "visitDates": [
+        "2024-12-24"
+      ]
+    },
+    {
+      "venue": "Bistro Barbès",
+      "recordId": "dining-bistro-barbes-denver-2024-10-26",
+      "visitDates": [
+        "2024-10-26"
+      ]
+    },
+    {
+      "venue": "Guinness Open Gate Brewery Taproom",
+      "recordId": "bar-guinness-open-gate-taproom-halethorpe-2019-03-29",
+      "visitDates": [
+        "2019-03-29"
+      ]
+    },
+    {
+      "venue": "FIG & OLIVE Meatpacking",
+      "recordId": "dining-fig-and-olive-meatpacking-2019-01-26",
+      "visitDates": [
+        "2019-01-26"
+      ]
+    },
+    {
+      "venue": "Louie’s Wine Dive (Kansas City)",
+      "recordId": "bar-louies-wine-dive-kansas-city-2019-01-18",
+      "visitDates": [
+        "2019-01-18"
+      ]
+    },
+    {
+      "venue": "Affäre",
+      "recordId": "dining-affare-kansas-city-2018-12-08",
+      "visitDates": [
+        "2018-12-08"
+      ]
+    },
+    {
+      "venue": "Le Bilboquet (Denver)",
+      "recordId": "dining-le-bilboquet-denver-2023-07-14",
+      "visitDates": [
+        "2023-07-14",
+        "2025-08-02"
+      ]
+    },
+    {
+      "venue": "Takashi",
+      "recordId": "dining-takashi-salt-lake-city-2022-10-26",
+      "visitDates": [
+        "2022-10-26"
+      ]
+    },
+    {
+      "venue": "Il Posto",
+      "recordId": "dining-il-posto-denver-2022-08-24",
+      "visitDates": [
+        "2022-08-24"
+      ]
+    },
+    {
+      "venue": "Benzina",
+      "recordId": "dining-benzina-denver-2022-03-20",
+      "visitDates": [
+        "2022-03-20"
+      ]
+    },
+    {
+      "venue": "Volcano Winery",
+      "recordId": "bar-volcano-winery-hawaii-2021-10-31",
+      "visitDates": [
+        "2021-10-31"
+      ]
+    },
+    {
+      "venue": "SOL Mexican Cocina (Denver)",
+      "recordId": "dining-sol-mexican-cocina-denver-2024-05-25",
+      "visitDates": [
+        "2024-05-25"
+      ]
+    },
+    {
+      "venue": "Tabrizi’s",
+      "recordId": "dining-tabrizis-baltimore-2020-10-08",
+      "visitDates": [
+        "2020-10-08"
+      ]
+    },
+    {
+      "venue": "Stellar Jay",
+      "recordId": "dining-stellar-jay-denver-2025-01-04",
+      "visitDates": [
+        "2025-01-04"
+      ]
+    },
+    {
+      "venue": "FiNO",
+      "recordId": "dining-fino-denver-2026",
+      "visitDates": [
+        "2026-08-23"
+      ]
+    },
+    {
+      "venue": "Barolo Grill",
+      "recordId": "dining-barolo-grill-denver",
+      "visitDates": [
+        "2025-10-25"
+      ]
+    },
+    {
+      "venue": "Allred's Restaurant",
+      "recordId": "dining-allreds-telluride-date-unknown",
+      "visitDates": [
+        "2023-10-14"
+      ]
+    },
+    {
+      "venue": "Rye Street Tavern (Sagamore Spirit campus)",
+      "recordId": "dining-rye-street-tavern-sagamore-baltimore-date-unknown",
+      "visitDates": [
+        "2020-02-23"
+      ]
+    },
+    {
+      "venue": "Gunther & Co.",
+      "recordId": "dining-gunther-and-co-baltimore-2020-02-14",
+      "visitDates": [
+        "2020-02-14",
+        "2020-10-23",
+        "2020-11-28"
+      ]
+    },
+    {
+      "venue": "Jack Stack Barbecue",
+      "recordId": "dining-jack-stack-overland-park-multiple-visits",
+      "visitDates": [],
+      "confirmedAdditionalSite": "Lee’s Summit, Missouri"
+    },
+    {
+      "venue": "Tonchin New York",
+      "recordId": "dining-tonchin-new-york-2026-11-01",
+      "visitDates": [
+        "2026-11-01"
+      ]
+    }
+  ],
+  "newVisitorCandidates": [
+    "dining-savinas-downtown-denver-date-unknown",
+    "dining-bearleek-denver-2026-08-21",
+    "dining-gaetanos-denver-2026-01-13",
+    "dining-bao-brewhouse-denver-2024-12-24",
+    "dining-bistro-barbes-denver-2024-10-26",
+    "bar-guinness-open-gate-taproom-halethorpe-2019-03-29",
+    "dining-fig-and-olive-meatpacking-2019-01-26",
+    "bar-louies-wine-dive-kansas-city-2019-01-18",
+    "dining-affare-kansas-city-2018-12-08",
+    "dining-le-bilboquet-denver-2023-07-14",
+    "dining-takashi-salt-lake-city-2022-10-26",
+    "dining-il-posto-denver-2022-08-24",
+    "dining-benzina-denver-2022-03-20",
+    "bar-volcano-winery-hawaii-2021-10-31",
+    "dining-sol-mexican-cocina-denver-2024-05-25",
+    "dining-tabrizis-baltimore-2020-10-08",
+    "dining-stellar-jay-denver-2025-01-04"
+  ],
+  "note": "Savina’s full visit date and the Lee’s Summit Jack Stack visit date remain unknown."
+}
