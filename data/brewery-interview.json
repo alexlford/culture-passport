@@ -263,8 +263,8 @@
       "candidate-boston-brewery-twisted-fate-danvers"
     ],
     "guidelines": "Preserve user-answered Boston brewery history. For previously unmentioned venues, first downselect by Culture Passport award criteria; do not continue generic directory-only brewery lists. Use verified historical photos, descriptions, four answer choices and a submit control; never infer attendance or exact site from beer recognition. User-confirmed visits remain public visitor candidates regardless of awards, subject to story review.",
-    "lastAnsweredCandidateId": "candidate-cambridge-verveine-cafe-bakery",
-    "lastWishlistCandidateId": "candidate-cambridge-verveine-cafe-bakery",
+    "lastAnsweredCandidateId": "candidate-boston-koji-club",
+    "lastWishlistCandidateId": "candidate-boston-koji-club",
     "notVisitedWishlistBrands": [
       "Night Shift Brewing (Greater Boston)",
       "Lamplighter Brewing Co. (Greater Boston)",
@@ -326,7 +326,12 @@
       "Talulla",
       "Comfort Kitchen",
       "Tonino",
-      "Verveine Cafe & Bakery"
+      "Verveine Cafe & Bakery",
+      "La Padrona",
+      "Lenox Sophia",
+      "Lê Madeline",
+      "Zurito",
+      "The Koji Club"
     ],
     "outOfOrderAnswers": [
       {
@@ -368,11 +373,11 @@
       }
     ],
     "nextFiveCandidates": [
-      "La Padrona",
-      "Lenox Sophia",
-      "Lê Madeline",
-      "Zurito",
-      "The Koji Club"
+      "Equal Measure",
+      "Merai",
+      "Select Oyster Bar",
+      "Nightshade Noodle Bar",
+      "Urban Hearth"
     ],
     "rapidFireRounds": [
       {
@@ -2284,6 +2289,132 @@
             "notes": "No attendance or visit date; selected Wishlist. Award recipient may be a chef or a venue; do not transfer individual award to the restaurant."
           }
         ]
+      },
+      {
+        "id": "boston-jbf-2026-five-2026-11-28-14",
+        "recordedOn": "2026-11-28",
+        "answers": [
+          {
+            "candidateId": "candidate-boston-la-padrona",
+            "name": "La Padrona",
+            "attendance": "not_visited",
+            "futureWishlist": true,
+            "certainty": "explicit_nonattendance_by_wishlist_convention",
+            "siteVisited": null,
+            "visitDate": null,
+            "visitPeriod": null,
+            "sourceQuote": "La Padrona Boston: Wishlist",
+            "recognitionEvidence": [
+              {
+                "organization": "James Beard Foundation",
+                "year": 2026,
+                "awardType": "jbf_semifinalist",
+                "category": "Best Chef: Northeast",
+                "result": "semifinalist",
+                "recipient": "Amarilys Colón, La Padrona, Boston, MA",
+                "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+                "relationship": "Chef Amarilys Colón was a semifinalist while at La Padrona. Not a restaurant-level JBF award or proof of visit."
+              }
+            ],
+            "notes": "Individual chef/beverage professional recognition, not an award to the venue or evidence of attendance."
+          },
+          {
+            "candidateId": "candidate-boston-lenox-sophia",
+            "name": "Lenox Sophia",
+            "attendance": "not_visited",
+            "futureWishlist": true,
+            "certainty": "explicit_nonattendance_by_wishlist_convention",
+            "siteVisited": null,
+            "visitDate": null,
+            "visitPeriod": null,
+            "sourceQuote": "Lenox Sophia: Wishlist",
+            "recognitionEvidence": [
+              {
+                "organization": "James Beard Foundation",
+                "year": 2026,
+                "awardType": "jbf_semifinalist",
+                "category": "Best Chef: Northeast",
+                "result": "semifinalist",
+                "recipient": "Shi Mei, Lenox Sophia, Boston, MA",
+                "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+                "relationship": "Chef Shi Mei individually recognized, not a venue-level prize and not proof of attendance."
+              }
+            ],
+            "notes": "Individual chef/beverage professional recognition, not an award to the venue or evidence of attendance."
+          },
+          {
+            "candidateId": "candidate-quincy-le-madeline",
+            "name": "Lê Madeline",
+            "attendance": "not_visited",
+            "futureWishlist": true,
+            "certainty": "explicit_nonattendance_by_wishlist_convention",
+            "siteVisited": null,
+            "visitDate": null,
+            "visitPeriod": null,
+            "sourceQuote": "Lê Madeline: Wishlist",
+            "recognitionEvidence": [
+              {
+                "organization": "James Beard Foundation",
+                "year": 2026,
+                "awardType": "jbf_semifinalist",
+                "category": "Best Chef: Northeast",
+                "result": "semifinalist",
+                "recipient": "Peter Nguyen, Lê Madeline, Quincy, MA",
+                "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+                "relationship": "Chef Peter Nguyen individually recognized while at the named restaurant, not a venue-level prize or visit."
+              }
+            ],
+            "notes": "Individual chef/beverage professional recognition, not an award to the venue or evidence of attendance."
+          },
+          {
+            "candidateId": "candidate-boston-zurito",
+            "name": "Zurito",
+            "attendance": "not_visited",
+            "futureWishlist": true,
+            "certainty": "explicit_nonattendance_by_wishlist_convention",
+            "siteVisited": null,
+            "visitDate": null,
+            "visitPeriod": null,
+            "sourceQuote": "ZURiTO: Wishlist",
+            "recognitionEvidence": [
+              {
+                "organization": "James Beard Foundation",
+                "year": 2026,
+                "awardType": "jbf_semifinalist",
+                "category": "Outstanding Professional in Beverage Service",
+                "result": "semifinalist",
+                "recipient": "Nader Asgari-Tari, Zurito, Boston, MA",
+                "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+                "relationship": "Wine director Nader Asgari-Tari individually recognized, not a restaurant/bar trophy or attendance proof."
+              }
+            ],
+            "notes": "Individual chef/beverage professional recognition, not an award to the venue or evidence of attendance."
+          },
+          {
+            "candidateId": "candidate-boston-koji-club",
+            "name": "The Koji Club",
+            "attendance": "not_visited",
+            "futureWishlist": true,
+            "certainty": "explicit_nonattendance_by_wishlist_convention",
+            "siteVisited": null,
+            "visitDate": null,
+            "visitPeriod": null,
+            "sourceQuote": "The Koji Club: Wishlist",
+            "recognitionEvidence": [
+              {
+                "organization": "James Beard Foundation",
+                "year": 2026,
+                "awardType": "jbf_semifinalist",
+                "category": "Outstanding Professional in Beverage Service",
+                "result": "semifinalist",
+                "recipient": "Alyssa Mikiko DiPasquale, The Koji Club, Boston, MA",
+                "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+                "relationship": "Owner/sake professional Alyssa Mikiko DiPasquale individually recognized, not a standalone venue award or visit."
+              }
+            ],
+            "notes": "Individual chef/beverage professional recognition, not an award to the venue or evidence of attendance."
+          }
+        ]
       }
     ],
     "historicalInterestOnly": [
@@ -2390,134 +2521,137 @@
     ],
     "nextFiveVerifiedLeadSources": [
       {
-        "id": "candidate-boston-la-padrona",
-        "name": "La Padrona",
-        "category": "dining",
-        "location": {
-          "address": "38 Trinity Place",
-          "city": "Boston",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://www.lapadronaboston.com/",
-        "feature": "Glamorous two-level Italian dining room at Raffles Boston, with handmade pasta, large-format mains, cocktails and dramatic interiors.",
-        "recognitions": [
-          {
-            "organization": "James Beard Foundation",
-            "year": 2026,
-            "awardType": "jbf_semifinalist",
-            "category": "Best Chef: Northeast",
-            "result": "semifinalist",
-            "recipient": "Amarilys Colón, La Padrona, Boston, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
-            "relationship": "Chef Amarilys Colón was a semifinalist while at La Padrona. Not a restaurant-level JBF award or proof of visit."
-          }
-        ],
-        "screeningTier": "james_beard_chef_semifinalist"
-      },
-      {
-        "id": "candidate-boston-lenox-sophia",
-        "name": "Lenox Sophia",
-        "category": "dining",
-        "location": {
-          "address": "87 A Street",
-          "city": "Boston",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://www.lenoxsophia.com/",
-        "feature": "Very small South Boston BYOB prix-fixe restaurant with a five-course seasonal menu and chef's counter.",
-        "recognitions": [
-          {
-            "organization": "James Beard Foundation",
-            "year": 2026,
-            "awardType": "jbf_semifinalist",
-            "category": "Best Chef: Northeast",
-            "result": "semifinalist",
-            "recipient": "Shi Mei, Lenox Sophia, Boston, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
-            "relationship": "Chef Shi Mei individually recognized, not a venue-level prize and not proof of attendance."
-          }
-        ],
-        "screeningTier": "james_beard_chef_semifinalist"
-      },
-      {
-        "id": "candidate-quincy-le-madeline",
-        "name": "Lê Madeline",
-        "category": "dining",
-        "location": {
-          "address": "409 Hancock Street",
-          "city": "Quincy",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://www.lemadeline.com/",
-        "feature": "Contemporary Vietnamese seafood-forward cooking evolving from Pho Linh, featuring creative Vietnamese-Cajun noodles and cocktails.",
-        "recognitions": [
-          {
-            "organization": "James Beard Foundation",
-            "year": 2026,
-            "awardType": "jbf_semifinalist",
-            "category": "Best Chef: Northeast",
-            "result": "semifinalist",
-            "recipient": "Peter Nguyen, Lê Madeline, Quincy, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
-            "relationship": "Chef Peter Nguyen individually recognized while at the named restaurant, not a venue-level prize or visit."
-          }
-        ],
-        "screeningTier": "james_beard_chef_semifinalist"
-      },
-      {
-        "id": "candidate-boston-zurito",
-        "name": "Zurito",
-        "category": "dining",
-        "location": {
-          "address": "26 Charles Street",
-          "city": "Boston",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://www.zuritoboston.com/",
-        "feature": "Basque-inspired Beacon Hill pintxos bar with wines, vermouth and tapas-sized plates.",
-        "recognitions": [
-          {
-            "organization": "James Beard Foundation",
-            "year": 2026,
-            "awardType": "jbf_semifinalist",
-            "category": "Outstanding Professional in Beverage Service",
-            "result": "semifinalist",
-            "recipient": "Nader Asgari-Tari, Zurito, Boston, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
-            "relationship": "Wine director Nader Asgari-Tari individually recognized, not a restaurant/bar trophy or attendance proof."
-          }
-        ],
-        "screeningTier": "james_beard_beverage_professional_semifinalist"
-      },
-      {
-        "id": "candidate-boston-koji-club",
-        "name": "The Koji Club",
+        "id": "candidate-boston-equal-measure",
+        "name": "Equal Measure",
         "category": "bar",
         "location": {
-          "address": "525 Western Avenue",
+          "address": "775 Beacon Street",
           "city": "Boston",
           "region": "Massachusetts",
           "country": "USA"
         },
-        "website": "https://www.thekojiclub.com/",
-        "feature": "Small sake-focused bar at Charles River Speedway in Brighton, offering sake flights, Japanese-style bar snacks and tasting events.",
+        "website": "https://www.equalmeasurebos.com/",
+        "feature": "Fenway craft-cocktail lounge adjacent to Eastern Standard; seasonal drinks and refined snacks.",
         "recognitions": [
           {
             "organization": "James Beard Foundation",
-            "year": 2026,
+            "year": 2025,
             "awardType": "jbf_semifinalist",
-            "category": "Outstanding Professional in Beverage Service",
+            "category": "Best New Bar",
             "result": "semifinalist",
-            "recipient": "Alyssa Mikiko DiPasquale, The Koji Club, Boston, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
-            "relationship": "Owner/sake professional Alyssa Mikiko DiPasquale individually recognized, not a standalone venue award or visit."
+            "recipient": "Equal Measure, Boston, MA",
+            "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
+            "relationship": "Named bar-level recognition; not proof of attendance."
           }
         ],
-        "screeningTier": "james_beard_beverage_professional_semifinalist"
+        "screeningTier": "james_beard_venue_semifinalist"
+      },
+      {
+        "id": "candidate-brookline-merai",
+        "name": "Merai",
+        "category": "bar",
+        "location": {
+          "address": "14 Harvard Street",
+          "city": "Brookline",
+          "region": "Massachusetts",
+          "country": "USA"
+        },
+        "website": "https://www.meraibar.com/",
+        "feature": "Thai-influenced cocktail bar with playful snacks and an intimate dive-bar atmosphere.",
+        "recognitions": [
+          {
+            "organization": "James Beard Foundation",
+            "year": 2025,
+            "awardType": "jbf_finalist",
+            "category": "Best New Bar",
+            "result": "finalist",
+            "recipient": "Merai, Brookline, MA",
+            "sourceUrl": "https://www.jamesbeard.org/stories/2025-james-beard-awards-restaurant-and-chef-nominees",
+            "relationship": "Named bar-level finalist; not a win or proof of attendance."
+          }
+        ],
+        "screeningTier": "james_beard_venue_finalist"
+      },
+      {
+        "id": "candidate-boston-select-oyster-bar",
+        "name": "Select Oyster Bar",
+        "category": "dining",
+        "location": {
+          "address": "50 Gloucester Street",
+          "city": "Boston",
+          "region": "Massachusetts",
+          "country": "USA"
+        },
+        "website": "https://www.selectboston.com/",
+        "feature": "Back Bay raw bar with New England oysters, crudo and Mediterranean-inspired seafood.",
+        "recognitions": [
+          {
+            "organization": "James Beard Foundation",
+            "year": 2025,
+            "awardType": "jbf_semifinalist",
+            "category": "Best Chef: Northeast",
+            "result": "semifinalist",
+            "recipient": "Michael Serpa, Select Oyster, Boston, MA",
+            "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
+            "relationship": "Chef-in-post recognition, not a restaurant award or evidence of a visit."
+          }
+        ],
+        "screeningTier": "james_beard_chef_semifinalist"
+      },
+      {
+        "id": "candidate-lynn-nightshade-noodle-bar",
+        "name": "Nightshade Noodle Bar",
+        "category": "dining",
+        "location": {
+          "address": "73 Exchange Street",
+          "city": "Lynn",
+          "region": "Massachusetts",
+          "country": "USA"
+        },
+        "website": "https://nightshadenoodlebar.com/",
+        "feature": "French-Vietnamese tasting menus, creative seafood and noodles, tropical interior.",
+        "recognitions": [
+          {
+            "organization": "James Beard Foundation",
+            "year": 2025,
+            "awardType": "jbf_semifinalist",
+            "category": "Best Chef: Northeast",
+            "result": "semifinalist",
+            "recipient": "Rachel Miller, Nightshade Noodle Bar, Lynn, MA",
+            "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
+            "relationship": "Individual chef recognition associated with this restaurant."
+          }
+        ],
+        "screeningTier": "james_beard_chef_semifinalist"
+      },
+      {
+        "id": "candidate-cambridge-urban-hearth",
+        "name": "Urban Hearth",
+        "category": "dining",
+        "location": {
+          "address": "1281 Cambridge Street",
+          "city": "Cambridge",
+          "region": "Massachusetts",
+          "country": "USA"
+        },
+        "website": "https://www.urbanhearth.net/",
+        "feature": "Seasonal New England farm-to-table restaurant, relocated to Inman Square in June 2026 from North Cambridge.",
+        "recognitions": [
+          {
+            "organization": "James Beard Foundation",
+            "year": 2025,
+            "awardType": "jbf_finalist",
+            "category": "Best Chef: Northeast",
+            "result": "finalist",
+            "recipient": "Erin Miller, Urban Hearth, Cambridge, MA",
+            "sourceUrl": "https://www.jamesbeard.org/stories/2025-james-beard-awards-restaurant-and-chef-nominees",
+            "relationship": "2025 chef finalist while Urban Hearth operated at 2263 Massachusetts Avenue; current location is a 2026 relocation, not the award-era site."
+          }
+        ],
+        "screeningTier": "james_beard_chef_finalist",
+        "venueScope": "metro_brand",
+        "formerAddress": "2263 Massachusetts Avenue, Cambridge, MA",
+        "relocationSource": "https://www.urbanhearth.net/about/"
       }
     ]
   },
@@ -2527,7 +2661,7 @@
     "Greater Boston brewery retrospective",
     "Other named cities and historical craft brewery venues"
   ],
-  "lastUserStatement": "Boston Round 13 all five explicit not-visited future wishes: Sumiao Hunan Kitchen, Talulla, Comfort Kitchen, Tonino, Verveine Cafe & Bakery. Round 14 prequalified five new JBF chef/beverage-professional venues. Independently, The Town Company now confirmed visited Nov 28, 2026.",
+  "lastUserStatement": "Round 14 five wishlist responses; no confirmed visits. Round 15 five independently verified 2025 James Beard candidates; closed Chickadee deferred from active-venue batch; Urban Hearth's award-era and current locations distinguished.",
   "confirmedSiteVisits": [
     {
       "id": "brewery-site-harpoon-seaport",
@@ -2697,139 +2831,142 @@
         "previousAnswersUnchanged": true
       }
     ],
-    "nextCuratedBatchId": "boston-jbf-2026-five-2026-11-28-14",
+    "nextCuratedBatchId": "boston-jbf-2025-five-2026-11-28-15",
     "nextCuratedBatch": [
       {
-        "id": "candidate-boston-la-padrona",
-        "name": "La Padrona",
-        "category": "dining",
-        "location": {
-          "address": "38 Trinity Place",
-          "city": "Boston",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://www.lapadronaboston.com/",
-        "feature": "Glamorous two-level Italian dining room at Raffles Boston, with handmade pasta, large-format mains, cocktails and dramatic interiors.",
-        "recognitions": [
-          {
-            "organization": "James Beard Foundation",
-            "year": 2026,
-            "awardType": "jbf_semifinalist",
-            "category": "Best Chef: Northeast",
-            "result": "semifinalist",
-            "recipient": "Amarilys Colón, La Padrona, Boston, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
-            "relationship": "Chef Amarilys Colón was a semifinalist while at La Padrona. Not a restaurant-level JBF award or proof of visit."
-          }
-        ],
-        "screeningTier": "james_beard_chef_semifinalist"
-      },
-      {
-        "id": "candidate-boston-lenox-sophia",
-        "name": "Lenox Sophia",
-        "category": "dining",
-        "location": {
-          "address": "87 A Street",
-          "city": "Boston",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://www.lenoxsophia.com/",
-        "feature": "Very small South Boston BYOB prix-fixe restaurant with a five-course seasonal menu and chef's counter.",
-        "recognitions": [
-          {
-            "organization": "James Beard Foundation",
-            "year": 2026,
-            "awardType": "jbf_semifinalist",
-            "category": "Best Chef: Northeast",
-            "result": "semifinalist",
-            "recipient": "Shi Mei, Lenox Sophia, Boston, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
-            "relationship": "Chef Shi Mei individually recognized, not a venue-level prize and not proof of attendance."
-          }
-        ],
-        "screeningTier": "james_beard_chef_semifinalist"
-      },
-      {
-        "id": "candidate-quincy-le-madeline",
-        "name": "Lê Madeline",
-        "category": "dining",
-        "location": {
-          "address": "409 Hancock Street",
-          "city": "Quincy",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://www.lemadeline.com/",
-        "feature": "Contemporary Vietnamese seafood-forward cooking evolving from Pho Linh, featuring creative Vietnamese-Cajun noodles and cocktails.",
-        "recognitions": [
-          {
-            "organization": "James Beard Foundation",
-            "year": 2026,
-            "awardType": "jbf_semifinalist",
-            "category": "Best Chef: Northeast",
-            "result": "semifinalist",
-            "recipient": "Peter Nguyen, Lê Madeline, Quincy, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
-            "relationship": "Chef Peter Nguyen individually recognized while at the named restaurant, not a venue-level prize or visit."
-          }
-        ],
-        "screeningTier": "james_beard_chef_semifinalist"
-      },
-      {
-        "id": "candidate-boston-zurito",
-        "name": "Zurito",
-        "category": "dining",
-        "location": {
-          "address": "26 Charles Street",
-          "city": "Boston",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://www.zuritoboston.com/",
-        "feature": "Basque-inspired Beacon Hill pintxos bar with wines, vermouth and tapas-sized plates.",
-        "recognitions": [
-          {
-            "organization": "James Beard Foundation",
-            "year": 2026,
-            "awardType": "jbf_semifinalist",
-            "category": "Outstanding Professional in Beverage Service",
-            "result": "semifinalist",
-            "recipient": "Nader Asgari-Tari, Zurito, Boston, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
-            "relationship": "Wine director Nader Asgari-Tari individually recognized, not a restaurant/bar trophy or attendance proof."
-          }
-        ],
-        "screeningTier": "james_beard_beverage_professional_semifinalist"
-      },
-      {
-        "id": "candidate-boston-koji-club",
-        "name": "The Koji Club",
+        "id": "candidate-boston-equal-measure",
+        "name": "Equal Measure",
         "category": "bar",
         "location": {
-          "address": "525 Western Avenue",
+          "address": "775 Beacon Street",
           "city": "Boston",
           "region": "Massachusetts",
           "country": "USA"
         },
-        "website": "https://www.thekojiclub.com/",
-        "feature": "Small sake-focused bar at Charles River Speedway in Brighton, offering sake flights, Japanese-style bar snacks and tasting events.",
+        "website": "https://www.equalmeasurebos.com/",
+        "feature": "Fenway craft-cocktail lounge adjacent to Eastern Standard; seasonal drinks and refined snacks.",
         "recognitions": [
           {
             "organization": "James Beard Foundation",
-            "year": 2026,
+            "year": 2025,
             "awardType": "jbf_semifinalist",
-            "category": "Outstanding Professional in Beverage Service",
+            "category": "Best New Bar",
             "result": "semifinalist",
-            "recipient": "Alyssa Mikiko DiPasquale, The Koji Club, Boston, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
-            "relationship": "Owner/sake professional Alyssa Mikiko DiPasquale individually recognized, not a standalone venue award or visit."
+            "recipient": "Equal Measure, Boston, MA",
+            "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
+            "relationship": "Named bar-level recognition; not proof of attendance."
           }
         ],
-        "screeningTier": "james_beard_beverage_professional_semifinalist"
+        "screeningTier": "james_beard_venue_semifinalist"
+      },
+      {
+        "id": "candidate-brookline-merai",
+        "name": "Merai",
+        "category": "bar",
+        "location": {
+          "address": "14 Harvard Street",
+          "city": "Brookline",
+          "region": "Massachusetts",
+          "country": "USA"
+        },
+        "website": "https://www.meraibar.com/",
+        "feature": "Thai-influenced cocktail bar with playful snacks and an intimate dive-bar atmosphere.",
+        "recognitions": [
+          {
+            "organization": "James Beard Foundation",
+            "year": 2025,
+            "awardType": "jbf_finalist",
+            "category": "Best New Bar",
+            "result": "finalist",
+            "recipient": "Merai, Brookline, MA",
+            "sourceUrl": "https://www.jamesbeard.org/stories/2025-james-beard-awards-restaurant-and-chef-nominees",
+            "relationship": "Named bar-level finalist; not a win or proof of attendance."
+          }
+        ],
+        "screeningTier": "james_beard_venue_finalist"
+      },
+      {
+        "id": "candidate-boston-select-oyster-bar",
+        "name": "Select Oyster Bar",
+        "category": "dining",
+        "location": {
+          "address": "50 Gloucester Street",
+          "city": "Boston",
+          "region": "Massachusetts",
+          "country": "USA"
+        },
+        "website": "https://www.selectboston.com/",
+        "feature": "Back Bay raw bar with New England oysters, crudo and Mediterranean-inspired seafood.",
+        "recognitions": [
+          {
+            "organization": "James Beard Foundation",
+            "year": 2025,
+            "awardType": "jbf_semifinalist",
+            "category": "Best Chef: Northeast",
+            "result": "semifinalist",
+            "recipient": "Michael Serpa, Select Oyster, Boston, MA",
+            "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
+            "relationship": "Chef-in-post recognition, not a restaurant award or evidence of a visit."
+          }
+        ],
+        "screeningTier": "james_beard_chef_semifinalist"
+      },
+      {
+        "id": "candidate-lynn-nightshade-noodle-bar",
+        "name": "Nightshade Noodle Bar",
+        "category": "dining",
+        "location": {
+          "address": "73 Exchange Street",
+          "city": "Lynn",
+          "region": "Massachusetts",
+          "country": "USA"
+        },
+        "website": "https://nightshadenoodlebar.com/",
+        "feature": "French-Vietnamese tasting menus, creative seafood and noodles, tropical interior.",
+        "recognitions": [
+          {
+            "organization": "James Beard Foundation",
+            "year": 2025,
+            "awardType": "jbf_semifinalist",
+            "category": "Best Chef: Northeast",
+            "result": "semifinalist",
+            "recipient": "Rachel Miller, Nightshade Noodle Bar, Lynn, MA",
+            "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
+            "relationship": "Individual chef recognition associated with this restaurant."
+          }
+        ],
+        "screeningTier": "james_beard_chef_semifinalist"
+      },
+      {
+        "id": "candidate-cambridge-urban-hearth",
+        "name": "Urban Hearth",
+        "category": "dining",
+        "location": {
+          "address": "1281 Cambridge Street",
+          "city": "Cambridge",
+          "region": "Massachusetts",
+          "country": "USA"
+        },
+        "website": "https://www.urbanhearth.net/",
+        "feature": "Seasonal New England farm-to-table restaurant, relocated to Inman Square in June 2026 from North Cambridge.",
+        "recognitions": [
+          {
+            "organization": "James Beard Foundation",
+            "year": 2025,
+            "awardType": "jbf_finalist",
+            "category": "Best Chef: Northeast",
+            "result": "finalist",
+            "recipient": "Erin Miller, Urban Hearth, Cambridge, MA",
+            "sourceUrl": "https://www.jamesbeard.org/stories/2025-james-beard-awards-restaurant-and-chef-nominees",
+            "relationship": "2025 chef finalist while Urban Hearth operated at 2263 Massachusetts Avenue; current location is a 2026 relocation, not the award-era site."
+          }
+        ],
+        "screeningTier": "james_beard_chef_finalist",
+        "venueScope": "metro_brand",
+        "formerAddress": "2263 Massachusetts Avenue, Cambridge, MA",
+        "relocationSource": "https://www.urbanhearth.net/about/"
       }
     ],
-    "lastCompletedBatchId": "boston-criteria-qualified-mixed-2026-11-28-13"
+    "lastCompletedBatchId": "boston-jbf-2026-five-2026-11-28-14"
   }
 }
