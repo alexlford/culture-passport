@@ -52,7 +52,7 @@
           "awardType": "editorial_restaurant_award",
           "sourceUrl": "https://www.bostonmagazine.com/best-of-boston-archive/2018/fishermens-view/",
           "relationship": "Award presented to the named restaurant; not evidence of date, dish, or personal attendance.",
-          "timingRelativeToVisit": "award predates a visit of unknown date; no visit-era inference"
+          "timingRelativeToVisit": "unknown"
         },
         {
           "organization": "OnCape Magazine",
@@ -63,7 +63,7 @@
           "awardType": "editorial_restaurant_award",
           "sourceUrl": "https://oncapemagazine.com/2022-winners/",
           "relationship": "Named winner in publisher's Cape Cod dining category; not a Michelin/JBF honor nor visit timing.",
-          "timingRelativeToVisit": "award predates a visit of unknown date; no visit-era inference"
+          "timingRelativeToVisit": "unknown"
         }
       ]
     }
@@ -72,7 +72,7 @@
     "dining-the-town-company-kansas-city-2026-11-28",
     "dining-fishermens-view-sandwich-cape-cod-date-unknown"
   ],
-  "publicationReview": "pending; not approved by automation",
+  "publicationReview": "Approved for minimal confirmed visitor stories by explicit user release request, 2026-11-28.",
   "guards": [
     "Do not infer dishes/party beyond 'we'",
     "Cape visit date unknown, not today's date",

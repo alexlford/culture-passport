@@ -383,7 +383,7 @@ cape_record = next(r for r in records if r["id"] == cape["confirmedVisitId"])
 assert cape_record["status"] == "confirmed" and cape_record["visit"]["date"] is None
 assert {x["year"] for x in cape_record["recognitions"]} == {2018, 2022}
 assert {x["result"] for x in cape_record["recognitions"]} == {"winner"}
-assert all(x["id"] in publication_reviews and publication_reviews[x["id"]]["status"] == "pending" for x in (cape_record, next(r for r in records if r["id"] == town["confirmedVisitId"])))
+assert all(x["id"] in publication_reviews and publication_reviews[x["id"]]["status"] == "approved" for x in (cape_record, next(r for r in records if r["id"] == town["confirmedVisitId"])))
 cape_memory = next(m for m in interview_data["memoryLeads"] if m["id"] == "boston-cape-cod-seafood-unknown")
 assert cape_memory["venueIdentityConfirmed"] and cape_memory["confirmedVisitId"] == cape_record["id"] and cape_memory["visitDate"] is None
 assert sum(w["candidateId"] == town["id"] for w in wishlist["entries"]) == 1
