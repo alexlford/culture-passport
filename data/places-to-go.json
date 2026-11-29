@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "classification": "private_research",
   "title": "Places I'd like to go",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "purpose": "Places Alex explicitly wants to visit, with future intent recorded separately from experience and award-watchlist ledgers.",
   "entries": [
     {
@@ -4990,6 +4990,194 @@
       ],
       "formerAddress": "2263 Massachusetts Avenue, Cambridge, MA",
       "relocationSource": "https://www.urbanhearth.net/about/"
+    },
+    {
+      "id": "want-to-visit-maui-mala-ocean-tavern-lahaina",
+      "candidateId": "candidate-maui-mala-ocean-tavern-lahaina",
+      "name": "Māla Ocean Tavern",
+      "category": "dining",
+      "venueType": "restaurant",
+      "status": "want_to_visit",
+      "visitStatus": "not_visited",
+      "addedOn": "2026-11-29",
+      "area": "Maui, Hawaiʻi",
+      "venueScope": "specific_venue",
+      "location": {
+        "address": "1307 Front Street",
+        "city": "Lahaina",
+        "region": "Hawaiʻi",
+        "country": "USA"
+      },
+      "website": "https://malatavern.com/contact",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "source": {
+        "type": "direct_user_response",
+        "date": "2026-11-29",
+        "quote": "Māla Ocean Tavern · Wishlist",
+        "context": "Culture Passport Maui Round 1"
+      },
+      "userNote": "I have not visited, but want to go.",
+      "desiredVisitDate": null,
+      "recognitions": [
+        {
+          "organization": "HONOLULU Magazine",
+          "year": 2026,
+          "awardType": "hale_aina",
+          "category": "Best Maui Restaurant",
+          "result": "gold",
+          "recipient": "Mala Ocean Tavern",
+          "sourceUrl": "https://www.honolulumagazine.com/hale-aina-award-winners-the-best-restaurants-in-hawaii/",
+          "relationship": "Restaurant-level regional award."
+        }
+      ]
+    },
+    {
+      "id": "want-to-visit-maui-sale-pepe-lahaina",
+      "candidateId": "candidate-maui-sale-pepe-lahaina",
+      "name": "Sale Pepe Pizzeria e Cucina (Lahaina)",
+      "category": "dining",
+      "venueType": "restaurant",
+      "status": "want_to_visit",
+      "visitStatus": "not_visited",
+      "addedOn": "2026-11-29",
+      "area": "Maui, Hawaiʻi",
+      "venueScope": "specific_venue",
+      "location": {
+        "address": "157 Kupuohi Street, Suite J1",
+        "city": "Lahaina",
+        "region": "Hawaiʻi",
+        "country": "USA"
+      },
+      "website": "https://www.salepepemaui.com/",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "source": {
+        "type": "direct_user_response",
+        "date": "2026-11-29",
+        "quote": "Sale Pepe · Wishlist",
+        "context": "Culture Passport Maui Round 1"
+      },
+      "userNote": "I have not visited, but want to go.",
+      "desiredVisitDate": null,
+      "recognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "awardType": "jbf_semifinalist",
+          "category": "Best Chef: Northwest & Pacific",
+          "result": "semifinalist",
+          "recipient": "Michele Di Bari, Sale Pepe, Lahaina, HI",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "relationship": "Chef-in-post recognition."
+        }
+      ]
+    },
+    {
+      "id": "want-to-visit-maui-tiffanys-wailuku",
+      "candidateId": "candidate-maui-tiffanys-wailuku",
+      "name": "Tiffany's Restaurant & Bar (Wailuku)",
+      "category": "dining",
+      "venueType": "restaurant",
+      "status": "want_to_visit",
+      "visitStatus": "not_visited",
+      "addedOn": "2026-11-29",
+      "area": "Maui, Hawaiʻi",
+      "venueScope": "specific_venue",
+      "location": {
+        "address": "1424 Lower Main Street",
+        "city": "Wailuku",
+        "region": "Hawaiʻi",
+        "country": "USA"
+      },
+      "website": "https://tiffanysmaui.com/",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "source": {
+        "type": "direct_user_response",
+        "date": "2026-11-29",
+        "quote": "Tiffany’s · Wishlist",
+        "context": "Culture Passport Maui Round 1"
+      },
+      "userNote": "I have not visited, but want to go.",
+      "desiredVisitDate": null,
+      "recognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "awardType": "jbf_semifinalist",
+          "category": "Best Chef: Northwest & Pacific",
+          "result": "semifinalist",
+          "recipient": "Sheldon Simeon, Tiffany’s Restaurant and Bar, Wailuku, HI",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "relationship": "Chef-in-post recognition."
+        },
+        {
+          "organization": "James Beard Foundation",
+          "year": 2025,
+          "awardType": "jbf_semifinalist",
+          "category": "Best Chef: Northwest & Pacific",
+          "result": "semifinalist",
+          "recipient": "Sheldon Simeon, Tiffany’s Restaurant and Bar, Wailuku, HI",
+          "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
+          "relationship": "Chef-in-post recognition."
+        }
+      ]
+    },
+    {
+      "id": "want-to-visit-maui-mamas-fish-house-paia",
+      "candidateId": "candidate-maui-mamas-fish-house-paia",
+      "name": "Mama’s Fish House",
+      "category": "dining",
+      "venueType": "restaurant",
+      "status": "want_to_visit",
+      "visitStatus": "not_visited",
+      "addedOn": "2026-11-29",
+      "area": "Maui, Hawaiʻi",
+      "venueScope": "specific_venue",
+      "location": {
+        "address": "799 Poho Place",
+        "city": "Pāʻia",
+        "region": "Hawaiʻi",
+        "country": "USA"
+      },
+      "website": "https://mamasfishhouse.com/",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "source": {
+        "type": "direct_user_response",
+        "date": "2026-11-29",
+        "quote": "Mama’s Fish House · Wishlist",
+        "context": "Culture Passport Maui Round 1"
+      },
+      "userNote": "I have not visited, but want to go.",
+      "desiredVisitDate": null,
+      "recognitions": [
+        {
+          "organization": "HONOLULU Magazine",
+          "year": 2026,
+          "awardType": "hale_aina",
+          "category": "Best Maui Restaurant",
+          "result": "silver",
+          "recipient": "Mama’s Fish House",
+          "sourceUrl": "https://www.honolulumagazine.com/hale-aina-award-winners-the-best-restaurants-in-hawaii/",
+          "relationship": "Restaurant-level regional award."
+        },
+        {
+          "organization": "HONOLULU Magazine",
+          "year": 2025,
+          "awardType": "hale_aina",
+          "category": "Best Maui Restaurant",
+          "result": "gold",
+          "recipient": "Mama’s Fish House",
+          "sourceUrl": "https://www.honolulumagazine.com/2025-hale-aina-award-winners/",
+          "relationship": "Restaurant-level regional award."
+        }
+      ]
     }
   ],
   "interviewConvention": {

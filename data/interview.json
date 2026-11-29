@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "purpose": "Interview leads only, not evidence of actual visit",
   "periods": {
     "Baltimore": "2018–2021",
@@ -8941,7 +8941,7 @@
       "name": "Tiffany's Restaurant & Bar (Wailuku)",
       "venueType": "restaurant",
       "addressHint": "1424 Lower Main Street, Wailuku, HI 96793",
-      "visitStatus": "unreviewed",
+      "visitStatus": "not_visited",
       "researchStatus": "official_foundation_award_semifinalist_verified",
       "awardFamily": "beard",
       "recognitionYear": 2026,
@@ -8967,7 +8967,38 @@
           "imageRights": "unverified",
           "renderMode": "source_link_only"
         }
-      ]
+      ],
+      "wantsToVisit": true,
+      "reviewedOn": "2026-11-29",
+      "reviewSource": "Culture Passport Maui Round 1: Tiffany’s · Wishlist",
+      "reviewCertainty": "explicit_nonvisit_with_wishlist_intent",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "recognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "awardType": "jbf_semifinalist",
+          "category": "Best Chef: Northwest & Pacific",
+          "result": "semifinalist",
+          "recipient": "Sheldon Simeon, Tiffany’s Restaurant and Bar, Wailuku, HI",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "relationship": "Chef-in-post recognition."
+        },
+        {
+          "organization": "James Beard Foundation",
+          "year": 2025,
+          "awardType": "jbf_semifinalist",
+          "category": "Best Chef: Northwest & Pacific",
+          "result": "semifinalist",
+          "recipient": "Sheldon Simeon, Tiffany’s Restaurant and Bar, Wailuku, HI",
+          "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
+          "relationship": "Chef-in-post recognition."
+        }
+      ],
+      "futureVisitStatus": "want_to_visit",
+      "wishlistEntryId": "want-to-visit-maui-tiffanys-wailuku"
     },
     {
       "id": "candidate-maui-sale-pepe-lahaina",
@@ -8975,7 +9006,7 @@
       "name": "Sale Pepe Pizzeria e Cucina (Lahaina)",
       "venueType": "restaurant",
       "addressHint": "Current: 157 Kupuohi Street, Suite J1, Lahaina, HI 96761; historical pre-August 2023 Front Street-area restaurant destroyed in Lahaina wildfire",
-      "visitStatus": "unreviewed",
+      "visitStatus": "not_visited",
       "researchStatus": "official_foundation_award_semifinalist_verified",
       "awardFamily": "beard",
       "recognitionYear": 2026,
@@ -9001,7 +9032,28 @@
           "imageRights": "unverified",
           "renderMode": "source_link_only"
         }
-      ]
+      ],
+      "wantsToVisit": true,
+      "reviewedOn": "2026-11-29",
+      "reviewSource": "Culture Passport Maui Round 1: Sale Pepe · Wishlist",
+      "reviewCertainty": "explicit_nonvisit_with_wishlist_intent",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "recognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "awardType": "jbf_semifinalist",
+          "category": "Best Chef: Northwest & Pacific",
+          "result": "semifinalist",
+          "recipient": "Michele Di Bari, Sale Pepe, Lahaina, HI",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "relationship": "Chef-in-post recognition."
+        }
+      ],
+      "futureVisitStatus": "want_to_visit",
+      "wishlistEntryId": "want-to-visit-maui-sale-pepe-lahaina"
     },
     {
       "id": "candidate-kc-westport-cafe-bar",
@@ -10766,6 +10818,182 @@
         "note": "The Front Street site is assigned from the Lahaina context. The restaurant’s location list shows the Front Street branch as closed. The 2026 readers’ choice ranking names the brand without specifying the branch.",
         "sourceUrl": "https://www.hawaiimagazine.com/2026-readers-choice-awards-maui/"
       }
+    },
+    {
+      "id": "candidate-maui-mala-ocean-tavern-lahaina",
+      "area": "Maui, Hawaiʻi",
+      "name": "Māla Ocean Tavern",
+      "category": "dining",
+      "venueType": "restaurant",
+      "addressHint": "1307 Front Street, Lahaina, HI",
+      "researchStatus": "published_venue_award_verified",
+      "awardFamily": "hale_aina",
+      "recognitionYear": 2026,
+      "recognition": "2026 Hale ʻAina Awards Best Maui Restaurant — gold.",
+      "sourceUrl": "https://malatavern.com/contact",
+      "screening": {
+        "status": "award_qualified",
+        "basis": "hale_aina_restaurant_award",
+        "evidenceUrl": "https://www.honolulumagazine.com/hale-aina-award-winners-the-best-restaurants-in-hawaii/",
+        "sourceTier": "primary_publisher",
+        "verifiedAt": "2026-11-29"
+      },
+      "interviewCue": "Oceanfront restaurant at the north end of Front Street.",
+      "photographicEvidence": [
+        {
+          "id": "mala-ocean-tavern-lahaina-official",
+          "label": "Māla Ocean Tavern official site",
+          "caption": "Official venue photography or historical site material.",
+          "photoSubject": "Māla Ocean Tavern",
+          "sourceUrl": "https://malatavern.com/contact",
+          "sourceOrganization": "Māla Ocean Tavern",
+          "imageRights": "unverified",
+          "renderMode": "source_link_only"
+        }
+      ],
+      "visitStatus": "not_visited",
+      "wantsToVisit": true,
+      "reviewedOn": "2026-11-29",
+      "reviewSource": "Culture Passport Maui Round 1: Māla Ocean Tavern · Wishlist",
+      "reviewCertainty": "explicit_nonvisit_with_wishlist_intent",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "recognitions": [
+        {
+          "organization": "HONOLULU Magazine",
+          "year": 2026,
+          "awardType": "hale_aina",
+          "category": "Best Maui Restaurant",
+          "result": "gold",
+          "recipient": "Mala Ocean Tavern",
+          "sourceUrl": "https://www.honolulumagazine.com/hale-aina-award-winners-the-best-restaurants-in-hawaii/",
+          "relationship": "Restaurant-level regional award."
+        }
+      ],
+      "futureVisitStatus": "want_to_visit",
+      "wishlistEntryId": "want-to-visit-maui-mala-ocean-tavern-lahaina"
+    },
+    {
+      "id": "candidate-maui-lahaina-grill-historic",
+      "area": "Maui, Hawaiʻi",
+      "name": "Lahaina Grill",
+      "category": "dining",
+      "venueType": "restaurant",
+      "addressHint": "127 Lahainaluna Road, Lahaina, HI",
+      "researchStatus": "published_venue_award_verified",
+      "awardFamily": "hale_aina",
+      "recognitionYear": 2021,
+      "recognition": "2021 Hale ʻAina Awards Best Maui Restaurant — gold.",
+      "sourceUrl": "https://lahainagrill.com/contact/",
+      "screening": {
+        "status": "award_qualified",
+        "basis": "hale_aina_restaurant_award",
+        "evidenceUrl": "https://www.honolulumagazine.com/2021-hale-aina-award-winners-the-best-restaurants-in-hawaii/",
+        "sourceTier": "primary_publisher",
+        "verifiedAt": "2026-11-29"
+      },
+      "interviewCue": "Historic Lahainaluna Road dining room near Front Street.",
+      "photographicEvidence": [
+        {
+          "id": "lahaina-grill-historic-official",
+          "label": "Lahaina Grill official site",
+          "caption": "Official venue photography or historical site material.",
+          "photoSubject": "Lahaina Grill",
+          "sourceUrl": "https://lahainagrill.com/contact/",
+          "sourceOrganization": "Lahaina Grill",
+          "imageRights": "unverified",
+          "renderMode": "source_link_only"
+        }
+      ],
+      "visitStatus": "maybe",
+      "wantsToVisit": null,
+      "reviewedOn": "2026-11-29",
+      "reviewSource": "Culture Passport Maui Round 1: Lahaina Grill · Maybe",
+      "reviewCertainty": "explicit_uncertainty",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "recognitions": [
+        {
+          "organization": "HONOLULU Magazine",
+          "year": 2021,
+          "awardType": "hale_aina",
+          "category": "Best Maui Restaurant",
+          "result": "gold",
+          "recipient": "Lahaina Grill",
+          "sourceUrl": "https://www.honolulumagazine.com/2021-hale-aina-award-winners-the-best-restaurants-in-hawaii/",
+          "relationship": "Restaurant-level regional award."
+        }
+      ],
+      "priority": "answered_uncertain",
+      "operatingStatus": "closed",
+      "operatingStatusSourceUrl": "https://lahainagrill.com/contact/"
+    },
+    {
+      "id": "candidate-maui-mamas-fish-house-paia",
+      "area": "Maui, Hawaiʻi",
+      "name": "Mama’s Fish House",
+      "category": "dining",
+      "venueType": "restaurant",
+      "addressHint": "799 Poho Place, Pāʻia, HI",
+      "researchStatus": "published_venue_award_verified",
+      "awardFamily": "hale_aina",
+      "recognitionYear": 2026,
+      "recognition": "2026 Hale ʻAina Awards Best Maui Restaurant — silver.",
+      "sourceUrl": "https://mamasfishhouse.com/",
+      "screening": {
+        "status": "award_qualified",
+        "basis": "hale_aina_restaurant_award",
+        "evidenceUrl": "https://www.honolulumagazine.com/hale-aina-award-winners-the-best-restaurants-in-hawaii/",
+        "sourceTier": "primary_publisher",
+        "verifiedAt": "2026-11-29"
+      },
+      "interviewCue": "North Shore seafood restaurant on the beach east of Pāʻia.",
+      "photographicEvidence": [
+        {
+          "id": "mamas-fish-house-paia-official",
+          "label": "Mama’s Fish House official site",
+          "caption": "Official venue photography or historical site material.",
+          "photoSubject": "Mama’s Fish House",
+          "sourceUrl": "https://mamasfishhouse.com/",
+          "sourceOrganization": "Mama’s Fish House",
+          "imageRights": "unverified",
+          "renderMode": "source_link_only"
+        }
+      ],
+      "visitStatus": "not_visited",
+      "wantsToVisit": true,
+      "reviewedOn": "2026-11-29",
+      "reviewSource": "Culture Passport Maui Round 1: Mama’s Fish House · Wishlist",
+      "reviewCertainty": "explicit_nonvisit_with_wishlist_intent",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "recognitions": [
+        {
+          "organization": "HONOLULU Magazine",
+          "year": 2026,
+          "awardType": "hale_aina",
+          "category": "Best Maui Restaurant",
+          "result": "silver",
+          "recipient": "Mama’s Fish House",
+          "sourceUrl": "https://www.honolulumagazine.com/hale-aina-award-winners-the-best-restaurants-in-hawaii/",
+          "relationship": "Restaurant-level regional award."
+        },
+        {
+          "organization": "HONOLULU Magazine",
+          "year": 2025,
+          "awardType": "hale_aina",
+          "category": "Best Maui Restaurant",
+          "result": "gold",
+          "recipient": "Mama’s Fish House",
+          "sourceUrl": "https://www.honolulumagazine.com/2025-hale-aina-award-winners/",
+          "relationship": "Restaurant-level regional award."
+        }
+      ],
+      "futureVisitStatus": "want_to_visit",
+      "wishlistEntryId": "want-to-visit-maui-mamas-fish-house-paia"
     }
   ],
   "source": {
@@ -11867,12 +12095,12 @@
       "highValueBatchId": "hilo-selective-high-value-baseline-2026-11-05"
     },
     "mauiHawaii": {
-      "status": "queued_unreviewed",
+      "status": "active_rapid_fire",
       "addedOn": "2026-10-31",
       "directUserRequest": "Let's add Hawaii to the list to interview. Specifically, Hilo and Maui.",
       "visitYears": null,
-      "visitClaimsEstablished": 0,
-      "interviewMode": "one_venue_at_a_time_with_historical_photos_and_four_buttons",
+      "visitClaimsEstablished": 1,
+      "interviewMode": "five_venues_with_photos_and_four_buttons",
       "responseChoices": [
         "Yes, I visited",
         "Maybe — looks familiar",
@@ -11885,8 +12113,12 @@
       "location": "Maui island",
       "note": "Track historic venues destroyed or relocated after August 2023 Lahaina fires with correct visit-era locations. Do not conflate Maui with Hilo on Hawaiʻi Island.",
       "candidateIds": [
+        "candidate-maui-mala-ocean-tavern-lahaina",
+        "candidate-maui-lahaina-grill-historic",
+        "candidate-maui-sale-pepe-lahaina",
         "candidate-maui-tiffanys-wailuku",
-        "candidate-maui-sale-pepe-lahaina"
+        "candidate-maui-mamas-fish-house-paia",
+        "candidate-maui-paia-fish-market-front-street"
       ]
     },
     "baltimore": {

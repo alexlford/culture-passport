@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "classification": "research",
+  "project": "Culture Passport",
+  "roundId": "maui-dining-five-2026-11-29-1",
+  "area": "Maui, Hawaiʻi",
+  "recordedOn": "2026-11-29",
+  "attendanceConvention": "Wishlist = not visited, wants to go",
+  "answers": [
+    {
+      "candidateId": "candidate-maui-mala-ocean-tavern-lahaina",
+      "name": "Māla Ocean Tavern",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonvisit_with_wishlist_intent",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "Māla Ocean Tavern · Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "HONOLULU Magazine",
+          "year": 2026,
+          "awardType": "hale_aina",
+          "category": "Best Maui Restaurant",
+          "result": "gold",
+          "recipient": "Mala Ocean Tavern",
+          "sourceUrl": "https://www.honolulumagazine.com/hale-aina-award-winners-the-best-restaurants-in-hawaii/",
+          "relationship": "Restaurant-level regional award."
+        }
+      ]
+    },
+    {
+      "candidateId": "candidate-maui-lahaina-grill-historic",
+      "name": "Lahaina Grill",
+      "attendance": "maybe",
+      "futureWishlist": null,
+      "certainty": "explicit_uncertainty",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "Lahaina Grill · Maybe",
+      "recognitionEvidence": [
+        {
+          "organization": "HONOLULU Magazine",
+          "year": 2021,
+          "awardType": "hale_aina",
+          "category": "Best Maui Restaurant",
+          "result": "gold",
+          "recipient": "Lahaina Grill",
+          "sourceUrl": "https://www.honolulumagazine.com/2021-hale-aina-award-winners-the-best-restaurants-in-hawaii/",
+          "relationship": "Restaurant-level regional award."
+        }
+      ]
+    },
+    {
+      "candidateId": "candidate-maui-sale-pepe-lahaina",
+      "name": "Sale Pepe",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonvisit_with_wishlist_intent",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "Sale Pepe · Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "awardType": "jbf_semifinalist",
+          "category": "Best Chef: Northwest & Pacific",
+          "result": "semifinalist",
+          "recipient": "Michele Di Bari, Sale Pepe, Lahaina, HI",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "relationship": "Chef-in-post recognition."
+        }
+      ]
+    },
+    {
+      "candidateId": "candidate-maui-tiffanys-wailuku",
+      "name": "Tiffany’s",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonvisit_with_wishlist_intent",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "Tiffany’s · Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "awardType": "jbf_semifinalist",
+          "category": "Best Chef: Northwest & Pacific",
+          "result": "semifinalist",
+          "recipient": "Sheldon Simeon, Tiffany’s Restaurant and Bar, Wailuku, HI",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "relationship": "Chef-in-post recognition."
+        },
+        {
+          "organization": "James Beard Foundation",
+          "year": 2025,
+          "awardType": "jbf_semifinalist",
+          "category": "Best Chef: Northwest & Pacific",
+          "result": "semifinalist",
+          "recipient": "Sheldon Simeon, Tiffany’s Restaurant and Bar, Wailuku, HI",
+          "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
+          "relationship": "Chef-in-post recognition."
+        }
+      ]
+    },
+    {
+      "candidateId": "candidate-maui-mamas-fish-house-paia",
+      "name": "Mama’s Fish House",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonvisit_with_wishlist_intent",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "Mama’s Fish House · Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "HONOLULU Magazine",
+          "year": 2026,
+          "awardType": "hale_aina",
+          "category": "Best Maui Restaurant",
+          "result": "silver",
+          "recipient": "Mama’s Fish House",
+          "sourceUrl": "https://www.honolulumagazine.com/hale-aina-award-winners-the-best-restaurants-in-hawaii/",
+          "relationship": "Restaurant-level regional award."
+        },
+        {
+          "organization": "HONOLULU Magazine",
+          "year": 2025,
+          "awardType": "hale_aina",
+          "category": "Best Maui Restaurant",
+          "result": "gold",
+          "recipient": "Mama’s Fish House",
+          "sourceUrl": "https://www.honolulumagazine.com/2025-hale-aina-award-winners/",
+          "relationship": "Restaurant-level regional award."
+        }
+      ]
+    }
+  ]
+}
