@@ -3,6 +3,6 @@
   "target": "culture.alexlford.com",
   "approval": "explicit-user-request",
   "publish": "approved-visitor-export-only",
-  "reason": "Publish the confirmed Muddy Charles Pub visit after explicit user release direction. Exclude interview responses and wishlists from the visitor export.",
-  "release_id": "2026-11-28-muddy-charles-pub"
+  "reason": "Publish the 24 explicitly approved new or revised visitor stories, including Moon & Turtle. The visitor export excludes booking evidence and interview records.",
+  "release_id": "2026-11-28-confirmed-visits-and-moon-and-turtle"
 }
