@@ -9757,12 +9757,13 @@
         "basis": "direct_user_confirmation"
       },
       "curation": {
-        "status": "confirmed_visitor_candidate_pending_story_review",
+        "status": "confirmed_visitor_story_approved_for_release",
         "basis": "direct_user_attendance_regardless_of_award",
         "evidenceUrls": [
           "https://muddy.mit.edu/"
         ],
-        "verifiedForPublication": false
+        "verifiedForPublication": true,
+        "reviewedOn": "2026-11-28"
       }
     }
   ],

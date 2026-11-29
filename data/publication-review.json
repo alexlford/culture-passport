@@ -958,9 +958,9 @@
       "id": "bar-muddy-charles-pub-mit-date-unknown",
       "title": "The Muddy Charles Pub",
       "category": "bar",
-      "status": "pending",
-      "approvedDigest": null,
-      "reviewedOn": null
+      "status": "approved",
+      "approvedDigest": "df77d52acb50f539c60c018c90c11310538dad13f6bec5f3efd0c6405aee3a78",
+      "reviewedOn": "2026-11-28"
     }
   ]
 }

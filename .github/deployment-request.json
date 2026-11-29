@@ -3,6 +3,6 @@
   "target": "culture.alexlford.com",
   "approval": "explicit-user-request",
   "publish": "approved-visitor-export-only",
-  "reason": "Publish two confirmed restaurant visits after explicit user release direction. No wishlist or uncertain-answer records in visitor export.",
-  "release_id": "2026-11-28-confirmed-restaurant-visits"
+  "reason": "Publish the confirmed Muddy Charles Pub visit after explicit user release direction. Exclude interview responses and wishlists from the visitor export.",
+  "release_id": "2026-11-28-muddy-charles-pub"
 }
