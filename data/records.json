@@ -9561,11 +9561,11 @@
         "companions": "we; identities unspecified",
         "orders": null
       },
-      "summary": "I dined at The Town Company restaurant inside Hotel Kansas City on November 28, 2026. This fulfilled an earlier November 3 wish. What I ordered and other details are not yet recorded.",
+      "summary": "I dined at The Town Company inside Hotel Kansas City on November 28, 2026.",
       "memory": {
         "headline": "Dinner at The Town Company",
-        "teaser": "A November 2026 visit to Hotel Kansas City's live-fire restaurant.",
-        "story": "We went to The Town Company at Hotel Kansas City on November 28, 2026. Earlier in the month, I had wanted to try it. I have not recorded our dishes, impressions or the companions' identities.",
+        "teaser": "A confirmed November 2026 visit to Hotel Kansas City's live-fire restaurant.",
+        "story": "I visited The Town Company at Hotel Kansas City on November 28, 2026.",
         "period": "November 28, 2026",
         "source": "Direct user confirmation November 28, 2026."
       },
@@ -9609,15 +9609,15 @@
         "note": "User explicitly confirmed dining November 28, 2026. Chef-specific honors retained with correct recipients, no assumption chefs cooked that night."
       },
       "curation": {
-        "status": "included_in_visitor_candidate_pending_story_review",
+        "status": "confirmed_visitor_story_approved_for_release",
         "basis": "direct_user_attendance_regardless_of_award",
-        "reason": "Exact restaurant and date directly confirmed; historical wishlist now fulfilled. No automatic publication approval.",
+        "reason": "Explicit user request to publish confirmed visits following review of attendance, venue identity and recognition summary. Minimal public story.",
         "evidenceUrls": [
           "https://www.hyatt.com/unbound-collection/en-US/mcijd-hotel-kansas-city/dining",
           "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026"
         ],
         "reviewedOn": "2026-11-28",
-        "verifiedForPublication": false
+        "verifiedForPublication": true
       }
     },
     {
@@ -9639,11 +9639,11 @@
         "companions": null,
         "orders": null
       },
-      "summary": "I visited Fishermen's View, the seafood restaurant at Sandwich Marina on the Cape Cod Canal. The waterfront setting resolves my previously unidentified Cape Cod fish restaurant memory. The exact date and meal details remain unknown.",
+      "summary": "I visited Fishermen's View, the waterfront seafood restaurant in Sandwich on the Cape Cod Canal. The exact visit date remains unknown.",
       "memory": {
-        "headline": "A seafood dinner overlooking the Cape Cod Canal",
-        "teaser": "The remembered waterfront Cape Cod seafood restaurant was Fishermen's View in Sandwich.",
-        "story": "I remember a seafood restaurant with waterfront views on the Cape. I identified it later as Fishermen's View at Sandwich Marina. The visit date, what I ordered, and who was with me have not yet been established.",
+        "headline": "A seafood restaurant overlooking the Cape Cod Canal",
+        "teaser": "My previously unidentified Cape Cod seafood restaurant was Fishermen's View in Sandwich.",
+        "story": "I remember a waterfront seafood restaurant on Cape Cod. I identified it as Fishermen's View in Sandwich. The visit date remains unknown.",
         "period": "Cape Cod · date unknown",
         "source": "Identity confirmed November 28, 2026; visit date remains unknown."
       },
@@ -9657,7 +9657,7 @@
           "awardType": "editorial_restaurant_award",
           "sourceUrl": "https://www.bostonmagazine.com/best-of-boston-archive/2018/fishermens-view/",
           "relationship": "Award presented to the named restaurant; not evidence of date, dish, or personal attendance.",
-          "timingRelativeToVisit": "award predates a visit of unknown date; no visit-era inference"
+          "timingRelativeToVisit": "unknown"
         },
         {
           "organization": "OnCape Magazine",
@@ -9668,7 +9668,7 @@
           "awardType": "editorial_restaurant_award",
           "sourceUrl": "https://oncapemagazine.com/2022-winners/",
           "relationship": "Named winner in publisher's Cape Cod dining category; not a Michelin/JBF honor nor visit timing.",
-          "timingRelativeToVisit": "award predates a visit of unknown date; no visit-era inference"
+          "timingRelativeToVisit": "unknown"
         }
       ],
       "guide": {
@@ -9689,16 +9689,16 @@
         "note": "User-confirmed visit regardless of award. 2018 Boston Magazine and 2022 OnCape category winners retained as independently sourced context."
       },
       "curation": {
-        "status": "included_in_visitor_candidate_pending_story_review",
+        "status": "confirmed_visitor_story_approved_for_release",
         "basis": "direct_user_attendance_regardless_of_award",
-        "reason": "Direct identity confirmation resolves previously unidentified memory. Date unknown and story still pending review.",
+        "reason": "Explicit user request to publish confirmed visits following review of attendance, venue identity and recognition summary. Minimal public story.",
         "evidenceUrls": [
           "https://www.fvcapecod.com/",
           "https://www.bostonmagazine.com/best-of-boston-archive/2018/fishermens-view/",
           "https://oncapemagazine.com/2022-winners/"
         ],
         "reviewedOn": "2026-11-28",
-        "verifiedForPublication": false
+        "verifiedForPublication": true
       }
     }
   ],

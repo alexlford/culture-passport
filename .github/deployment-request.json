@@ -1,9 +1,8 @@
 {
-  "date": "2026-11-07",
+  "date": "2026-11-28",
   "target": "culture.alexlford.com",
   "approval": "explicit-user-request",
   "publish": "approved-visitor-export-only",
-  "reason": "Deploy category-specific Culture Passport editorial redesign: six approved visitor-facing experience themes",
-  "source_pr": "https://github.com/alexlford/culture-passport/pull/135",
-  "release_id": "2026-11-07-cultural-chapter-design"
+  "reason": "Publish two confirmed restaurant visits after explicit user release direction. No wishlist or uncertain-answer records in visitor export.",
+  "release_id": "2026-11-28-confirmed-restaurant-visits"
 }
