@@ -11,15 +11,15 @@
     "officialConnection": "Directly documented venue-specific James Beard Foundation / Michelin editorial features and program connections support the separate Official Foundation / Guide Connection tier; they are not awards."
   },
   "summary": {
-    "canonExperienceRecords": 59,
-    "distinctPublishedVenues": 56,
-    "recognized": 28,
+    "canonExperienceRecords": 60,
+    "distinctPublishedVenues": 57,
+    "recognized": 29,
     "featuredPersonal": 17,
     "officiallyFeatured": 6,
     "unfeaturedOther": 6,
     "additionalConfirmedArchiveOnly": 17,
     "possibleVisitLeads": 3,
-    "reviewedButNotConfirmedReservations": 2
+    "reviewedButNotConfirmedReservations": 1
   },
   "publishedVenues": [
     {
@@ -1271,6 +1271,27 @@
       "editorialNote": "Direct user request: include confirmed first visit anchored to UMBC defeating UVA on March 16, 2018. No claim about dishes ordered or whether game was watched at Salt.",
       "visitConfidence": "direct_user_confirmation_with_verified_historical_calendar_anchor",
       "publicationStatus": "private_pending_story_review"
+    },
+    {
+      "venueId": "venue-affare-kansas-city",
+      "name": "Affäre",
+      "city": "Kansas City",
+      "region": "Missouri",
+      "experienceIds": [
+        "dining-affare-kansas-city-2018-12-08"
+      ],
+      "rememberedPeriods": [
+        "December 2018"
+      ],
+      "recognitionStatus": "qualifies",
+      "sourceUrls": [
+        "https://www.jamesbeard.org/stories/the-2024-james-beard-awards-semifinalists",
+        "https://www.jamesbeard.org/sites/default/files/static/additional/2013-jbf-semifinalists-blog.pdf"
+      ],
+      "recognitionSummary": [
+        "Affäre was a 2024 James Beard beverage-program semifinalist. Chef Martin Heuser was a 2013 Best Chef: Midwest semifinalist."
+      ],
+      "visitConfidence": "direct_user_confirmation"
     }
   ],
   "confirmedArchiveOnly": [
@@ -1423,13 +1444,6 @@
       "name": "Rye Plaza",
       "period": "2018",
       "recognition": "James Beard semifinalist Megan Garrelts while at Rye, 2017–2020",
-      "status": "completed_reservation_needs_attendance_confirmation",
-      "sourceUrl": "https://www.visitkc.com/articles/kansas-citys-james-beard-award-restaurants-and-bars/"
-    },
-    {
-      "name": "Affäre",
-      "period": "2018",
-      "recognition": "Chef Martin Heuser 2013 JBF semifinalist; restaurant wine program semifinalist 2024",
       "status": "completed_reservation_needs_attendance_confirmation",
       "sourceUrl": "https://www.visitkc.com/articles/kansas-citys-james-beard-award-restaurants-and-bars/"
     }

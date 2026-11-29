@@ -5,13 +5,13 @@
   "title": "Expanded Michelin and James Beard Recognition Audit of Confirmed Culture Passport Restaurants",
   "scope": {
     "source": "data/records.json confirmed dining experiences plus data/dining-awards-audit.json confirmedArchiveOnly entries not represented as canonical dining records",
-    "restaurantEntriesReviewed": 65,
+    "restaurantEntriesReviewed": 66,
     "canonicalDistinctVenues": 60,
     "archiveOnlyAdditionalEntries": 5,
     "note": "Includes a Jack Stack restaurant-group memory covering as-yet-unidentified branches in addition to its separately confirmed Overland Park location. Excludes J-Bar (cocktail bar, not restaurant) and all unconfirmed interview candidates. Repeated visits to one venue count once. October 31: added a new separately confirmed Rye Plaza visit to the private award archive, without transferring Bluestem/Leawood awards. November 3: Salt Tavern 2018 confirmed first visit, editorial/personal exception with no national award asserted. November 3: Water for Chocolate confirmed as restaurant visit, date unknown, archived without verified formal honor; Ministry of Brewing is a bar and excluded from these restaurant totals. Direct November 3 Baltimore triple confirmation includes Rye Street Tavern at Sagamore, alongside Water for Chocolate and Ministry of Brewing. Salt Tavern separately previously confirmed. Rye visit date and era unknown. November 5: Officina DC directly confirmed, exact venue section and date unknown; added to archival recognition sweep and watchlist without claiming awards. November 28: The Town Company Kansas City exact-day dinner confirmed (former wish fulfilled) and Fishermen's View Sandwich Cape Cod seafood visit identity resolved with date unknown. Local editorial venue awards and individual 2026 JBF chef semifinalists are attributed precisely; both included in national-award watchlist without claiming venue-level JBF/Michelin honors.",
     "coverageLimitation": "Targeted verified official-source sweep and secondary 5280 discovery index, not an exhaustive audit of historical years. 'Not verified' is not 'never honored'; the 2026 Colorado Michelin list should not be generalized to other years or areas. Cambridge additions on 2026-10-28 are coverage placeholders with recognitionReviewStatus pending, not completed recognition reviews.",
-    "restaurantEntriesTracked": 65,
-    "restaurantEntriesPendingRecognitionReview": 0
+    "restaurantEntriesTracked": 79,
+    "restaurantEntriesPendingRecognitionReview": 13
   },
   "rules": {
     "formal_michelin_jbf_recognition": "Actual Michelin Star, Bib Gourmand, Selected/Recommended, historical Plate or Michelin restaurant-linked special award, or James Beard semifinalist/finalist/winner tied to named restaurant/chef at that venue, with year, tier and primary source. Only this sets editorial.awardQualified=true.",
@@ -80,8 +80,8 @@
     }
   },
   "countsByTier": {
-    "archived_pending_recognition": 24,
-    "formal_michelin_jbf_recognition": 26,
+    "archived_pending_recognition": 37,
+    "formal_michelin_jbf_recognition": 27,
     "personal_featured_exception": 10,
     "official_program_or_editorial_connection": 5
   },
@@ -2191,6 +2191,322 @@
       "watchlistId": "venue-fishermens-view-sandwich-cape-cod",
       "reviewedOn": "2026-11-28",
       "recognitionReviewStatus": "reviewed"
+    },
+    {
+      "venueId": "venue-savinas-downtown-denver",
+      "restaurantName": "Savina’s Mexican Kitchen (Downtown Denver)",
+      "city": "Denver",
+      "region": "Colorado",
+      "experienceIds": [
+        "dining-savinas-downtown-denver-date-unknown"
+      ],
+      "rememberedPeriods": [
+        "Visit date unknown"
+      ],
+      "collectionTier": "archived_pending_recognition",
+      "recognitionReviewStatus": "pending",
+      "reviewedOn": null,
+      "formalAwardOrGuideQualified": false,
+      "officialProgramConnection": false,
+      "personalFeaturedException": false,
+      "officialSourceUrls": [],
+      "formalRecognitions": [],
+      "officialFeatures": []
+    },
+    {
+      "venueId": "venue-bearleek-denver",
+      "restaurantName": "BearLeek",
+      "city": "Denver",
+      "region": "Colorado",
+      "experienceIds": [
+        "dining-bearleek-denver-2026-08-21"
+      ],
+      "rememberedPeriods": [
+        "August 21, 2026"
+      ],
+      "collectionTier": "archived_pending_recognition",
+      "recognitionReviewStatus": "pending",
+      "reviewedOn": null,
+      "formalAwardOrGuideQualified": false,
+      "officialProgramConnection": false,
+      "personalFeaturedException": false,
+      "officialSourceUrls": [],
+      "formalRecognitions": [],
+      "officialFeatures": []
+    },
+    {
+      "venueId": "venue-gaetanos-denver",
+      "restaurantName": "Gaetano’s",
+      "city": "Denver",
+      "region": "Colorado",
+      "experienceIds": [
+        "dining-gaetanos-denver-2026-01-13"
+      ],
+      "rememberedPeriods": [
+        "January 13, 2026"
+      ],
+      "collectionTier": "archived_pending_recognition",
+      "recognitionReviewStatus": "pending",
+      "reviewedOn": null,
+      "formalAwardOrGuideQualified": false,
+      "officialProgramConnection": false,
+      "personalFeaturedException": false,
+      "officialSourceUrls": [],
+      "formalRecognitions": [],
+      "officialFeatures": []
+    },
+    {
+      "venueId": "venue-bao-brewhouse-denver",
+      "restaurantName": "Bao Brewhouse",
+      "city": "Denver",
+      "region": "Colorado",
+      "experienceIds": [
+        "dining-bao-brewhouse-denver-2024-12-24"
+      ],
+      "rememberedPeriods": [
+        "December 24, 2024"
+      ],
+      "collectionTier": "archived_pending_recognition",
+      "recognitionReviewStatus": "pending",
+      "reviewedOn": null,
+      "formalAwardOrGuideQualified": false,
+      "officialProgramConnection": false,
+      "personalFeaturedException": false,
+      "officialSourceUrls": [],
+      "formalRecognitions": [],
+      "officialFeatures": []
+    },
+    {
+      "venueId": "venue-bistro-barbes-denver",
+      "restaurantName": "Bistro Barbès",
+      "city": "Denver",
+      "region": "Colorado",
+      "experienceIds": [
+        "dining-bistro-barbes-denver-2024-10-26"
+      ],
+      "rememberedPeriods": [
+        "October 26, 2024"
+      ],
+      "collectionTier": "archived_pending_recognition",
+      "recognitionReviewStatus": "pending",
+      "reviewedOn": null,
+      "formalAwardOrGuideQualified": false,
+      "officialProgramConnection": false,
+      "personalFeaturedException": false,
+      "officialSourceUrls": [],
+      "formalRecognitions": [],
+      "officialFeatures": []
+    },
+    {
+      "venueId": "venue-fig-and-olive-meatpacking",
+      "restaurantName": "FIG & OLIVE Meatpacking",
+      "city": "New York",
+      "region": "New York",
+      "experienceIds": [
+        "dining-fig-and-olive-meatpacking-2019-01-26"
+      ],
+      "rememberedPeriods": [
+        "January 26, 2019"
+      ],
+      "collectionTier": "archived_pending_recognition",
+      "recognitionReviewStatus": "pending",
+      "reviewedOn": null,
+      "formalAwardOrGuideQualified": false,
+      "officialProgramConnection": false,
+      "personalFeaturedException": false,
+      "officialSourceUrls": [],
+      "formalRecognitions": [],
+      "officialFeatures": []
+    },
+    {
+      "venueId": "venue-affare-kansas-city",
+      "restaurantName": "Affäre",
+      "city": "Kansas City",
+      "region": "Missouri",
+      "experienceIds": [
+        "dining-affare-kansas-city-2018-12-08"
+      ],
+      "rememberedPeriods": [
+        "December 8, 2018"
+      ],
+      "collectionTier": "formal_michelin_jbf_recognition",
+      "recognitionReviewStatus": "reviewed",
+      "reviewedOn": "2026-11-28",
+      "formalAwardOrGuideQualified": true,
+      "officialProgramConnection": false,
+      "personalFeaturedException": false,
+      "officialSourceUrls": [
+        "https://www.jamesbeard.org/stories/the-2024-james-beard-awards-semifinalists",
+        "https://www.jamesbeard.org/sites/default/files/static/additional/2013-jbf-semifinalists-blog.pdf"
+      ],
+      "formalRecognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2024,
+          "category": "Outstanding Wine and Other Beverages Program",
+          "result": "semifinalist",
+          "recipient": "Affäre",
+          "sourceUrl": "https://www.jamesbeard.org/stories/the-2024-james-beard-awards-semifinalists",
+          "relationship": "The restaurant’s beverage program was recognized after the visit."
+        },
+        {
+          "organization": "James Beard Foundation",
+          "year": 2013,
+          "category": "Best Chef: Midwest",
+          "result": "semifinalist",
+          "recipient": "Martin Heuser, Affäre",
+          "sourceUrl": "https://www.jamesbeard.org/sites/default/files/static/additional/2013-jbf-semifinalists-blog.pdf",
+          "relationship": "Individual chef recognition."
+        }
+      ],
+      "officialFeatures": []
+    },
+    {
+      "venueId": "venue-le-bilboquet-denver",
+      "restaurantName": "Le Bilboquet (Denver)",
+      "city": "Denver",
+      "region": "Colorado",
+      "experienceIds": [
+        "dining-le-bilboquet-denver-2023-07-14"
+      ],
+      "rememberedPeriods": [
+        "July 14, 2023"
+      ],
+      "collectionTier": "archived_pending_recognition",
+      "recognitionReviewStatus": "pending",
+      "reviewedOn": null,
+      "formalAwardOrGuideQualified": false,
+      "officialProgramConnection": false,
+      "personalFeaturedException": false,
+      "officialSourceUrls": [],
+      "formalRecognitions": [],
+      "officialFeatures": []
+    },
+    {
+      "venueId": "venue-takashi-salt-lake-city",
+      "restaurantName": "Takashi",
+      "city": "Salt Lake City",
+      "region": "Utah",
+      "experienceIds": [
+        "dining-takashi-salt-lake-city-2022-10-26"
+      ],
+      "rememberedPeriods": [
+        "October 26, 2022"
+      ],
+      "collectionTier": "archived_pending_recognition",
+      "recognitionReviewStatus": "pending",
+      "reviewedOn": null,
+      "formalAwardOrGuideQualified": false,
+      "officialProgramConnection": false,
+      "personalFeaturedException": false,
+      "officialSourceUrls": [],
+      "formalRecognitions": [],
+      "officialFeatures": []
+    },
+    {
+      "venueId": "venue-il-posto-denver",
+      "restaurantName": "Il Posto",
+      "city": "Denver",
+      "region": "Colorado",
+      "experienceIds": [
+        "dining-il-posto-denver-2022-08-24"
+      ],
+      "rememberedPeriods": [
+        "August 24, 2022"
+      ],
+      "collectionTier": "archived_pending_recognition",
+      "recognitionReviewStatus": "pending",
+      "reviewedOn": null,
+      "formalAwardOrGuideQualified": false,
+      "officialProgramConnection": false,
+      "personalFeaturedException": false,
+      "officialSourceUrls": [],
+      "formalRecognitions": [],
+      "officialFeatures": []
+    },
+    {
+      "venueId": "venue-benzina-denver",
+      "restaurantName": "Benzina",
+      "city": "Denver",
+      "region": "Colorado",
+      "experienceIds": [
+        "dining-benzina-denver-2022-03-20"
+      ],
+      "rememberedPeriods": [
+        "March 20, 2022"
+      ],
+      "collectionTier": "archived_pending_recognition",
+      "recognitionReviewStatus": "pending",
+      "reviewedOn": null,
+      "formalAwardOrGuideQualified": false,
+      "officialProgramConnection": false,
+      "personalFeaturedException": false,
+      "officialSourceUrls": [],
+      "formalRecognitions": [],
+      "officialFeatures": []
+    },
+    {
+      "venueId": "venue-sol-mexican-cocina-denver",
+      "restaurantName": "SOL Mexican Cocina (Denver)",
+      "city": "Denver",
+      "region": "Colorado",
+      "experienceIds": [
+        "dining-sol-mexican-cocina-denver-2024-05-25"
+      ],
+      "rememberedPeriods": [
+        "May 25, 2024"
+      ],
+      "collectionTier": "archived_pending_recognition",
+      "recognitionReviewStatus": "pending",
+      "reviewedOn": null,
+      "formalAwardOrGuideQualified": false,
+      "officialProgramConnection": false,
+      "personalFeaturedException": false,
+      "officialSourceUrls": [],
+      "formalRecognitions": [],
+      "officialFeatures": []
+    },
+    {
+      "venueId": "venue-tabrizis-baltimore",
+      "restaurantName": "Tabrizi’s",
+      "city": "Baltimore",
+      "region": "Maryland",
+      "experienceIds": [
+        "dining-tabrizis-baltimore-2020-10-08"
+      ],
+      "rememberedPeriods": [
+        "October 8, 2020"
+      ],
+      "collectionTier": "archived_pending_recognition",
+      "recognitionReviewStatus": "pending",
+      "reviewedOn": null,
+      "formalAwardOrGuideQualified": false,
+      "officialProgramConnection": false,
+      "personalFeaturedException": false,
+      "officialSourceUrls": [],
+      "formalRecognitions": [],
+      "officialFeatures": []
+    },
+    {
+      "venueId": "venue-stellar-jay-denver",
+      "restaurantName": "Stellar Jay",
+      "city": "Denver",
+      "region": "Colorado",
+      "experienceIds": [
+        "dining-stellar-jay-denver-2025-01-04"
+      ],
+      "rememberedPeriods": [
+        "January 4, 2025"
+      ],
+      "collectionTier": "archived_pending_recognition",
+      "recognitionReviewStatus": "pending",
+      "reviewedOn": null,
+      "formalAwardOrGuideQualified": false,
+      "officialProgramConnection": false,
+      "personalFeaturedException": false,
+      "officialSourceUrls": [],
+      "formalRecognitions": [],
+      "officialFeatures": []
     }
   ],
   "futureAudit": {

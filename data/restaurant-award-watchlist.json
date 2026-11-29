@@ -1836,6 +1836,409 @@
       ],
       "associatedProfessionalRecognitions": [],
       "expandedRecognitionAuditRef": "data/expanded-recognition-audit-2026-10-27.json"
+    },
+    {
+      "id": "venue-savinas-downtown-denver",
+      "venueId": "venue-savinas-downtown-denver",
+      "venueName": "Savina’s Mexican Kitchen (Downtown Denver)",
+      "city": "Denver",
+      "region": "Colorado",
+      "experienceIds": [
+        "dining-savinas-downtown-denver-date-unknown"
+      ],
+      "visitPeriods": [
+        "Visit date unknown"
+      ],
+      "status": "monitoring",
+      "reviewStatus": "pending_recognition_review",
+      "lastReviewedOn": "2026-11-28",
+      "featuredException": false,
+      "evidenceRefs": [
+        "data/records.json"
+      ],
+      "sourceNotes": "Directly confirmed visit. Formal Michelin and James Beard recognition review remains open.",
+      "reviewHistory": [
+        {
+          "date": "2026-11-28",
+          "result": "confirmed_visit_added",
+          "note": "Added for future recognition review."
+        }
+      ],
+      "recognitionEvents": [],
+      "expandedReviewTier": "archived_pending_recognition",
+      "expandedRecognitionAuditRef": "data/expanded-recognition-audit-2026-10-27.json"
+    },
+    {
+      "id": "venue-bearleek-denver",
+      "venueId": "venue-bearleek-denver",
+      "venueName": "BearLeek",
+      "city": "Denver",
+      "region": "Colorado",
+      "experienceIds": [
+        "dining-bearleek-denver-2026-08-21"
+      ],
+      "visitPeriods": [
+        "August 21, 2026"
+      ],
+      "status": "monitoring",
+      "reviewStatus": "pending_recognition_review",
+      "lastReviewedOn": "2026-11-28",
+      "featuredException": false,
+      "evidenceRefs": [
+        "data/records.json"
+      ],
+      "sourceNotes": "Directly confirmed visit. Formal Michelin and James Beard recognition review remains open.",
+      "reviewHistory": [
+        {
+          "date": "2026-11-28",
+          "result": "confirmed_visit_added",
+          "note": "Added for future recognition review."
+        }
+      ],
+      "recognitionEvents": [],
+      "expandedReviewTier": "archived_pending_recognition",
+      "expandedRecognitionAuditRef": "data/expanded-recognition-audit-2026-10-27.json"
+    },
+    {
+      "id": "venue-gaetanos-denver",
+      "venueId": "venue-gaetanos-denver",
+      "venueName": "Gaetano’s",
+      "city": "Denver",
+      "region": "Colorado",
+      "experienceIds": [
+        "dining-gaetanos-denver-2026-01-13"
+      ],
+      "visitPeriods": [
+        "January 13, 2026"
+      ],
+      "status": "monitoring",
+      "reviewStatus": "pending_recognition_review",
+      "lastReviewedOn": "2026-11-28",
+      "featuredException": false,
+      "evidenceRefs": [
+        "data/records.json"
+      ],
+      "sourceNotes": "Directly confirmed visit. Formal Michelin and James Beard recognition review remains open.",
+      "reviewHistory": [
+        {
+          "date": "2026-11-28",
+          "result": "confirmed_visit_added",
+          "note": "Added for future recognition review."
+        }
+      ],
+      "recognitionEvents": [],
+      "expandedReviewTier": "archived_pending_recognition",
+      "expandedRecognitionAuditRef": "data/expanded-recognition-audit-2026-10-27.json"
+    },
+    {
+      "id": "venue-bao-brewhouse-denver",
+      "venueId": "venue-bao-brewhouse-denver",
+      "venueName": "Bao Brewhouse",
+      "city": "Denver",
+      "region": "Colorado",
+      "experienceIds": [
+        "dining-bao-brewhouse-denver-2024-12-24"
+      ],
+      "visitPeriods": [
+        "December 24, 2024"
+      ],
+      "status": "monitoring",
+      "reviewStatus": "pending_recognition_review",
+      "lastReviewedOn": "2026-11-28",
+      "featuredException": false,
+      "evidenceRefs": [
+        "data/records.json"
+      ],
+      "sourceNotes": "Directly confirmed visit. Formal Michelin and James Beard recognition review remains open.",
+      "reviewHistory": [
+        {
+          "date": "2026-11-28",
+          "result": "confirmed_visit_added",
+          "note": "Added for future recognition review."
+        }
+      ],
+      "recognitionEvents": [],
+      "expandedReviewTier": "archived_pending_recognition",
+      "expandedRecognitionAuditRef": "data/expanded-recognition-audit-2026-10-27.json"
+    },
+    {
+      "id": "venue-bistro-barbes-denver",
+      "venueId": "venue-bistro-barbes-denver",
+      "venueName": "Bistro Barbès",
+      "city": "Denver",
+      "region": "Colorado",
+      "experienceIds": [
+        "dining-bistro-barbes-denver-2024-10-26"
+      ],
+      "visitPeriods": [
+        "October 26, 2024"
+      ],
+      "status": "monitoring",
+      "reviewStatus": "pending_recognition_review",
+      "lastReviewedOn": "2026-11-28",
+      "featuredException": false,
+      "evidenceRefs": [
+        "data/records.json"
+      ],
+      "sourceNotes": "Directly confirmed visit. Formal Michelin and James Beard recognition review remains open.",
+      "reviewHistory": [
+        {
+          "date": "2026-11-28",
+          "result": "confirmed_visit_added",
+          "note": "Added for future recognition review."
+        }
+      ],
+      "recognitionEvents": [],
+      "expandedReviewTier": "archived_pending_recognition",
+      "expandedRecognitionAuditRef": "data/expanded-recognition-audit-2026-10-27.json"
+    },
+    {
+      "id": "venue-fig-and-olive-meatpacking",
+      "venueId": "venue-fig-and-olive-meatpacking",
+      "venueName": "FIG & OLIVE Meatpacking",
+      "city": "New York",
+      "region": "New York",
+      "experienceIds": [
+        "dining-fig-and-olive-meatpacking-2019-01-26"
+      ],
+      "visitPeriods": [
+        "January 26, 2019"
+      ],
+      "status": "monitoring",
+      "reviewStatus": "pending_recognition_review",
+      "lastReviewedOn": "2026-11-28",
+      "featuredException": false,
+      "evidenceRefs": [
+        "data/records.json"
+      ],
+      "sourceNotes": "Directly confirmed visit. Formal Michelin and James Beard recognition review remains open.",
+      "reviewHistory": [
+        {
+          "date": "2026-11-28",
+          "result": "confirmed_visit_added",
+          "note": "Added for future recognition review."
+        }
+      ],
+      "recognitionEvents": [],
+      "expandedReviewTier": "archived_pending_recognition",
+      "expandedRecognitionAuditRef": "data/expanded-recognition-audit-2026-10-27.json"
+    },
+    {
+      "id": "venue-le-bilboquet-denver",
+      "venueId": "venue-le-bilboquet-denver",
+      "venueName": "Le Bilboquet (Denver)",
+      "city": "Denver",
+      "region": "Colorado",
+      "experienceIds": [
+        "dining-le-bilboquet-denver-2023-07-14"
+      ],
+      "visitPeriods": [
+        "July 14, 2023"
+      ],
+      "status": "monitoring",
+      "reviewStatus": "pending_recognition_review",
+      "lastReviewedOn": "2026-11-28",
+      "featuredException": false,
+      "evidenceRefs": [
+        "data/records.json"
+      ],
+      "sourceNotes": "Directly confirmed visit. Formal Michelin and James Beard recognition review remains open.",
+      "reviewHistory": [
+        {
+          "date": "2026-11-28",
+          "result": "confirmed_visit_added",
+          "note": "Added for future recognition review."
+        }
+      ],
+      "recognitionEvents": [],
+      "expandedReviewTier": "archived_pending_recognition",
+      "expandedRecognitionAuditRef": "data/expanded-recognition-audit-2026-10-27.json"
+    },
+    {
+      "id": "venue-takashi-salt-lake-city",
+      "venueId": "venue-takashi-salt-lake-city",
+      "venueName": "Takashi",
+      "city": "Salt Lake City",
+      "region": "Utah",
+      "experienceIds": [
+        "dining-takashi-salt-lake-city-2022-10-26"
+      ],
+      "visitPeriods": [
+        "October 26, 2022"
+      ],
+      "status": "monitoring",
+      "reviewStatus": "pending_recognition_review",
+      "lastReviewedOn": "2026-11-28",
+      "featuredException": false,
+      "evidenceRefs": [
+        "data/records.json"
+      ],
+      "sourceNotes": "Directly confirmed visit. Formal Michelin and James Beard recognition review remains open.",
+      "reviewHistory": [
+        {
+          "date": "2026-11-28",
+          "result": "confirmed_visit_added",
+          "note": "Added for future recognition review."
+        }
+      ],
+      "recognitionEvents": [],
+      "expandedReviewTier": "archived_pending_recognition",
+      "expandedRecognitionAuditRef": "data/expanded-recognition-audit-2026-10-27.json"
+    },
+    {
+      "id": "venue-il-posto-denver",
+      "venueId": "venue-il-posto-denver",
+      "venueName": "Il Posto",
+      "city": "Denver",
+      "region": "Colorado",
+      "experienceIds": [
+        "dining-il-posto-denver-2022-08-24"
+      ],
+      "visitPeriods": [
+        "August 24, 2022"
+      ],
+      "status": "monitoring",
+      "reviewStatus": "pending_recognition_review",
+      "lastReviewedOn": "2026-11-28",
+      "featuredException": false,
+      "evidenceRefs": [
+        "data/records.json"
+      ],
+      "sourceNotes": "Directly confirmed visit. Formal Michelin and James Beard recognition review remains open.",
+      "reviewHistory": [
+        {
+          "date": "2026-11-28",
+          "result": "confirmed_visit_added",
+          "note": "Added for future recognition review."
+        }
+      ],
+      "recognitionEvents": [],
+      "expandedReviewTier": "archived_pending_recognition",
+      "expandedRecognitionAuditRef": "data/expanded-recognition-audit-2026-10-27.json"
+    },
+    {
+      "id": "venue-benzina-denver",
+      "venueId": "venue-benzina-denver",
+      "venueName": "Benzina",
+      "city": "Denver",
+      "region": "Colorado",
+      "experienceIds": [
+        "dining-benzina-denver-2022-03-20"
+      ],
+      "visitPeriods": [
+        "March 20, 2022"
+      ],
+      "status": "monitoring",
+      "reviewStatus": "pending_recognition_review",
+      "lastReviewedOn": "2026-11-28",
+      "featuredException": false,
+      "evidenceRefs": [
+        "data/records.json"
+      ],
+      "sourceNotes": "Directly confirmed visit. Formal Michelin and James Beard recognition review remains open.",
+      "reviewHistory": [
+        {
+          "date": "2026-11-28",
+          "result": "confirmed_visit_added",
+          "note": "Added for future recognition review."
+        }
+      ],
+      "recognitionEvents": [],
+      "expandedReviewTier": "archived_pending_recognition",
+      "expandedRecognitionAuditRef": "data/expanded-recognition-audit-2026-10-27.json"
+    },
+    {
+      "id": "venue-sol-mexican-cocina-denver",
+      "venueId": "venue-sol-mexican-cocina-denver",
+      "venueName": "SOL Mexican Cocina (Denver)",
+      "city": "Denver",
+      "region": "Colorado",
+      "experienceIds": [
+        "dining-sol-mexican-cocina-denver-2024-05-25"
+      ],
+      "visitPeriods": [
+        "May 25, 2024"
+      ],
+      "status": "monitoring",
+      "reviewStatus": "pending_recognition_review",
+      "lastReviewedOn": "2026-11-28",
+      "featuredException": false,
+      "evidenceRefs": [
+        "data/records.json"
+      ],
+      "sourceNotes": "Directly confirmed visit. Formal Michelin and James Beard recognition review remains open.",
+      "reviewHistory": [
+        {
+          "date": "2026-11-28",
+          "result": "confirmed_visit_added",
+          "note": "Added for future recognition review."
+        }
+      ],
+      "recognitionEvents": [],
+      "expandedReviewTier": "archived_pending_recognition",
+      "expandedRecognitionAuditRef": "data/expanded-recognition-audit-2026-10-27.json"
+    },
+    {
+      "id": "venue-tabrizis-baltimore",
+      "venueId": "venue-tabrizis-baltimore",
+      "venueName": "Tabrizi’s",
+      "city": "Baltimore",
+      "region": "Maryland",
+      "experienceIds": [
+        "dining-tabrizis-baltimore-2020-10-08"
+      ],
+      "visitPeriods": [
+        "October 8, 2020"
+      ],
+      "status": "monitoring",
+      "reviewStatus": "pending_recognition_review",
+      "lastReviewedOn": "2026-11-28",
+      "featuredException": false,
+      "evidenceRefs": [
+        "data/records.json"
+      ],
+      "sourceNotes": "Directly confirmed visit. Formal Michelin and James Beard recognition review remains open.",
+      "reviewHistory": [
+        {
+          "date": "2026-11-28",
+          "result": "confirmed_visit_added",
+          "note": "Added for future recognition review."
+        }
+      ],
+      "recognitionEvents": [],
+      "expandedReviewTier": "archived_pending_recognition",
+      "expandedRecognitionAuditRef": "data/expanded-recognition-audit-2026-10-27.json"
+    },
+    {
+      "id": "venue-stellar-jay-denver",
+      "venueId": "venue-stellar-jay-denver",
+      "venueName": "Stellar Jay",
+      "city": "Denver",
+      "region": "Colorado",
+      "experienceIds": [
+        "dining-stellar-jay-denver-2025-01-04"
+      ],
+      "visitPeriods": [
+        "January 4, 2025"
+      ],
+      "status": "monitoring",
+      "reviewStatus": "pending_recognition_review",
+      "lastReviewedOn": "2026-11-28",
+      "featuredException": false,
+      "evidenceRefs": [
+        "data/records.json"
+      ],
+      "sourceNotes": "Directly confirmed visit. Formal Michelin and James Beard recognition review remains open.",
+      "reviewHistory": [
+        {
+          "date": "2026-11-28",
+          "result": "confirmed_visit_added",
+          "note": "Added for future recognition review."
+        }
+      ],
+      "recognitionEvents": [],
+      "expandedReviewTier": "archived_pending_recognition",
+      "expandedRecognitionAuditRef": "data/expanded-recognition-audit-2026-10-27.json"
     }
   ]
 }

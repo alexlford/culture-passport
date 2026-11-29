@@ -1623,6 +1623,205 @@
         "precision": "city-centroid",
         "sourceUrl": "https://www.geonames.org/4931972/cambridge.html"
       }
+    },
+    {
+      "id": "venue-savinas-downtown-denver",
+      "name": "Savina’s Mexican Kitchen (Downtown Denver)",
+      "city": "Denver",
+      "region": "Colorado",
+      "country": "USA",
+      "location": {
+        "lat": 39.7392,
+        "lng": -104.9903,
+        "precision": "city-centroid"
+      }
+    },
+    {
+      "id": "venue-bearleek-denver",
+      "name": "BearLeek",
+      "city": "Denver",
+      "region": "Colorado",
+      "country": "USA",
+      "location": {
+        "lat": 39.7392,
+        "lng": -104.9903,
+        "precision": "city-centroid"
+      },
+      "address": "2611 Walnut Street"
+    },
+    {
+      "id": "venue-gaetanos-denver",
+      "name": "Gaetano’s",
+      "city": "Denver",
+      "region": "Colorado",
+      "country": "USA",
+      "location": {
+        "lat": 39.7392,
+        "lng": -104.9903,
+        "precision": "city-centroid"
+      },
+      "address": "3760 Tejon Street"
+    },
+    {
+      "id": "venue-bao-brewhouse-denver",
+      "name": "Bao Brewhouse",
+      "city": "Denver",
+      "region": "Colorado",
+      "country": "USA",
+      "location": {
+        "lat": 39.7392,
+        "lng": -104.9903,
+        "precision": "city-centroid"
+      },
+      "address": "1317 14th Street"
+    },
+    {
+      "id": "venue-bistro-barbes-denver",
+      "name": "Bistro Barbès",
+      "city": "Denver",
+      "region": "Colorado",
+      "country": "USA",
+      "location": {
+        "lat": 39.7392,
+        "lng": -104.9903,
+        "precision": "city-centroid"
+      },
+      "address": "5021 East 28th Avenue"
+    },
+    {
+      "id": "venue-guinness-open-gate-taproom-halethorpe",
+      "name": "Guinness Open Gate Brewery Taproom",
+      "city": "Halethorpe",
+      "region": "Maryland",
+      "country": "USA",
+      "location": null,
+      "address": "5001 Washington Boulevard"
+    },
+    {
+      "id": "venue-fig-and-olive-meatpacking",
+      "name": "FIG & OLIVE Meatpacking",
+      "city": "New York",
+      "region": "New York",
+      "country": "USA",
+      "location": null
+    },
+    {
+      "id": "venue-louies-wine-dive-kansas-city",
+      "name": "Louie’s Wine Dive (Kansas City)",
+      "city": "Kansas City",
+      "region": "Missouri",
+      "country": "USA",
+      "location": {
+        "lat": 39.0997,
+        "lng": -94.5786,
+        "precision": "city-centroid"
+      }
+    },
+    {
+      "id": "venue-affare-kansas-city",
+      "name": "Affäre",
+      "city": "Kansas City",
+      "region": "Missouri",
+      "country": "USA",
+      "location": {
+        "lat": 39.0997,
+        "lng": -94.5786,
+        "precision": "city-centroid"
+      },
+      "address": "1911 Main Street"
+    },
+    {
+      "id": "venue-le-bilboquet-denver",
+      "name": "Le Bilboquet (Denver)",
+      "city": "Denver",
+      "region": "Colorado",
+      "country": "USA",
+      "location": {
+        "lat": 39.7392,
+        "lng": -104.9903,
+        "precision": "city-centroid"
+      },
+      "address": "299 Saint Paul Street"
+    },
+    {
+      "id": "venue-takashi-salt-lake-city",
+      "name": "Takashi",
+      "city": "Salt Lake City",
+      "region": "Utah",
+      "country": "USA",
+      "location": null,
+      "address": "18 West Market Street"
+    },
+    {
+      "id": "venue-il-posto-denver",
+      "name": "Il Posto",
+      "city": "Denver",
+      "region": "Colorado",
+      "country": "USA",
+      "location": {
+        "lat": 39.7392,
+        "lng": -104.9903,
+        "precision": "city-centroid"
+      },
+      "address": "2601 Larimer Street"
+    },
+    {
+      "id": "venue-benzina-denver",
+      "name": "Benzina",
+      "city": "Denver",
+      "region": "Colorado",
+      "country": "USA",
+      "location": {
+        "lat": 39.7392,
+        "lng": -104.9903,
+        "precision": "city-centroid"
+      },
+      "address": "4839 East Colfax Avenue"
+    },
+    {
+      "id": "venue-volcano-winery-hawaii",
+      "name": "Volcano Winery",
+      "city": "Volcano",
+      "region": "Hawaiʻi",
+      "country": "USA",
+      "location": null
+    },
+    {
+      "id": "venue-sol-mexican-cocina-denver",
+      "name": "SOL Mexican Cocina (Denver)",
+      "city": "Denver",
+      "region": "Colorado",
+      "country": "USA",
+      "location": {
+        "lat": 39.7392,
+        "lng": -104.9903,
+        "precision": "city-centroid"
+      },
+      "address": "200 Columbine Street"
+    },
+    {
+      "id": "venue-tabrizis-baltimore",
+      "name": "Tabrizi’s",
+      "city": "Baltimore",
+      "region": "Maryland",
+      "country": "USA",
+      "location": {
+        "lat": 39.2904,
+        "lng": -76.6122,
+        "precision": "city-centroid"
+      }
+    },
+    {
+      "id": "venue-stellar-jay-denver",
+      "name": "Stellar Jay",
+      "city": "Denver",
+      "region": "Colorado",
+      "country": "USA",
+      "location": {
+        "lat": 39.7392,
+        "lng": -104.9903,
+        "precision": "city-centroid"
+      }
     }
   ],
   "records": [
@@ -2149,12 +2348,13 @@
         "exceptionPriority": "permanent"
       },
       "curation": {
-        "status": "outside_scope",
+        "status": "confirmed_visitor_candidate_pending_story_review",
         "basis": "none_verified",
         "reason": "A valued personal favorite; no verified Michelin Guide or James Beard award/nomination established for this restaurant.",
         "evidenceUrls": [],
         "reviewedOn": "2026-10-25",
-        "confidence": "no_qualifying_evidence_found"
+        "confidence": "no_qualifying_evidence_found",
+        "verifiedForPublication": false
       },
       "memory": {
         "headline": "Valentine’s Day in Baltimore",
@@ -2168,7 +2368,8 @@
         "paragraphs": [
           "February 14, 2020: a Valentine's Day meal you remember fondly enough to preserve even without a culinary award. The specific dishes and companions have not been recorded, but the occasion, the restaurant, and its importance to you have.",
           "Gunther & Co. opened in 2016 inside the historic boiler building of the former Gunther Brewing Company in Brewers Hill. The restaurant retains an industrial sense of scale: exposed steel, soaring ceilings, old brewery details and a dramatic living wall. The space is part of what makes it different from an ordinary dining room.",
-          "Chef and co-owner Jerry Trice and restaurateur Nancy Hart Trice built a modern American restaurant with global influences. Jerry has described his seasonal ingredient philosophy as influenced by the practical, resourceful cooking he learned from his grandfather. Their restaurant's hospitality and setting provide a richer backdrop for the Valentine's Day memory."
+          "Chef and co-owner Jerry Trice and restaurateur Nancy Hart Trice built a modern American restaurant with global influences. Jerry has described his seasonal ingredient philosophy as influenced by the practical, resourceful cooking he learned from his grandfather. Their restaurant's hospitality and setting provide a richer backdrop for the Valentine's Day memory.",
+          "I also returned on October 23 and November 28, 2020."
         ],
         "chapters": [
           {
@@ -2201,7 +2402,15 @@
             "url": "https://eatatgunther.com/events/"
           }
         ]
-      }
+      },
+      "additionalConfirmedVisits": [
+        {
+          "date": "2020-10-23"
+        },
+        {
+          "date": "2020-11-28"
+        }
+      ]
     },
     {
       "id": "dining-thames-street-oyster-house-baltimore",
@@ -3196,20 +3405,23 @@
       "status": "confirmed",
       "favorite": false,
       "visit": {
-        "date": null,
-        "year": null,
-        "possibleYears": [],
-        "label": "Date not specified",
-        "precision": "unknown",
-        "source": "Alex marked this restaurant visited in the October 25, 2026 Culture Passport interview; no exact date claimed.",
-        "evidenceType": "direct_user_confirmation"
+        "date": "2025-10-25",
+        "year": 2025,
+        "possibleYears": [
+          2025
+        ],
+        "label": "October 25, 2025",
+        "precision": "day",
+        "source": "Alex marked this restaurant visited in the October 25, 2026 Culture Passport interview; no exact date claimed. Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
+        "evidenceType": "direct_user_confirmation",
+        "attendanceCertainty": "confirmed_visit_date"
       },
       "summary": "An enduring Northern Italian dining room known for hospitality and an exceptional wine list.",
       "memory": {
         "headline": "An Italian institution in Denver",
         "teaser": "An enduring Northern Italian dining room known for hospitality and an exceptional wine list.",
         "story": "You identified Barolo Grill as a place you've visited in Denver. Known for its Northern Italian kitchen, wine collection, and unusually dedicated approach to hospitality, it is included in the Michelin Guide's Colorado selection. We can add the particular occasion to the story whenever you remember it.",
-        "period": "Denver years",
+        "period": "October 25, 2025",
         "source": "User-confirmed visit; Michelin/James Beard historical context sourced separately"
       },
       "recognitions": [
@@ -3241,7 +3453,7 @@
         "note": "Michelin Selected 2026. Ryan Fletter was a 2026 JBF Outstanding Professional in Beverage Service nominee at Barolo Grill, not winner. Neither designation is assumed to coincide with Alex's undated dining visit."
       },
       "curation": {
-        "status": "qualifies",
+        "status": "confirmed_visitor_candidate_pending_story_review",
         "basis": "michelin",
         "reason": "Michelin Guide Selected recognition plus James Beard Foundation 2026 Outstanding Professional in Beverage Service nominee Ryan Fletter at this exact restaurant. Nominee, not winner; actual meal date unknown.",
         "evidenceUrls": [
@@ -3250,7 +3462,8 @@
         ],
         "reviewedOn": "2026-10-27",
         "confidence": "documented",
-        "awardAtVisit": "Visit date unspecified; no claim recognition was held during the meal."
+        "awardAtVisit": "Visit date unspecified; no claim recognition was held during the meal.",
+        "verifiedForPublication": false
       },
       "officialFeatures": [
         {
@@ -4790,22 +5003,23 @@
       "status": "confirmed",
       "favorite": false,
       "visit": {
-        "date": null,
+        "date": "2026-08-23",
         "year": 2026,
         "possibleYears": [
           2026
         ],
-        "label": "2026",
-        "precision": "approximate_year",
-        "source": "Alex directly reported dining at Fino in Denver during 2026 on October 25, 2026.",
-        "evidenceType": "direct_user_recollection"
+        "label": "August 23, 2026",
+        "precision": "day",
+        "source": "Alex directly reported dining at Fino in Denver during 2026 on October 25, 2026. Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
+        "evidenceType": "direct_user_confirmation",
+        "attendanceCertainty": "confirmed_visit_date"
       },
       "summary": "A confirmed 2026 visit to FiNO, the coastal Mediterranean restaurant inside Denver's restored All Inn Hotel on East Colfax. The restaurant opened in March 2026.",
       "memory": {
         "headline": "FiNO, in its first year on Colfax",
         "teaser": "Coastal Mediterranean small plates in a restored midcentury Denver hotel.",
         "story": "I visited FiNO in Denver in 2026, the year the restaurant opened. It's part of the restored All Inn Hotel on East Colfax, with a coastal Mediterranean concept. The specific meal, company and atmosphere of the evening can be added later.",
-        "period": "2026",
+        "period": "August 23, 2026",
         "source": "Direct user confirmation of restaurant and year; hotel and restaurant context independently sourced."
       },
       "recognitions": [],
@@ -4826,23 +5040,24 @@
         "note": "Explicitly included at user's request as a confirmed 2026 visit; not declared a favorite and no Michelin/James Beard award claimed."
       },
       "curation": {
-        "status": "outside_scope",
+        "status": "confirmed_visitor_candidate_pending_story_review",
         "basis": "none_verified",
         "reason": "No direct Michelin or James Beard recognition verified as of the time of this record; the user explicitly asked to include the visit.",
         "evidenceUrls": [],
         "reviewedOn": "2026-10-25",
-        "confidence": "direct_user_confirmation_no_award_claim"
+        "confidence": "direct_user_confirmation_no_award_claim",
+        "verifiedForPublication": false
       },
       "story": {
         "headline": "A new Mediterranean table in a midcentury hotel",
         "paragraphs": [
-          "The restaurant and year are known: FiNO in 2026. The people, dishes and particular night remain to be recalled.",
+          "I visited FiNO on August 23, 2026, during its first year on East Colfax.",
           "FiNO opened in March 2026 at the restored All Inn Hotel, a revival of a midcentury East Colfax property. Its menu draws on the coastal Mediterranean and encourages sharing small plates, wine and cocktails over a longer evening.",
           "The atmosphere and restaurant's first year give the visit a place in Denver's evolving dining story; no Michelin or James Beard award is claimed for this venue."
         ],
         "chapters": [
           {
-            "year": "Midcentury",
+            "year": "2026",
             "title": "A motel on Colfax",
             "detail": "The original property dates to Denver's midcentury motor-inn era."
           },
@@ -5582,21 +5797,23 @@
       "status": "confirmed",
       "favorite": false,
       "visit": {
-        "date": null,
-        "year": null,
-        "possibleYears": [],
-        "label": "Anniversary dinner · Telluride, year unknown",
-        "precision": "unknown",
-        "source": "Direct user confirmation October 27, 2026: Allred's is the restaurant where he ate by the Telluride gondola; later identified as a memorable anniversary dinner.",
-        "evidenceType": "direct_user_recollection",
-        "attendanceCertainty": "restaurant_visit_confirmed_anniversary_date_unknown"
+        "date": "2023-10-14",
+        "year": 2023,
+        "possibleYears": [
+          2023
+        ],
+        "label": "October 14, 2023",
+        "precision": "day",
+        "source": "Direct user confirmation October 27, 2026: Allred's is the restaurant where he ate by the Telluride gondola; later identified as a memorable anniversary dinner. Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
+        "evidenceType": "direct_user_confirmation",
+        "attendanceCertainty": "confirmed_visit_date"
       },
       "summary": "A scenic, memorable anniversary dinner at Allred's, accessed by gondola at Telluride's San Sophia Station, around 10,551 feet elevation. Personally featured for the setting and occasion regardless of restaurant-award status.",
       "memory": {
         "headline": "An anniversary above Telluride",
         "teaser": "A memorable anniversary dinner high above Telluride, where the mountains and gondola-top setting were part of the occasion.",
-        "story": "I remember an anniversary dinner at Allred's, the restaurant perched above Telluride at the San Sophia gondola station. What stayed with me was the scenery and how remarkable it felt to celebrate an anniversary at that mountain setting. I have not yet pinned down the year, company by name, or dishes, but the anniversary and the views are reason enough to keep this evening in the Culture Passport.",
-        "period": "Telluride anniversary; year unknown",
+        "story": "I remember an anniversary dinner at Allred's, the restaurant perched above Telluride at the San Sophia gondola station. What stayed with me was the scenery and how remarkable it felt to celebrate an anniversary at that mountain setting.",
+        "period": "October 14, 2023",
         "source": "Personal memory confirmed by Alex on October 27, 2026. Elevation and venue location from Allred's official website. Exact dining details not inferred."
       },
       "recognitions": [],
@@ -5617,7 +5834,7 @@
         "note": "User explicitly requested a special featured exemption for this scenic, memorable anniversary dinner. Inclusion is personal, not based on Michelin or James Beard recognition."
       },
       "curation": {
-        "status": "outside_scope",
+        "status": "confirmed_visitor_candidate_pending_story_review",
         "basis": "none_verified",
         "reason": "Featured personal-exception restaurant: memorable anniversary dinner and exceptional setting, no qualifying Michelin/James Beard recognition verified.",
         "evidenceUrls": [
@@ -5625,7 +5842,8 @@
           "https://tellurideskiresort.com/dine/"
         ],
         "reviewedOn": "2026-10-27",
-        "confidence": "direct_user_confirmation_anniversary_dinner_no_qualifying_award_claim"
+        "confidence": "direct_user_confirmation_anniversary_dinner_no_qualifying_award_claim",
+        "verifiedForPublication": false
       }
     },
     {
@@ -5877,7 +6095,7 @@
       "memory": {
         "headline": "A familiar Kansas City barbecue table in Overland Park",
         "teaser": "One of the repeatedly visited Jack Stack locations, remembered as a recurring Kansas City dining stop.",
-        "story": "I've eaten at several Jack Stack Barbecue restaurants, and I've returned to the Overland Park location many times. Rather than attaching one invented date to those meals, I want the Culture Passport to reflect that this was a recurring dining place over the years. An interesting part of its history is that chefs from the Overland Park restaurant cooked at the James Beard House in New York in 2012, though that isn't an award and doesn't establish when I ate there.",
+        "story": "I've eaten at several Jack Stack Barbecue restaurants, and I've returned to the Overland Park location many times. Rather than attaching one invented date to those meals, I want the Culture Passport to reflect that this was a recurring dining place over the years. An interesting part of its history is that chefs from the Overland Park restaurant cooked at the James Beard House in New York in 2012, though that isn't an award and doesn't establish when I ate there. I also visited the Lee’s Summit location.",
         "period": "Repeated Kansas City area visits; years unspecified",
         "source": "Direct user recollection October 27, 2026; JBF chef-team program independently documented by the James Beard Foundation. No timing/food/companion details inferred."
       },
@@ -5913,7 +6131,7 @@
         "note": "Include via a clearly labeled official Foundation connection (2012 Beard House dinner by Overland Park chefs); not James Beard Award-winning, no nomination, and restaurant visit years unknown."
       },
       "curation": {
-        "status": "outside_scope",
+        "status": "confirmed_visitor_candidate_pending_story_review",
         "basis": "jbf_official_program",
         "reason": "Exact-branch chefs documented by the JBF's 2012 Beard House dinner; curated in separate official On the Radar tier without presenting participation as an award.",
         "officialFeature": {
@@ -5929,8 +6147,15 @@
           "https://www.jackstackbbq.com/locations/overland-park"
         ],
         "reviewedOn": "2026-10-27",
-        "confidence": "confirmed_repeated_dining_with_official_primary_source_program_connection"
-      }
+        "confidence": "confirmed_repeated_dining_with_official_primary_source_program_connection",
+        "verifiedForPublication": false
+      },
+      "additionalConfirmedVisits": [
+        {
+          "site": "Lee’s Summit, Missouri",
+          "date": null
+        }
+      ]
     },
     {
       "id": "dining-the-breadery-crested-butte-date-unknown",
@@ -8687,21 +8912,23 @@
       "status": "confirmed",
       "favorite": false,
       "visit": {
-        "date": null,
-        "year": null,
-        "possibleYears": [],
-        "precision": "unknown",
-        "label": "Confirmed Sagamore Spirit campus restaurant visit · date unknown",
-        "source": "Direct user 2026-11-03: \"I have been to all three of those Baltimore places.\" referring to Water for Chocolate, Ministry of Brewing, and Rye Street Tavern at the Sagamore Spirit distillery. Salt Tavern is separately confirmed from an earlier direct statement.",
+        "date": "2020-02-23",
+        "year": 2020,
+        "possibleYears": [
+          2020
+        ],
+        "precision": "day",
+        "label": "February 23, 2020",
+        "source": "Direct user 2026-11-03: \"I have been to all three of those Baltimore places.\" referring to Water for Chocolate, Ministry of Brewing, and Rye Street Tavern at the Sagamore Spirit distillery. Salt Tavern is separately confirmed from an earlier direct statement. Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
         "evidenceType": "direct_user_confirmation",
-        "attendanceCertainty": "confirmed_named_venue_exact_visit_date_unknown",
+        "attendanceCertainty": "confirmed_visit_date",
         "companions": null,
         "itemsOrdered": null,
-        "operatingEra": "unverified",
+        "operatingEra": "original_2017_2020",
         "possibleOriginalEra": "2017–December 2020",
         "possibleReopenedEra": "July 15, 2024 onward"
       },
-      "summary": "Confirmed visit to Rye Street Tavern next to Sagamore Spirit in Baltimore, exact year, companions and restaurant operating era not established. Original 2017 NoHo/Andrew Carmellini restaurant closed its public dining operation by December 2020; the venue reopened with new operator and design in July 2024.",
+      "summary": "I visited Rye Street Tavern beside Sagamore Spirit on February 23, 2020, during its original run.",
       "recognitions": [],
       "guide": {
         "distinction": "not_verified",
@@ -8720,7 +8947,7 @@
         "note": "Confirmed direct user attendance, date and operating era unknown. Private restaurant award watchlist, not an approved visitor story."
       },
       "curation": {
-        "status": "outside_scope",
+        "status": "confirmed_visitor_candidate_pending_story_review",
         "basis": "none_verified_for_named_venue",
         "reason": "User-confirmed dining venue, but no formal Michelin/JBF recognition for Rye Street Tavern established. Distinguish original 2017–2020 operation from 2024 reopening. Do not infer date or operator.",
         "evidenceUrls": [
@@ -8735,15 +8962,15 @@
       "memory": {
         "headline": "Rye Street Tavern beside Sagamore Spirit",
         "teaser": "A confirmed visit to the waterfront restaurant at the distillery.",
-        "story": "I visited Rye Street Tavern beside the Sagamore Spirit distillery in Baltimore. I haven't specified the date, what I ordered, whom I was with or which operating era I experienced.",
-        "period": "Baltimore · date and operating era unknown",
+        "story": "I visited Rye Street Tavern beside Sagamore Spirit on February 23, 2020, during its original run.",
+        "period": "February 23, 2020",
         "source": "Direct user confirmation November 3, 2026"
       },
       "story": {
         "headline": "Rye Street Tavern at Sagamore Spirit",
         "paragraphs": [
-          "I visited the restaurant on the Sagamore Spirit distillery campus in Baltimore. The date, companions and meal details remain unknown.",
-          "Rye Street Tavern opened in 2017 under NoHo Hospitality and chef Andrew Carmellini, then paused public service during the pandemic. Clyde's Restaurant Group reopened the heavily redesigned restaurant in July 2024. I haven't specified which era I visited."
+          "I visited Rye Street Tavern beside Sagamore Spirit on February 23, 2020, during its original run.",
+          "Rye Street Tavern opened in 2017 under NoHo Hospitality and chef Andrew Carmellini, then paused public service during the pandemic. Clyde's Restaurant Group reopened the heavily redesigned restaurant in July 2024."
         ],
         "sourceUrls": [
           {
@@ -9765,6 +9992,764 @@
         "verifiedForPublication": true,
         "reviewedOn": "2026-11-28"
       }
+    },
+    {
+      "id": "dining-savinas-downtown-denver-date-unknown",
+      "type": "dining",
+      "title": "Savina’s Mexican Kitchen (Downtown Denver)",
+      "venueId": "venue-savinas-downtown-denver",
+      "status": "confirmed",
+      "favorite": false,
+      "visit": {
+        "date": null,
+        "year": null,
+        "possibleYears": [],
+        "precision": "unknown",
+        "label": "Visit date unknown",
+        "source": "Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
+        "evidenceType": "direct_user_confirmation"
+      },
+      "summary": "I visited Savina’s Mexican Kitchen (Downtown Denver) in Denver. Formerly La Loma at this downtown location.",
+      "memory": {
+        "headline": "Savina’s Mexican Kitchen (Downtown Denver)",
+        "teaser": "I visited Savina’s Mexican Kitchen (Downtown Denver) in Denver. Formerly La Loma at this downtown location.",
+        "story": "I visited Savina’s Mexican Kitchen (Downtown Denver) in Denver. Formerly La Loma at this downtown location.",
+        "period": "Visit date unknown"
+      },
+      "recognitions": [
+        {
+          "organization": "5280",
+          "year": 2024,
+          "category": "Best Overall Green Chile",
+          "result": "winner",
+          "recipient": "La Loma",
+          "sourceUrl": "https://5280.com/best-green-chile-in-denver/",
+          "relationship": "Blind tasting winner for the dish under the former La Loma name."
+        }
+      ],
+      "editorial": {
+        "awardQualified": false,
+        "officialFeature": false,
+        "featuredException": false,
+        "publicInclusionRequested": true,
+        "collection": "confirmed_visitor_candidate",
+        "basis": "direct_user_confirmation"
+      },
+      "curation": {
+        "status": "confirmed_visitor_candidate_pending_story_review",
+        "verifiedForPublication": false
+      },
+      "sourceUrl": "https://savinasmexicankitchen.com/locations/downtown/"
+    },
+    {
+      "id": "dining-bearleek-denver-2026-08-21",
+      "type": "dining",
+      "title": "BearLeek",
+      "venueId": "venue-bearleek-denver",
+      "status": "confirmed",
+      "favorite": false,
+      "visit": {
+        "date": "2026-08-21",
+        "year": 2026,
+        "possibleYears": [
+          2026
+        ],
+        "precision": "day",
+        "label": "August 21, 2026",
+        "source": "Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
+        "evidenceType": "direct_user_confirmation"
+      },
+      "summary": "I visited BearLeek in Denver.",
+      "memory": {
+        "headline": "BearLeek",
+        "teaser": "I visited BearLeek in Denver.",
+        "story": "I visited BearLeek in Denver.",
+        "period": "August 21, 2026"
+      },
+      "recognitions": [
+        {
+          "organization": "5280",
+          "year": 2026,
+          "category": "25 Best Restaurants in Denver",
+          "result": "selected",
+          "recipient": "BearLeek",
+          "sourceUrl": "https://5280.com/best-restaurants-denver/",
+          "relationship": "Editorial restaurant selection."
+        },
+        {
+          "organization": "Westword",
+          "year": 2026,
+          "category": "Best Bread and Butter",
+          "result": "winner",
+          "recipient": "BearLeek",
+          "sourceUrl": "https://www.westword.com/best-of-denver/2026/food-and-drink/best-bread-and-butter-40862346/",
+          "relationship": "Dish-specific local editorial award."
+        }
+      ],
+      "editorial": {
+        "awardQualified": false,
+        "officialFeature": false,
+        "featuredException": false,
+        "publicInclusionRequested": true,
+        "collection": "confirmed_visitor_candidate",
+        "basis": "direct_user_confirmation"
+      },
+      "curation": {
+        "status": "confirmed_visitor_candidate_pending_story_review",
+        "verifiedForPublication": false
+      },
+      "sourceUrl": "https://www.bearleek.com/"
+    },
+    {
+      "id": "dining-gaetanos-denver-2026-01-13",
+      "type": "dining",
+      "title": "Gaetano’s",
+      "venueId": "venue-gaetanos-denver",
+      "status": "confirmed",
+      "favorite": false,
+      "visit": {
+        "date": "2026-01-13",
+        "year": 2026,
+        "possibleYears": [
+          2026
+        ],
+        "precision": "day",
+        "label": "January 13, 2026",
+        "source": "Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
+        "evidenceType": "direct_user_confirmation"
+      },
+      "summary": "I visited Gaetano’s in Denver.",
+      "memory": {
+        "headline": "Gaetano’s",
+        "teaser": "I visited Gaetano’s in Denver.",
+        "story": "I visited Gaetano’s in Denver.",
+        "period": "January 13, 2026"
+      },
+      "recognitions": [],
+      "editorial": {
+        "awardQualified": false,
+        "officialFeature": false,
+        "featuredException": false,
+        "publicInclusionRequested": true,
+        "collection": "confirmed_visitor_candidate",
+        "basis": "direct_user_confirmation"
+      },
+      "curation": {
+        "status": "confirmed_visitor_candidate_pending_story_review",
+        "verifiedForPublication": false
+      },
+      "sourceUrl": "https://gaetanositalian.com/"
+    },
+    {
+      "id": "dining-bao-brewhouse-denver-2024-12-24",
+      "type": "dining",
+      "title": "Bao Brewhouse",
+      "venueId": "venue-bao-brewhouse-denver",
+      "status": "confirmed",
+      "favorite": false,
+      "visit": {
+        "date": "2024-12-24",
+        "year": 2024,
+        "possibleYears": [
+          2024
+        ],
+        "precision": "day",
+        "label": "December 24, 2024",
+        "source": "Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
+        "evidenceType": "direct_user_confirmation"
+      },
+      "summary": "I visited Bao Brewhouse in Denver.",
+      "memory": {
+        "headline": "Bao Brewhouse",
+        "teaser": "I visited Bao Brewhouse in Denver.",
+        "story": "I visited Bao Brewhouse in Denver.",
+        "period": "December 24, 2024"
+      },
+      "recognitions": [],
+      "editorial": {
+        "awardQualified": false,
+        "officialFeature": false,
+        "featuredException": false,
+        "publicInclusionRequested": true,
+        "collection": "confirmed_visitor_candidate",
+        "basis": "direct_user_confirmation"
+      },
+      "curation": {
+        "status": "confirmed_visitor_candidate_pending_story_review",
+        "verifiedForPublication": false
+      },
+      "sourceUrl": "https://baobrewhouse.com/"
+    },
+    {
+      "id": "dining-bistro-barbes-denver-2024-10-26",
+      "type": "dining",
+      "title": "Bistro Barbès",
+      "venueId": "venue-bistro-barbes-denver",
+      "status": "confirmed",
+      "favorite": false,
+      "visit": {
+        "date": "2024-10-26",
+        "year": 2024,
+        "possibleYears": [
+          2024
+        ],
+        "precision": "day",
+        "label": "October 26, 2024",
+        "source": "Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
+        "evidenceType": "direct_user_confirmation"
+      },
+      "summary": "I visited Bistro Barbès in Denver. The Park Hill restaurant closed in 2026.",
+      "memory": {
+        "headline": "Bistro Barbès",
+        "teaser": "I visited Bistro Barbès in Denver. The Park Hill restaurant closed in 2026.",
+        "story": "I visited Bistro Barbès in Denver. The Park Hill restaurant closed in 2026.",
+        "period": "October 26, 2024"
+      },
+      "recognitions": [
+        {
+          "organization": "Westword",
+          "year": 2015,
+          "category": "Best French Restaurant",
+          "result": "winner",
+          "recipient": "Bistro Barbès",
+          "sourceUrl": "https://www.westword.com/food-drink/the-ten-best-new-restaurants-in-denver-6616509/",
+          "relationship": "Local editorial award."
+        }
+      ],
+      "editorial": {
+        "awardQualified": false,
+        "officialFeature": false,
+        "featuredException": false,
+        "publicInclusionRequested": true,
+        "collection": "confirmed_visitor_candidate",
+        "basis": "direct_user_confirmation"
+      },
+      "curation": {
+        "status": "confirmed_visitor_candidate_pending_story_review",
+        "verifiedForPublication": false
+      },
+      "sourceUrl": "https://www.bistrobarbes.com/"
+    },
+    {
+      "id": "bar-guinness-open-gate-taproom-halethorpe-2019-03-29",
+      "type": "bar",
+      "title": "Guinness Open Gate Brewery Taproom",
+      "venueId": "venue-guinness-open-gate-taproom-halethorpe",
+      "status": "confirmed",
+      "favorite": false,
+      "visit": {
+        "date": "2019-03-29",
+        "year": 2019,
+        "possibleYears": [
+          2019
+        ],
+        "precision": "day",
+        "label": "March 29, 2019",
+        "source": "Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
+        "evidenceType": "direct_user_confirmation"
+      },
+      "summary": "I visited Guinness Open Gate Brewery Taproom in Halethorpe. The Maryland taproom.",
+      "memory": {
+        "headline": "Guinness Open Gate Brewery Taproom",
+        "teaser": "I visited Guinness Open Gate Brewery Taproom in Halethorpe. The Maryland taproom.",
+        "story": "I visited Guinness Open Gate Brewery Taproom in Halethorpe. The Maryland taproom.",
+        "period": "March 29, 2019"
+      },
+      "recognitions": [],
+      "editorial": {
+        "awardQualified": false,
+        "officialFeature": false,
+        "featuredException": false,
+        "publicInclusionRequested": true,
+        "collection": "confirmed_visitor_candidate",
+        "basis": "direct_user_confirmation"
+      },
+      "curation": {
+        "status": "confirmed_visitor_candidate_pending_story_review",
+        "verifiedForPublication": false
+      },
+      "sourceUrl": "https://www.opentable.com/r/the-taproom-at-guinness-open-gate-brewery-halethorpe"
+    },
+    {
+      "id": "dining-fig-and-olive-meatpacking-2019-01-26",
+      "type": "dining",
+      "title": "FIG & OLIVE Meatpacking",
+      "venueId": "venue-fig-and-olive-meatpacking",
+      "status": "confirmed",
+      "favorite": false,
+      "visit": {
+        "date": "2019-01-26",
+        "year": 2019,
+        "possibleYears": [
+          2019
+        ],
+        "precision": "day",
+        "label": "January 26, 2019",
+        "source": "Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
+        "evidenceType": "direct_user_confirmation"
+      },
+      "summary": "I visited FIG & OLIVE Meatpacking in New York. The Meatpacking District location.",
+      "memory": {
+        "headline": "FIG & OLIVE Meatpacking",
+        "teaser": "I visited FIG & OLIVE Meatpacking in New York. The Meatpacking District location.",
+        "story": "I visited FIG & OLIVE Meatpacking in New York. The Meatpacking District location.",
+        "period": "January 26, 2019"
+      },
+      "recognitions": [],
+      "editorial": {
+        "awardQualified": false,
+        "officialFeature": false,
+        "featuredException": false,
+        "publicInclusionRequested": true,
+        "collection": "confirmed_visitor_candidate",
+        "basis": "direct_user_confirmation"
+      },
+      "curation": {
+        "status": "confirmed_visitor_candidate_pending_story_review",
+        "verifiedForPublication": false
+      }
+    },
+    {
+      "id": "bar-louies-wine-dive-kansas-city-2019-01-18",
+      "type": "bar",
+      "title": "Louie’s Wine Dive (Kansas City)",
+      "venueId": "venue-louies-wine-dive-kansas-city",
+      "status": "confirmed",
+      "favorite": false,
+      "visit": {
+        "date": "2019-01-18",
+        "year": 2019,
+        "possibleYears": [
+          2019
+        ],
+        "precision": "day",
+        "label": "January 18, 2019",
+        "source": "Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
+        "evidenceType": "direct_user_confirmation"
+      },
+      "summary": "I visited Louie’s Wine Dive (Kansas City) in Kansas City. This Kansas City location has since closed.",
+      "memory": {
+        "headline": "Louie’s Wine Dive (Kansas City)",
+        "teaser": "I visited Louie’s Wine Dive (Kansas City) in Kansas City. This Kansas City location has since closed.",
+        "story": "I visited Louie’s Wine Dive (Kansas City) in Kansas City. This Kansas City location has since closed.",
+        "period": "January 18, 2019"
+      },
+      "recognitions": [],
+      "editorial": {
+        "awardQualified": false,
+        "officialFeature": false,
+        "featuredException": false,
+        "publicInclusionRequested": true,
+        "collection": "confirmed_visitor_candidate",
+        "basis": "direct_user_confirmation"
+      },
+      "curation": {
+        "status": "confirmed_visitor_candidate_pending_story_review",
+        "verifiedForPublication": false
+      }
+    },
+    {
+      "id": "dining-affare-kansas-city-2018-12-08",
+      "type": "dining",
+      "title": "Affäre",
+      "venueId": "venue-affare-kansas-city",
+      "status": "confirmed",
+      "favorite": false,
+      "visit": {
+        "date": "2018-12-08",
+        "year": 2018,
+        "possibleYears": [
+          2018
+        ],
+        "precision": "day",
+        "label": "December 8, 2018",
+        "source": "Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
+        "evidenceType": "direct_user_confirmation"
+      },
+      "summary": "I visited Affäre in Kansas City.",
+      "memory": {
+        "headline": "Affäre",
+        "teaser": "I visited Affäre in Kansas City.",
+        "story": "I visited Affäre in Kansas City.",
+        "period": "December 8, 2018"
+      },
+      "recognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2024,
+          "category": "Outstanding Wine and Other Beverages Program",
+          "result": "semifinalist",
+          "recipient": "Affäre",
+          "sourceUrl": "https://www.jamesbeard.org/stories/the-2024-james-beard-awards-semifinalists",
+          "relationship": "The restaurant’s beverage program was recognized after the visit."
+        },
+        {
+          "organization": "James Beard Foundation",
+          "year": 2013,
+          "category": "Best Chef: Midwest",
+          "result": "semifinalist",
+          "recipient": "Martin Heuser, Affäre",
+          "sourceUrl": "https://www.jamesbeard.org/sites/default/files/static/additional/2013-jbf-semifinalists-blog.pdf",
+          "relationship": "Individual chef recognition."
+        }
+      ],
+      "editorial": {
+        "awardQualified": true,
+        "officialFeature": false,
+        "featuredException": false,
+        "publicInclusionRequested": false,
+        "collection": "confirmed_visitor_candidate",
+        "basis": "direct_user_confirmation"
+      },
+      "curation": {
+        "status": "confirmed_visitor_candidate_pending_story_review",
+        "verifiedForPublication": false
+      },
+      "sourceUrl": "https://www.affarekc.com/"
+    },
+    {
+      "id": "dining-le-bilboquet-denver-2023-07-14",
+      "type": "dining",
+      "title": "Le Bilboquet (Denver)",
+      "venueId": "venue-le-bilboquet-denver",
+      "status": "confirmed",
+      "favorite": false,
+      "visit": {
+        "date": "2023-07-14",
+        "year": 2023,
+        "possibleYears": [
+          2023
+        ],
+        "precision": "day",
+        "label": "July 14, 2023",
+        "source": "Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
+        "evidenceType": "direct_user_confirmation"
+      },
+      "summary": "I visited Le Bilboquet (Denver) in Denver. Also visited August 2, 2025.",
+      "memory": {
+        "headline": "Le Bilboquet (Denver)",
+        "teaser": "I visited Le Bilboquet (Denver) in Denver. Also visited August 2, 2025.",
+        "story": "I visited Le Bilboquet (Denver) in Denver. Also visited August 2, 2025.",
+        "period": "July 14, 2023"
+      },
+      "recognitions": [],
+      "editorial": {
+        "awardQualified": false,
+        "officialFeature": false,
+        "featuredException": false,
+        "publicInclusionRequested": true,
+        "collection": "confirmed_visitor_candidate",
+        "basis": "direct_user_confirmation"
+      },
+      "curation": {
+        "status": "confirmed_visitor_candidate_pending_story_review",
+        "verifiedForPublication": false
+      },
+      "sourceUrl": "https://www.lebilboquetdenver.com/",
+      "additionalConfirmedVisits": [
+        {
+          "date": "2025-08-02"
+        }
+      ]
+    },
+    {
+      "id": "dining-takashi-salt-lake-city-2022-10-26",
+      "type": "dining",
+      "title": "Takashi",
+      "venueId": "venue-takashi-salt-lake-city",
+      "status": "confirmed",
+      "favorite": false,
+      "visit": {
+        "date": "2022-10-26",
+        "year": 2022,
+        "possibleYears": [
+          2022
+        ],
+        "precision": "day",
+        "label": "October 26, 2022",
+        "source": "Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
+        "evidenceType": "direct_user_confirmation"
+      },
+      "summary": "I visited Takashi in Salt Lake City.",
+      "memory": {
+        "headline": "Takashi",
+        "teaser": "I visited Takashi in Salt Lake City.",
+        "story": "I visited Takashi in Salt Lake City.",
+        "period": "October 26, 2022"
+      },
+      "recognitions": [
+        {
+          "organization": "Salt Lake magazine",
+          "year": 2011,
+          "category": "Lifetime Achievement",
+          "result": "winner",
+          "recipient": "Takashi Gibo",
+          "sourceUrl": "https://archive.sltrib.com/article.php?id=13702523&itype=storyID",
+          "relationship": "Individual chef recognition, documented by The Salt Lake Tribune."
+        }
+      ],
+      "editorial": {
+        "awardQualified": false,
+        "officialFeature": false,
+        "featuredException": false,
+        "publicInclusionRequested": true,
+        "collection": "confirmed_visitor_candidate",
+        "basis": "direct_user_confirmation"
+      },
+      "curation": {
+        "status": "confirmed_visitor_candidate_pending_story_review",
+        "verifiedForPublication": false
+      },
+      "sourceUrl": "https://www.takashisushi.com/"
+    },
+    {
+      "id": "dining-il-posto-denver-2022-08-24",
+      "type": "dining",
+      "title": "Il Posto",
+      "venueId": "venue-il-posto-denver",
+      "status": "confirmed",
+      "favorite": false,
+      "visit": {
+        "date": "2022-08-24",
+        "year": 2022,
+        "possibleYears": [
+          2022
+        ],
+        "precision": "day",
+        "label": "August 24, 2022",
+        "source": "Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
+        "evidenceType": "direct_user_confirmation"
+      },
+      "summary": "I visited Il Posto in Denver. The Larimer Street location.",
+      "memory": {
+        "headline": "Il Posto",
+        "teaser": "I visited Il Posto in Denver. The Larimer Street location.",
+        "story": "I visited Il Posto in Denver. The Larimer Street location.",
+        "period": "August 24, 2022"
+      },
+      "recognitions": [],
+      "editorial": {
+        "awardQualified": false,
+        "officialFeature": false,
+        "featuredException": false,
+        "publicInclusionRequested": true,
+        "collection": "confirmed_visitor_candidate",
+        "basis": "direct_user_confirmation"
+      },
+      "curation": {
+        "status": "confirmed_visitor_candidate_pending_story_review",
+        "verifiedForPublication": false
+      },
+      "sourceUrl": "https://sbg.colorado.gov/sites/sbg/files/documents/All-State%20Liquor%20Licenses%2012.01.2022.pdf"
+    },
+    {
+      "id": "dining-benzina-denver-2022-03-20",
+      "type": "dining",
+      "title": "Benzina",
+      "venueId": "venue-benzina-denver",
+      "status": "confirmed",
+      "favorite": false,
+      "visit": {
+        "date": "2022-03-20",
+        "year": 2022,
+        "possibleYears": [
+          2022
+        ],
+        "precision": "day",
+        "label": "March 20, 2022",
+        "source": "Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
+        "evidenceType": "direct_user_confirmation"
+      },
+      "summary": "I visited Benzina in Denver.",
+      "memory": {
+        "headline": "Benzina",
+        "teaser": "I visited Benzina in Denver.",
+        "story": "I visited Benzina in Denver.",
+        "period": "March 20, 2022"
+      },
+      "recognitions": [],
+      "editorial": {
+        "awardQualified": false,
+        "officialFeature": false,
+        "featuredException": false,
+        "publicInclusionRequested": true,
+        "collection": "confirmed_visitor_candidate",
+        "basis": "direct_user_confirmation"
+      },
+      "curation": {
+        "status": "confirmed_visitor_candidate_pending_story_review",
+        "verifiedForPublication": false
+      },
+      "sourceUrl": "https://benzinadenver.com/about"
+    },
+    {
+      "id": "bar-volcano-winery-hawaii-2021-10-31",
+      "type": "bar",
+      "title": "Volcano Winery",
+      "venueId": "venue-volcano-winery-hawaii",
+      "status": "confirmed",
+      "favorite": false,
+      "visit": {
+        "date": "2021-10-31",
+        "year": 2021,
+        "possibleYears": [
+          2021
+        ],
+        "precision": "day",
+        "label": "October 31, 2021",
+        "source": "Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
+        "evidenceType": "direct_user_confirmation"
+      },
+      "summary": "I visited Volcano Winery in Volcano. The winery in Volcano on Hawaiʻi Island.",
+      "memory": {
+        "headline": "Volcano Winery",
+        "teaser": "I visited Volcano Winery in Volcano. The winery in Volcano on Hawaiʻi Island.",
+        "story": "I visited Volcano Winery in Volcano. The winery in Volcano on Hawaiʻi Island.",
+        "period": "October 31, 2021"
+      },
+      "recognitions": [
+        {
+          "organization": "Riverside International Wine Competition",
+          "year": 2003,
+          "category": "Macadamia Nut Honey Wine",
+          "result": "bronze",
+          "recipient": "Volcano Winery Macadamia Nut Honey Wine",
+          "sourceUrl": "https://cherrywine.com/wines/macadamia-nut-honey-wine/",
+          "relationship": "Producer-reported medal for the named wine."
+        }
+      ],
+      "editorial": {
+        "awardQualified": false,
+        "officialFeature": false,
+        "featuredException": false,
+        "publicInclusionRequested": true,
+        "collection": "confirmed_visitor_candidate",
+        "basis": "direct_user_confirmation"
+      },
+      "curation": {
+        "status": "confirmed_visitor_candidate_pending_story_review",
+        "verifiedForPublication": false
+      },
+      "sourceUrl": "https://volcanowinery.com/vineyard"
+    },
+    {
+      "id": "dining-sol-mexican-cocina-denver-2024-05-25",
+      "type": "dining",
+      "title": "SOL Mexican Cocina (Denver)",
+      "venueId": "venue-sol-mexican-cocina-denver",
+      "status": "confirmed",
+      "favorite": false,
+      "visit": {
+        "date": "2024-05-25",
+        "year": 2024,
+        "possibleYears": [
+          2024
+        ],
+        "precision": "day",
+        "label": "May 25, 2024",
+        "source": "Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
+        "evidenceType": "direct_user_confirmation"
+      },
+      "summary": "I visited SOL Mexican Cocina (Denver) in Denver. The Cherry Creek location, which has since closed.",
+      "memory": {
+        "headline": "SOL Mexican Cocina (Denver)",
+        "teaser": "I visited SOL Mexican Cocina (Denver) in Denver. The Cherry Creek location, which has since closed.",
+        "story": "I visited SOL Mexican Cocina (Denver) in Denver. The Cherry Creek location, which has since closed.",
+        "period": "May 25, 2024"
+      },
+      "recognitions": [],
+      "editorial": {
+        "awardQualified": false,
+        "officialFeature": false,
+        "featuredException": false,
+        "publicInclusionRequested": true,
+        "collection": "confirmed_visitor_candidate",
+        "basis": "direct_user_confirmation"
+      },
+      "curation": {
+        "status": "confirmed_visitor_candidate_pending_story_review",
+        "verifiedForPublication": false
+      },
+      "sourceUrl": "https://businessden.com/mexican-restaurant-closes-after-10-years-in-cherry-creek/"
+    },
+    {
+      "id": "dining-tabrizis-baltimore-2020-10-08",
+      "type": "dining",
+      "title": "Tabrizi’s",
+      "venueId": "venue-tabrizis-baltimore",
+      "status": "confirmed",
+      "favorite": false,
+      "visit": {
+        "date": "2020-10-08",
+        "year": 2020,
+        "possibleYears": [
+          2020
+        ],
+        "precision": "day",
+        "label": "October 8, 2020",
+        "source": "Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
+        "evidenceType": "direct_user_confirmation"
+      },
+      "summary": "I visited Tabrizi’s in Baltimore.",
+      "memory": {
+        "headline": "Tabrizi’s",
+        "teaser": "I visited Tabrizi’s in Baltimore.",
+        "story": "I visited Tabrizi’s in Baltimore.",
+        "period": "October 8, 2020"
+      },
+      "recognitions": [],
+      "editorial": {
+        "awardQualified": false,
+        "officialFeature": false,
+        "featuredException": false,
+        "publicInclusionRequested": true,
+        "collection": "confirmed_visitor_candidate",
+        "basis": "direct_user_confirmation"
+      },
+      "curation": {
+        "status": "confirmed_visitor_candidate_pending_story_review",
+        "verifiedForPublication": false
+      }
+    },
+    {
+      "id": "dining-stellar-jay-denver-2025-01-04",
+      "type": "dining",
+      "title": "Stellar Jay",
+      "venueId": "venue-stellar-jay-denver",
+      "status": "confirmed",
+      "favorite": false,
+      "visit": {
+        "date": "2025-01-04",
+        "year": 2025,
+        "possibleYears": [
+          2025
+        ],
+        "precision": "day",
+        "label": "January 4, 2025",
+        "source": "Alex directly confirmed attending every visit in the November 28, 2026 reconciliation.",
+        "evidenceType": "direct_user_confirmation"
+      },
+      "summary": "I visited Stellar Jay in Denver. The rooftop restaurant at Populus.",
+      "memory": {
+        "headline": "Stellar Jay",
+        "teaser": "I visited Stellar Jay in Denver. The rooftop restaurant at Populus.",
+        "story": "I visited Stellar Jay in Denver. The rooftop restaurant at Populus.",
+        "period": "January 4, 2025"
+      },
+      "recognitions": [],
+      "editorial": {
+        "awardQualified": false,
+        "officialFeature": false,
+        "featuredException": false,
+        "publicInclusionRequested": true,
+        "collection": "confirmed_visitor_candidate",
+        "basis": "direct_user_confirmation"
+      },
+      "curation": {
+        "status": "confirmed_visitor_candidate_pending_story_review",
+        "verifiedForPublication": false
+      },
+      "sourceUrl": "https://stellarjayrestaurant.com/"
     }
   ],
   "origin": {
