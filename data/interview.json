@@ -10702,6 +10702,47 @@
         "basis": "regional_editorial_venue_award_and_direct_attendance",
         "verifiedForPublication": false
       }
+    },
+    {
+      "id": "candidate-hilo-moon-and-turtle",
+      "name": "Moon & Turtle",
+      "area": "Hilo, Hawaiʻi Island",
+      "category": "dining",
+      "venueType": "restaurant",
+      "visitStatus": "confirmed",
+      "confirmedVisitId": "dining-moon-and-turtle-hilo-2021",
+      "visitDate": null,
+      "visitPrecision": "approximate_year",
+      "visitYear": 2021,
+      "wantsToVisit": false,
+      "reviewedOn": "2026-11-28",
+      "reviewSource": "Alex directly confirmed on November 28, 2026 that he visited Moon & Turtle in 2021.",
+      "recognition": "Mark Pomaski was a 2022 James Beard Best Chef: Northwest and Pacific semifinalist. The restaurant earned 2018 Hale ʻAina bronze for Best Big Island Restaurant.",
+      "recognitionYear": 2022,
+      "awardFamily": "beard",
+      "sourceUrl": "https://archive.jamesbeard.org/blog/the-2022-james-beard-award-semifinalists",
+      "recognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2022,
+          "category": "Best Chef: Northwest and Pacific",
+          "result": "semifinalist",
+          "recipient": "Mark Pomaski, Moon & Turtle",
+          "sourceUrl": "https://archive.jamesbeard.org/blog/the-2022-james-beard-award-semifinalists",
+          "relationship": "Individual chef recognition.",
+          "timingRelativeToVisit": "after_visit"
+        },
+        {
+          "organization": "HONOLULU Magazine",
+          "year": 2018,
+          "category": "Hale ʻAina Awards: Best Big Island Restaurant",
+          "result": "bronze",
+          "recipient": "Moon & Turtle",
+          "sourceUrl": "https://www.honolulumagazine.com/listings/2020-hawaii-restaurant-guide/moon-and-turtle/",
+          "relationship": "Restaurant-level regional award.",
+          "timingRelativeToVisit": "before_visit"
+        }
+      ]
     }
   ],
   "source": {

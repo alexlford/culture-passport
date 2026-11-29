@@ -1822,6 +1822,20 @@
         "lng": -104.9903,
         "precision": "city-centroid"
       }
+    },
+    {
+      "id": "venue-moon-and-turtle-hilo",
+      "name": "Moon & Turtle",
+      "city": "Hilo",
+      "region": "Hawaiʻi",
+      "country": "USA",
+      "address": "51 Kalākaua Street",
+      "location": {
+        "lat": 19.72991,
+        "lng": -155.09073,
+        "precision": "city-centroid",
+        "sourceUrl": "https://www.geonames.org/5855927/hilo.html"
+      }
     }
   ],
   "records": [
@@ -10750,6 +10764,65 @@
         "verifiedForPublication": false
       },
       "sourceUrl": "https://stellarjayrestaurant.com/"
+    },
+    {
+      "id": "dining-moon-and-turtle-hilo-2021",
+      "type": "dining",
+      "title": "Moon & Turtle",
+      "venueId": "venue-moon-and-turtle-hilo",
+      "status": "confirmed",
+      "favorite": false,
+      "visit": {
+        "date": null,
+        "year": 2021,
+        "possibleYears": [
+          2021
+        ],
+        "label": "2021",
+        "precision": "approximate_year",
+        "source": "Alex directly confirmed on November 28, 2026 that he visited Moon & Turtle in 2021.",
+        "evidenceType": "direct_user_confirmation"
+      },
+      "summary": "I visited Moon & Turtle in downtown Hilo in 2021.",
+      "memory": {
+        "headline": "Moon & Turtle in Hilo",
+        "teaser": "A 2021 visit to the downtown Hilo restaurant.",
+        "story": "I visited Moon & Turtle in Hilo in 2021. The restaurant is known for its Pacific-influenced cooking and locally sourced seafood.",
+        "period": "Hilo · 2021"
+      },
+      "sourceUrl": "https://www.honolulumagazine.com/listings/2020-hawaii-restaurant-guide/moon-and-turtle/",
+      "recognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2022,
+          "category": "Best Chef: Northwest and Pacific",
+          "result": "semifinalist",
+          "recipient": "Mark Pomaski, Moon & Turtle",
+          "sourceUrl": "https://archive.jamesbeard.org/blog/the-2022-james-beard-award-semifinalists",
+          "relationship": "Individual chef recognition.",
+          "timingRelativeToVisit": "after_visit"
+        },
+        {
+          "organization": "HONOLULU Magazine",
+          "year": 2018,
+          "category": "Hale ʻAina Awards: Best Big Island Restaurant",
+          "result": "bronze",
+          "recipient": "Moon & Turtle",
+          "sourceUrl": "https://www.honolulumagazine.com/listings/2020-hawaii-restaurant-guide/moon-and-turtle/",
+          "relationship": "Restaurant-level regional award.",
+          "timingRelativeToVisit": "before_visit"
+        }
+      ],
+      "editorial": {
+        "awardQualified": true,
+        "officialFeature": false,
+        "featuredException": false
+      },
+      "curation": {
+        "status": "confirmed_visitor_candidate_pending_story_review",
+        "basis": "direct_user_attendance",
+        "verifiedForPublication": false
+      }
     }
   ],
   "origin": {

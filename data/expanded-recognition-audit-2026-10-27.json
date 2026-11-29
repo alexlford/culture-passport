@@ -5,12 +5,12 @@
   "title": "Expanded Michelin and James Beard Recognition Audit of Confirmed Culture Passport Restaurants",
   "scope": {
     "source": "data/records.json confirmed dining experiences plus data/dining-awards-audit.json confirmedArchiveOnly entries not represented as canonical dining records",
-    "restaurantEntriesReviewed": 66,
+    "restaurantEntriesReviewed": 67,
     "canonicalDistinctVenues": 60,
     "archiveOnlyAdditionalEntries": 5,
     "note": "Includes a Jack Stack restaurant-group memory covering as-yet-unidentified branches in addition to its separately confirmed Overland Park location. Excludes J-Bar (cocktail bar, not restaurant) and all unconfirmed interview candidates. Repeated visits to one venue count once. October 31: added a new separately confirmed Rye Plaza visit to the private award archive, without transferring Bluestem/Leawood awards. November 3: Salt Tavern 2018 confirmed first visit, editorial/personal exception with no national award asserted. November 3: Water for Chocolate confirmed as restaurant visit, date unknown, archived without verified formal honor; Ministry of Brewing is a bar and excluded from these restaurant totals. Direct November 3 Baltimore triple confirmation includes Rye Street Tavern at Sagamore, alongside Water for Chocolate and Ministry of Brewing. Salt Tavern separately previously confirmed. Rye visit date and era unknown. November 5: Officina DC directly confirmed, exact venue section and date unknown; added to archival recognition sweep and watchlist without claiming awards. November 28: The Town Company Kansas City exact-day dinner confirmed (former wish fulfilled) and Fishermen's View Sandwich Cape Cod seafood visit identity resolved with date unknown. Local editorial venue awards and individual 2026 JBF chef semifinalists are attributed precisely; both included in national-award watchlist without claiming venue-level JBF/Michelin honors.",
     "coverageLimitation": "Targeted verified official-source sweep and secondary 5280 discovery index, not an exhaustive audit of historical years. 'Not verified' is not 'never honored'; the 2026 Colorado Michelin list should not be generalized to other years or areas. Cambridge additions on 2026-10-28 are coverage placeholders with recognitionReviewStatus pending, not completed recognition reviews.",
-    "restaurantEntriesTracked": 79,
+    "restaurantEntriesTracked": 80,
     "restaurantEntriesPendingRecognitionReview": 13
   },
   "rules": {
@@ -81,7 +81,7 @@
   },
   "countsByTier": {
     "archived_pending_recognition": 37,
-    "formal_michelin_jbf_recognition": 27,
+    "formal_michelin_jbf_recognition": 28,
     "personal_featured_exception": 10,
     "official_program_or_editorial_connection": 5
   },
@@ -2506,6 +2506,41 @@
       "personalFeaturedException": false,
       "officialSourceUrls": [],
       "formalRecognitions": [],
+      "officialFeatures": []
+    },
+    {
+      "venueId": "venue-moon-and-turtle-hilo",
+      "restaurantName": "Moon & Turtle",
+      "city": "Hilo",
+      "region": "Hawaiʻi",
+      "experienceIds": [
+        "dining-moon-and-turtle-hilo-2021"
+      ],
+      "rememberedPeriods": [
+        "2021"
+      ],
+      "collectionTier": "formal_michelin_jbf_recognition",
+      "recognitionReviewStatus": "reviewed",
+      "reviewedOn": "2026-11-28",
+      "formalAwardOrGuideQualified": true,
+      "officialProgramConnection": false,
+      "personalFeaturedException": false,
+      "officialSourceUrls": [
+        "https://archive.jamesbeard.org/blog/the-2022-james-beard-award-semifinalists",
+        "https://www.honolulumagazine.com/listings/2020-hawaii-restaurant-guide/moon-and-turtle/"
+      ],
+      "formalRecognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2022,
+          "category": "Best Chef: Northwest and Pacific",
+          "result": "semifinalist",
+          "recipient": "Mark Pomaski, Moon & Turtle",
+          "sourceUrl": "https://archive.jamesbeard.org/blog/the-2022-james-beard-award-semifinalists",
+          "relationship": "Individual chef recognition.",
+          "timingRelativeToVisit": "after_visit"
+        }
+      ],
       "officialFeatures": []
     }
   ],
