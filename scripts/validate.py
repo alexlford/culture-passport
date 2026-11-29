@@ -769,10 +769,10 @@ assert all(any(c["area"] == active_batch["area"] and c["name"] == name for c in 
 kc_not_recalled = ["Corvino Supper Club & Tasting Room", "The Antler Room", "Bluestem", "Rye (Leawood)", "The Town Company", "Fox & Pearl", "Waldo Thai", "The American Restaurant"]
 kc_reviewed = [c for c in candidates if c["area"] == "Kansas City Metro" and (c["name"] in kc_not_recalled or c["name"] == "Fox and Pearl")]
 assert len(kc_reviewed) == 9
-# The October 25 batch was only a tentative recollection. Preserve the seven
-# other venues' tentative status, while honoring the user's later direct correction.
+# The October 25 batch was only a tentative recollection. Preserve other
+# nonvisit answers, while honoring the user's later Town Company visit on Nov 28.
 assert all(c["visitStatus"] == "not_visited" and c["reviewCertainty"] == ("explicit_nonattendance" if c["name"] in {"The Antler Room", "The American Restaurant", "Corvino Supper Club & Tasting Room"} else "explicit_nonvisit_with_wishlist_intent" if c["name"] in {"Fox and Pearl", "Fox & Pearl", "The Town Company"} else "explicit_nonattendance" if c["name"] == "Waldo Thai" else "tentative_negative")
-           for c in kc_reviewed if c["name"] not in {"Bluestem", "Rye (Leawood)"})
+           for c in kc_reviewed if c["name"] not in {"Bluestem", "Rye (Leawood)", "The Town Company"})
 bluestem = next(c for c in kc_reviewed if c["name"] == "Bluestem")
 assert bluestem["visitStatus"] == "not_visited" and bluestem["reviewCertainty"] == "explicit_nonattendance"
 assert bluestem["reviewedOn"] == "2026-11-03"
