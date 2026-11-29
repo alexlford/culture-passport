@@ -4561,6 +4561,221 @@
         }
       ],
       "notes": "Future interest, not attendance. Preserve source, award category, year and recipient; any personal chef distinction is not a venue award. Excluded from public visitor experiences."
+    },
+    {
+      "id": "want-to-visit-boston-la-padrona",
+      "candidateId": "candidate-boston-la-padrona",
+      "name": "La Padrona",
+      "category": "dining",
+      "venueType": "restaurant",
+      "status": "want_to_visit",
+      "visitStatus": "not_visited",
+      "addedOn": "2026-11-28",
+      "metroArea": "Greater Boston",
+      "venueScope": "exact_site",
+      "location": {
+        "address": "38 Trinity Place",
+        "city": "Boston",
+        "region": "Massachusetts",
+        "country": "USA"
+      },
+      "website": "https://www.lapadronaboston.com/",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "source": {
+        "type": "direct_user_response",
+        "date": "2026-11-28",
+        "quote": "La Padrona Boston: Wishlist",
+        "context": "Culture Passport Boston Round 14"
+      },
+      "userNote": "I have not visited, but want to go.",
+      "desiredVisitDate": null,
+      "recognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "awardType": "jbf_semifinalist",
+          "category": "Best Chef: Northeast",
+          "result": "semifinalist",
+          "recipient": "Amarilys Colón, La Padrona, Boston, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "relationship": "Chef Amarilys Colón was a semifinalist while at La Padrona. Not a restaurant-level JBF award or proof of visit."
+        }
+      ],
+      "notes": "Future intent only; preserve each individual chef or beverage professional award scope. Exclude from confirmed visitor collection."
+    },
+    {
+      "id": "want-to-visit-boston-lenox-sophia",
+      "candidateId": "candidate-boston-lenox-sophia",
+      "name": "Lenox Sophia",
+      "category": "dining",
+      "venueType": "restaurant",
+      "status": "want_to_visit",
+      "visitStatus": "not_visited",
+      "addedOn": "2026-11-28",
+      "metroArea": "Greater Boston",
+      "venueScope": "exact_site",
+      "location": {
+        "address": "87 A Street",
+        "city": "Boston",
+        "region": "Massachusetts",
+        "country": "USA"
+      },
+      "website": "https://www.lenoxsophia.com/",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "source": {
+        "type": "direct_user_response",
+        "date": "2026-11-28",
+        "quote": "Lenox Sophia: Wishlist",
+        "context": "Culture Passport Boston Round 14"
+      },
+      "userNote": "I have not visited, but want to go.",
+      "desiredVisitDate": null,
+      "recognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "awardType": "jbf_semifinalist",
+          "category": "Best Chef: Northeast",
+          "result": "semifinalist",
+          "recipient": "Shi Mei, Lenox Sophia, Boston, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "relationship": "Chef Shi Mei individually recognized, not a venue-level prize and not proof of attendance."
+        }
+      ],
+      "notes": "Future intent only; preserve each individual chef or beverage professional award scope. Exclude from confirmed visitor collection."
+    },
+    {
+      "id": "want-to-visit-quincy-le-madeline",
+      "candidateId": "candidate-quincy-le-madeline",
+      "name": "Lê Madeline",
+      "category": "dining",
+      "venueType": "restaurant",
+      "status": "want_to_visit",
+      "visitStatus": "not_visited",
+      "addedOn": "2026-11-28",
+      "metroArea": "Greater Boston",
+      "venueScope": "exact_site",
+      "location": {
+        "address": "409 Hancock Street",
+        "city": "Quincy",
+        "region": "Massachusetts",
+        "country": "USA"
+      },
+      "website": "https://www.lemadeline.com/",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "source": {
+        "type": "direct_user_response",
+        "date": "2026-11-28",
+        "quote": "Lê Madeline: Wishlist",
+        "context": "Culture Passport Boston Round 14"
+      },
+      "userNote": "I have not visited, but want to go.",
+      "desiredVisitDate": null,
+      "recognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "awardType": "jbf_semifinalist",
+          "category": "Best Chef: Northeast",
+          "result": "semifinalist",
+          "recipient": "Peter Nguyen, Lê Madeline, Quincy, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "relationship": "Chef Peter Nguyen individually recognized while at the named restaurant, not a venue-level prize or visit."
+        }
+      ],
+      "notes": "Future intent only; preserve each individual chef or beverage professional award scope. Exclude from confirmed visitor collection."
+    },
+    {
+      "id": "want-to-visit-boston-zurito",
+      "candidateId": "candidate-boston-zurito",
+      "name": "Zurito",
+      "category": "dining",
+      "venueType": "restaurant",
+      "status": "want_to_visit",
+      "visitStatus": "not_visited",
+      "addedOn": "2026-11-28",
+      "metroArea": "Greater Boston",
+      "venueScope": "exact_site",
+      "location": {
+        "address": "26 Charles Street",
+        "city": "Boston",
+        "region": "Massachusetts",
+        "country": "USA"
+      },
+      "website": "https://www.zuritoboston.com/",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "source": {
+        "type": "direct_user_response",
+        "date": "2026-11-28",
+        "quote": "ZURiTO: Wishlist",
+        "context": "Culture Passport Boston Round 14"
+      },
+      "userNote": "I have not visited, but want to go.",
+      "desiredVisitDate": null,
+      "recognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "awardType": "jbf_semifinalist",
+          "category": "Outstanding Professional in Beverage Service",
+          "result": "semifinalist",
+          "recipient": "Nader Asgari-Tari, Zurito, Boston, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "relationship": "Wine director Nader Asgari-Tari individually recognized, not a restaurant/bar trophy or attendance proof."
+        }
+      ],
+      "notes": "Future intent only; preserve each individual chef or beverage professional award scope. Exclude from confirmed visitor collection."
+    },
+    {
+      "id": "want-to-visit-boston-koji-club",
+      "candidateId": "candidate-boston-koji-club",
+      "name": "The Koji Club",
+      "category": "bar",
+      "venueType": "bar",
+      "status": "want_to_visit",
+      "visitStatus": "not_visited",
+      "addedOn": "2026-11-28",
+      "metroArea": "Greater Boston",
+      "venueScope": "exact_site",
+      "location": {
+        "address": "525 Western Avenue",
+        "city": "Boston",
+        "region": "Massachusetts",
+        "country": "USA"
+      },
+      "website": "https://www.thekojiclub.com/",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "source": {
+        "type": "direct_user_response",
+        "date": "2026-11-28",
+        "quote": "The Koji Club: Wishlist",
+        "context": "Culture Passport Boston Round 14"
+      },
+      "userNote": "I have not visited, but want to go.",
+      "desiredVisitDate": null,
+      "recognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2026,
+          "awardType": "jbf_semifinalist",
+          "category": "Outstanding Professional in Beverage Service",
+          "result": "semifinalist",
+          "recipient": "Alyssa Mikiko DiPasquale, The Koji Club, Boston, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/james-beard-award-semifinalists-2026",
+          "relationship": "Owner/sake professional Alyssa Mikiko DiPasquale individually recognized, not a standalone venue award or visit."
+        }
+      ],
+      "notes": "Future intent only; preserve each individual chef or beverage professional award scope. Exclude from confirmed visitor collection."
     }
   ],
   "interviewConvention": {
