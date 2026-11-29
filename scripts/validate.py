@@ -1151,9 +1151,12 @@ assert {"The Book of Mormon", "SIX", "The Second City — Chicago holiday outing
 
 # Provenance and geography integrity for the new Boston / Cape Cod memory lead.
 assert {"Boston", "Cape Cod", "Cambridge, UK"}.issubset(interview_data["periods"])
+# This previously unidentified Cape Cod memory was resolved by direct user
+# confirmation on Nov 28. Preserve the unknown historical visit date.
 assert any(lead["id"] == "boston-cape-cod-seafood-unknown"
-           and lead["venueIdentityConfirmed"] is False
-           and lead["publishAsExperience"] is False
+           and lead["venueIdentityConfirmed"] is True
+           and lead["publishAsExperience"] is True
+           and lead["confirmedVisitId"] == "dining-fishermens-view-sandwich-cape-cod-date-unknown"
            and lead["visitDate"] is None
            for lead in interview_data["memoryLeads"])
 assert not any(r["title"].startswith("Unidentified excellent fish restaurant") for r in records)
