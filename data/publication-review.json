@@ -1105,6 +1105,14 @@
       "status": "approved",
       "approvedDigest": "9ef986b6cdea9e3a014d00e1deb83ff1c6adc2d6503e60ea4da85958e4075c10",
       "reviewedOn": "2026-11-28"
+    },
+    {
+      "id": "dining-paia-fish-market-front-street-lahaina-date-unknown",
+      "title": "Paʻia Fish Market (Front Street)",
+      "category": "dining",
+      "status": "pending",
+      "approvedDigest": null,
+      "reviewedOn": null
     }
   ]
 }

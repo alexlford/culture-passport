@@ -10743,6 +10743,29 @@
           "timingRelativeToVisit": "before_visit"
         }
       ]
+    },
+    {
+      "id": "candidate-maui-paia-fish-market-front-street",
+      "name": "Paʻia Fish Market (Front Street)",
+      "area": "Maui, Hawaiʻi",
+      "category": "dining",
+      "venueType": "restaurant",
+      "visitStatus": "confirmed",
+      "visitDate": null,
+      "visitPrecision": "unknown",
+      "confirmedVisitId": "dining-paia-fish-market-front-street-lahaina-date-unknown",
+      "wantsToVisit": false,
+      "addressHint": "632 Front Street, Lahaina",
+      "sourceUrl": "https://paiafishmarket.com/locations/front-street/",
+      "reviewSource": "Alex directly confirmed visiting Paʻia Fish Market. Front Street is inferred from the immediately preceding Lahaina discussion. The date was not specified.",
+      "reviewedOn": "2026-11-28",
+      "operatingStatus": "closed",
+      "operatingStatusSourceUrl": "https://paiafishmarket.com/about/",
+      "screening": {
+        "status": "historical_visit_confirmed",
+        "note": "The Front Street site is assigned from the Lahaina context. The restaurant’s location list shows the Front Street branch as closed. The 2026 readers’ choice ranking names the brand without specifying the branch.",
+        "sourceUrl": "https://www.hawaiimagazine.com/2026-readers-choice-awards-maui/"
+      }
     }
   ],
   "source": {

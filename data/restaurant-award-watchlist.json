@@ -2239,6 +2239,39 @@
       "recognitionEvents": [],
       "expandedReviewTier": "archived_pending_recognition",
       "expandedRecognitionAuditRef": "data/expanded-recognition-audit-2026-10-27.json"
+    },
+    {
+      "id": "venue-paia-fish-market-front-street-lahaina",
+      "venueId": "venue-paia-fish-market-front-street-lahaina",
+      "venueName": "Paʻia Fish Market (Front Street)",
+      "city": "Lahaina",
+      "region": "Hawaiʻi",
+      "experienceIds": [
+        "dining-paia-fish-market-front-street-lahaina-date-unknown"
+      ],
+      "visitPeriods": [
+        "Date unknown"
+      ],
+      "status": "monitoring",
+      "reviewStatus": "pending_recognition_review",
+      "lastReviewedOn": "2026-11-28",
+      "featuredException": false,
+      "evidenceRefs": [
+        "https://paiafishmarket.com/locations/front-street/",
+        "https://paiafishmarket.com/about/",
+        "https://www.hawaiimagazine.com/2026-readers-choice-awards-maui/"
+      ],
+      "sourceNotes": "2026 Maui seafood ranking names the brand. The source does not attribute it to the Front Street branch.",
+      "reviewHistory": [
+        {
+          "date": "2026-11-28",
+          "result": "confirmed_visit_added",
+          "note": "Historical branch visit recorded for venue-specific recognition review."
+        }
+      ],
+      "recognitionEvents": [],
+      "expandedReviewTier": "archived_pending_recognition",
+      "expandedRecognitionAuditRef": "data/expanded-recognition-audit-2026-10-27.json"
     }
   ]
 }

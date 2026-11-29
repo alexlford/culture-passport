@@ -10,8 +10,8 @@
     "archiveOnlyAdditionalEntries": 5,
     "note": "Includes a Jack Stack restaurant-group memory covering as-yet-unidentified branches in addition to its separately confirmed Overland Park location. Excludes J-Bar (cocktail bar, not restaurant) and all unconfirmed interview candidates. Repeated visits to one venue count once. October 31: added a new separately confirmed Rye Plaza visit to the private award archive, without transferring Bluestem/Leawood awards. November 3: Salt Tavern 2018 confirmed first visit, editorial/personal exception with no national award asserted. November 3: Water for Chocolate confirmed as restaurant visit, date unknown, archived without verified formal honor; Ministry of Brewing is a bar and excluded from these restaurant totals. Direct November 3 Baltimore triple confirmation includes Rye Street Tavern at Sagamore, alongside Water for Chocolate and Ministry of Brewing. Salt Tavern separately previously confirmed. Rye visit date and era unknown. November 5: Officina DC directly confirmed, exact venue section and date unknown; added to archival recognition sweep and watchlist without claiming awards. November 28: The Town Company Kansas City exact-day dinner confirmed (former wish fulfilled) and Fishermen's View Sandwich Cape Cod seafood visit identity resolved with date unknown. Local editorial venue awards and individual 2026 JBF chef semifinalists are attributed precisely; both included in national-award watchlist without claiming venue-level JBF/Michelin honors.",
     "coverageLimitation": "Targeted verified official-source sweep and secondary 5280 discovery index, not an exhaustive audit of historical years. 'Not verified' is not 'never honored'; the 2026 Colorado Michelin list should not be generalized to other years or areas. Cambridge additions on 2026-10-28 are coverage placeholders with recognitionReviewStatus pending, not completed recognition reviews.",
-    "restaurantEntriesTracked": 80,
-    "restaurantEntriesPendingRecognitionReview": 13
+    "restaurantEntriesTracked": 81,
+    "restaurantEntriesPendingRecognitionReview": 14
   },
   "rules": {
     "formal_michelin_jbf_recognition": "Actual Michelin Star, Bib Gourmand, Selected/Recommended, historical Plate or Michelin restaurant-linked special award, or James Beard semifinalist/finalist/winner tied to named restaurant/chef at that venue, with year, tier and primary source. Only this sets editorial.awardQualified=true.",
@@ -80,7 +80,7 @@
     }
   },
   "countsByTier": {
-    "archived_pending_recognition": 37,
+    "archived_pending_recognition": 38,
     "formal_michelin_jbf_recognition": 28,
     "personal_featured_exception": 10,
     "official_program_or_editorial_connection": 5
@@ -2541,6 +2541,30 @@
           "timingRelativeToVisit": "after_visit"
         }
       ],
+      "officialFeatures": []
+    },
+    {
+      "venueId": "venue-paia-fish-market-front-street-lahaina",
+      "restaurantName": "Paʻia Fish Market (Front Street)",
+      "city": "Lahaina",
+      "region": "Hawaiʻi",
+      "experienceIds": [
+        "dining-paia-fish-market-front-street-lahaina-date-unknown"
+      ],
+      "rememberedPeriods": [
+        "Date unknown"
+      ],
+      "collectionTier": "archived_pending_recognition",
+      "recognitionReviewStatus": "pending",
+      "reviewedOn": null,
+      "formalAwardOrGuideQualified": false,
+      "officialProgramConnection": false,
+      "personalFeaturedException": false,
+      "officialSourceUrls": [
+        "https://paiafishmarket.com/locations/front-street/",
+        "https://paiafishmarket.com/about/"
+      ],
+      "formalRecognitions": [],
       "officialFeatures": []
     }
   ],
