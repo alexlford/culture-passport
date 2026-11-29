@@ -173,8 +173,8 @@ assert "interview-photo-evidence" in (ROOT / "assets/app.js").read_text(encoding
 # Two distinct Hawaii regions are queued, and no attendance is inferred from queueing.
 hilo = interview_data["interviewChapters"]["hiloHawaii"]
 maui = interview_data["interviewChapters"]["mauiHawaii"]
-assert hilo["status"] == "active_selective_high_value_baseline" and maui["status"] == "queued_unreviewed"
-assert hilo["visitClaimsEstablished"] == maui["visitClaimsEstablished"] == 0
+assert hilo["status"] == "active_selective_high_value_baseline" and hilo["visitClaimsEstablished"] == 0
+assert maui["status"] == "active_rapid_fire"
 assert hilo["visitYears"] is None and maui["visitYears"] is None
 sequence = [row["area"] for row in interview_data["interviewProgress"]["nextCitySequence"]]
 assert sequence[-3:] == ["Baltimore", "Hilo, Hawaiʻi Island", "Maui, Hawaiʻi"]
@@ -182,8 +182,26 @@ for chapter in (hilo, maui):
     assert chapter["responseChoices"] == [
         "Yes, I visited", "Maybe — looks familiar", "No, haven't been", "No, but want to go"]
     assert chapter["candidateIds"]
-    assert all(next(c for c in candidates if c["id"] == cid)["visitStatus"] == "unreviewed"
-               for cid in chapter["candidateIds"])
+assert all(next(c for c in candidates if c["id"] == cid)["visitStatus"] == "unreviewed"
+           for cid in hilo["candidateIds"])
+
+maui_candidates = {c["id"]: c for c in candidates if c["id"] in maui["candidateIds"]}
+assert set(maui_candidates) == set(maui["candidateIds"])
+assert maui["visitClaimsEstablished"] == sum(c["visitStatus"] == "confirmed" for c in maui_candidates.values())
+maui_round = json.loads((ROOT / "data/interview-updates/maui-2026-11-29-round1.json").read_text(encoding="utf-8"))
+assert len(maui_round["answers"]) == 5 and sum(a["futureWishlist"] is True for a in maui_round["answers"]) == 4
+for answer in maui_round["answers"]:
+    candidate = maui_candidates[answer["candidateId"]]
+    assert candidate["visitStatus"] == answer["attendance"] == (
+        "not_visited" if answer["futureWishlist"] else "maybe")
+    assert candidate["wantsToVisit"] is answer["futureWishlist"]
+    assert candidate["siteVisited"] is candidate["visitDate"] is candidate["visitPeriod"] is None
+    wishes = [entry for entry in wishlist["entries"] if entry["candidateId"] == candidate["id"]]
+    if answer["futureWishlist"]:
+        assert len(wishes) == 1 and wishes[0]["id"] == candidate["wishlistEntryId"]
+        assert wishes[0]["recognitions"] == candidate["recognitions"] == answer["recognitionEvidence"]
+    else:
+        assert not wishes and candidate["operatingStatus"] == "closed"
 for cid in ["candidate-hilo-lehua-at-imiloa", "candidate-maui-tiffanys-wailuku",
             "candidate-maui-sale-pepe-lahaina"]:
     lead = next(c for c in candidates if c["id"] == cid)
