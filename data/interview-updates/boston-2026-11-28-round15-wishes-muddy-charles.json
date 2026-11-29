@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "classification": "research",
+  "project": "Culture Passport",
+  "roundId": "boston-jbf-2025-five-2026-11-28-15",
+  "area": "Greater Boston",
+  "recordedOn": "2026-11-28",
+  "attendanceConvention": "Wishlist = not visited, wants to go",
+  "answers": [
+    {
+      "candidateId": "candidate-boston-equal-measure",
+      "name": "Equal Measure",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonattendance_by_wishlist_convention",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "Equal Measure · Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2025,
+          "awardType": "jbf_semifinalist",
+          "category": "Best New Bar",
+          "result": "semifinalist",
+          "recipient": "Equal Measure, Boston, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
+          "relationship": "Named bar-level recognition; not proof of attendance."
+        }
+      ]
+    },
+    {
+      "candidateId": "candidate-brookline-merai",
+      "name": "Merai",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonattendance_by_wishlist_convention",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "Merai · Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2025,
+          "awardType": "jbf_finalist",
+          "category": "Best New Bar",
+          "result": "finalist",
+          "recipient": "Merai, Brookline, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/2025-james-beard-awards-restaurant-and-chef-nominees",
+          "relationship": "Named bar-level finalist; not a win or proof of attendance."
+        }
+      ]
+    },
+    {
+      "candidateId": "candidate-boston-select-oyster-bar",
+      "name": "Select Oyster Bar",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonattendance_by_wishlist_convention",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "Select Oyster Bar · Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2025,
+          "awardType": "jbf_semifinalist",
+          "category": "Best Chef: Northeast",
+          "result": "semifinalist",
+          "recipient": "Michael Serpa, Select Oyster, Boston, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
+          "relationship": "Chef-in-post recognition, not a restaurant award or evidence of a visit."
+        }
+      ]
+    },
+    {
+      "candidateId": "candidate-lynn-nightshade-noodle-bar",
+      "name": "Nightshade Noodle Bar",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonattendance_by_wishlist_convention",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "Nightshade Noodle Bar · Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2025,
+          "awardType": "jbf_semifinalist",
+          "category": "Best Chef: Northeast",
+          "result": "semifinalist",
+          "recipient": "Rachel Miller, Nightshade Noodle Bar, Lynn, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
+          "relationship": "Individual chef recognition associated with this restaurant."
+        }
+      ]
+    },
+    {
+      "candidateId": "candidate-cambridge-urban-hearth",
+      "name": "Urban Hearth",
+      "attendance": "not_visited",
+      "futureWishlist": true,
+      "certainty": "explicit_nonattendance_by_wishlist_convention",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "sourceQuote": "Urban Hearth · Wishlist",
+      "recognitionEvidence": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2025,
+          "awardType": "jbf_finalist",
+          "category": "Best Chef: Northeast",
+          "result": "finalist",
+          "recipient": "Erin Miller, Urban Hearth, Cambridge, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/2025-james-beard-awards-restaurant-and-chef-nominees",
+          "relationship": "2025 chef finalist while Urban Hearth operated at 2263 Massachusetts Avenue; current location is a 2026 relocation, not the award-era site."
+        }
+      ]
+    }
+  ],
+  "confirmedVisit": {
+    "venue": "The Muddy Charles Pub",
+    "location": "Walker Memorial, MIT, Cambridge",
+    "visitDate": null,
+    "precision": "unknown",
+    "recordId": "bar-muddy-charles-pub-mit-date-unknown",
+    "source": "Direct user confirmation November 28, 2026: reported visiting an MIT campus pub, then identified it as Muddy Charles.",
+    "venueSourceUrl": "https://muddy.mit.edu/"
+  },
+  "publicVisitorCandidateAdditions": [
+    "bar-muddy-charles-pub-mit-date-unknown"
+  ],
+  "publicationReview": "pending",
+  "nextInterviewArea": "Hilo, Hawaiʻi Island"
+}

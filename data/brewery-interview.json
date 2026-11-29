@@ -372,13 +372,7 @@
         "note": "Oak & Iron Brewing Co. Andover looks familiar; user has not confirmed an exact site visit. Keep private; no public record, date, or beverage/tasting inference."
       }
     ],
-    "nextFiveCandidates": [
-      "Equal Measure",
-      "Merai",
-      "Select Oyster Bar",
-      "Nightshade Noodle Bar",
-      "Urban Hearth"
-    ],
+    "nextFiveCandidates": [],
     "rapidFireRounds": [
       {
         "id": "boston-breweries-rapidfire-2026-11-05-1",
@@ -2415,6 +2409,127 @@
             "notes": "Individual chef/beverage professional recognition, not an award to the venue or evidence of attendance."
           }
         ]
+      },
+      {
+        "id": "boston-jbf-2025-five-2026-11-28-15",
+        "recordedOn": "2026-11-28",
+        "answers": [
+          {
+            "candidateId": "candidate-boston-equal-measure",
+            "name": "Equal Measure",
+            "attendance": "not_visited",
+            "futureWishlist": true,
+            "certainty": "explicit_nonattendance_by_wishlist_convention",
+            "siteVisited": null,
+            "visitDate": null,
+            "visitPeriod": null,
+            "sourceQuote": "Equal Measure · Wishlist",
+            "recognitionEvidence": [
+              {
+                "organization": "James Beard Foundation",
+                "year": 2025,
+                "awardType": "jbf_semifinalist",
+                "category": "Best New Bar",
+                "result": "semifinalist",
+                "recipient": "Equal Measure, Boston, MA",
+                "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
+                "relationship": "Named bar-level recognition; not proof of attendance."
+              }
+            ]
+          },
+          {
+            "candidateId": "candidate-brookline-merai",
+            "name": "Merai",
+            "attendance": "not_visited",
+            "futureWishlist": true,
+            "certainty": "explicit_nonattendance_by_wishlist_convention",
+            "siteVisited": null,
+            "visitDate": null,
+            "visitPeriod": null,
+            "sourceQuote": "Merai · Wishlist",
+            "recognitionEvidence": [
+              {
+                "organization": "James Beard Foundation",
+                "year": 2025,
+                "awardType": "jbf_finalist",
+                "category": "Best New Bar",
+                "result": "finalist",
+                "recipient": "Merai, Brookline, MA",
+                "sourceUrl": "https://www.jamesbeard.org/stories/2025-james-beard-awards-restaurant-and-chef-nominees",
+                "relationship": "Named bar-level finalist; not a win or proof of attendance."
+              }
+            ]
+          },
+          {
+            "candidateId": "candidate-boston-select-oyster-bar",
+            "name": "Select Oyster Bar",
+            "attendance": "not_visited",
+            "futureWishlist": true,
+            "certainty": "explicit_nonattendance_by_wishlist_convention",
+            "siteVisited": null,
+            "visitDate": null,
+            "visitPeriod": null,
+            "sourceQuote": "Select Oyster Bar · Wishlist",
+            "recognitionEvidence": [
+              {
+                "organization": "James Beard Foundation",
+                "year": 2025,
+                "awardType": "jbf_semifinalist",
+                "category": "Best Chef: Northeast",
+                "result": "semifinalist",
+                "recipient": "Michael Serpa, Select Oyster, Boston, MA",
+                "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
+                "relationship": "Chef-in-post recognition, not a restaurant award or evidence of a visit."
+              }
+            ]
+          },
+          {
+            "candidateId": "candidate-lynn-nightshade-noodle-bar",
+            "name": "Nightshade Noodle Bar",
+            "attendance": "not_visited",
+            "futureWishlist": true,
+            "certainty": "explicit_nonattendance_by_wishlist_convention",
+            "siteVisited": null,
+            "visitDate": null,
+            "visitPeriod": null,
+            "sourceQuote": "Nightshade Noodle Bar · Wishlist",
+            "recognitionEvidence": [
+              {
+                "organization": "James Beard Foundation",
+                "year": 2025,
+                "awardType": "jbf_semifinalist",
+                "category": "Best Chef: Northeast",
+                "result": "semifinalist",
+                "recipient": "Rachel Miller, Nightshade Noodle Bar, Lynn, MA",
+                "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
+                "relationship": "Individual chef recognition associated with this restaurant."
+              }
+            ]
+          },
+          {
+            "candidateId": "candidate-cambridge-urban-hearth",
+            "name": "Urban Hearth",
+            "attendance": "not_visited",
+            "futureWishlist": true,
+            "certainty": "explicit_nonattendance_by_wishlist_convention",
+            "siteVisited": null,
+            "visitDate": null,
+            "visitPeriod": null,
+            "sourceQuote": "Urban Hearth · Wishlist",
+            "recognitionEvidence": [
+              {
+                "organization": "James Beard Foundation",
+                "year": 2025,
+                "awardType": "jbf_finalist",
+                "category": "Best Chef: Northeast",
+                "result": "finalist",
+                "recipient": "Erin Miller, Urban Hearth, Cambridge, MA",
+                "sourceUrl": "https://www.jamesbeard.org/stories/2025-james-beard-awards-restaurant-and-chef-nominees",
+                "relationship": "2025 chef finalist while Urban Hearth operated at 2263 Massachusetts Avenue; current location is a 2026 relocation, not the award-era site."
+              }
+            ]
+          }
+        ]
       }
     ],
     "historicalInterestOnly": [
@@ -2519,141 +2634,7 @@
         "notes": "Permanently closed historic Weymouth venue, user explicitly did not attend and wishes they had. Private historical interest only; no active wishlist or public visitor record. Previous 2025 reader list is not a judged brewing award."
       }
     ],
-    "nextFiveVerifiedLeadSources": [
-      {
-        "id": "candidate-boston-equal-measure",
-        "name": "Equal Measure",
-        "category": "bar",
-        "location": {
-          "address": "775 Beacon Street",
-          "city": "Boston",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://www.equalmeasurebos.com/",
-        "feature": "Fenway craft-cocktail lounge adjacent to Eastern Standard; seasonal drinks and refined snacks.",
-        "recognitions": [
-          {
-            "organization": "James Beard Foundation",
-            "year": 2025,
-            "awardType": "jbf_semifinalist",
-            "category": "Best New Bar",
-            "result": "semifinalist",
-            "recipient": "Equal Measure, Boston, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
-            "relationship": "Named bar-level recognition; not proof of attendance."
-          }
-        ],
-        "screeningTier": "james_beard_venue_semifinalist"
-      },
-      {
-        "id": "candidate-brookline-merai",
-        "name": "Merai",
-        "category": "bar",
-        "location": {
-          "address": "14 Harvard Street",
-          "city": "Brookline",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://www.meraibar.com/",
-        "feature": "Thai-influenced cocktail bar with playful snacks and an intimate dive-bar atmosphere.",
-        "recognitions": [
-          {
-            "organization": "James Beard Foundation",
-            "year": 2025,
-            "awardType": "jbf_finalist",
-            "category": "Best New Bar",
-            "result": "finalist",
-            "recipient": "Merai, Brookline, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/2025-james-beard-awards-restaurant-and-chef-nominees",
-            "relationship": "Named bar-level finalist; not a win or proof of attendance."
-          }
-        ],
-        "screeningTier": "james_beard_venue_finalist"
-      },
-      {
-        "id": "candidate-boston-select-oyster-bar",
-        "name": "Select Oyster Bar",
-        "category": "dining",
-        "location": {
-          "address": "50 Gloucester Street",
-          "city": "Boston",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://www.selectboston.com/",
-        "feature": "Back Bay raw bar with New England oysters, crudo and Mediterranean-inspired seafood.",
-        "recognitions": [
-          {
-            "organization": "James Beard Foundation",
-            "year": 2025,
-            "awardType": "jbf_semifinalist",
-            "category": "Best Chef: Northeast",
-            "result": "semifinalist",
-            "recipient": "Michael Serpa, Select Oyster, Boston, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
-            "relationship": "Chef-in-post recognition, not a restaurant award or evidence of a visit."
-          }
-        ],
-        "screeningTier": "james_beard_chef_semifinalist"
-      },
-      {
-        "id": "candidate-lynn-nightshade-noodle-bar",
-        "name": "Nightshade Noodle Bar",
-        "category": "dining",
-        "location": {
-          "address": "73 Exchange Street",
-          "city": "Lynn",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://nightshadenoodlebar.com/",
-        "feature": "French-Vietnamese tasting menus, creative seafood and noodles, tropical interior.",
-        "recognitions": [
-          {
-            "organization": "James Beard Foundation",
-            "year": 2025,
-            "awardType": "jbf_semifinalist",
-            "category": "Best Chef: Northeast",
-            "result": "semifinalist",
-            "recipient": "Rachel Miller, Nightshade Noodle Bar, Lynn, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
-            "relationship": "Individual chef recognition associated with this restaurant."
-          }
-        ],
-        "screeningTier": "james_beard_chef_semifinalist"
-      },
-      {
-        "id": "candidate-cambridge-urban-hearth",
-        "name": "Urban Hearth",
-        "category": "dining",
-        "location": {
-          "address": "1281 Cambridge Street",
-          "city": "Cambridge",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://www.urbanhearth.net/",
-        "feature": "Seasonal New England farm-to-table restaurant, relocated to Inman Square in June 2026 from North Cambridge.",
-        "recognitions": [
-          {
-            "organization": "James Beard Foundation",
-            "year": 2025,
-            "awardType": "jbf_finalist",
-            "category": "Best Chef: Northeast",
-            "result": "finalist",
-            "recipient": "Erin Miller, Urban Hearth, Cambridge, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/2025-james-beard-awards-restaurant-and-chef-nominees",
-            "relationship": "2025 chef finalist while Urban Hearth operated at 2263 Massachusetts Avenue; current location is a 2026 relocation, not the award-era site."
-          }
-        ],
-        "screeningTier": "james_beard_chef_finalist",
-        "venueScope": "metro_brand",
-        "formerAddress": "2263 Massachusetts Avenue, Cambridge, MA",
-        "relocationSource": "https://www.urbanhearth.net/about/"
-      }
-    ]
+    "nextFiveVerifiedLeadSources": []
   },
   "nextRegions": [
     "Colorado Front Range brewery visits — location and memory follow-up",
@@ -2661,7 +2642,7 @@
     "Greater Boston brewery retrospective",
     "Other named cities and historical craft brewery venues"
   ],
-  "lastUserStatement": "Round 14 five wishlist responses; no confirmed visits. Round 15 five independently verified 2025 James Beard candidates; closed Chickadee deferred from active-venue batch; Urban Hearth's award-era and current locations distinguished.",
+  "lastUserStatement": "Round 15: five wishlist responses. The Boston curated batch is complete and Hilo is next.",
   "confirmedSiteVisits": [
     {
       "id": "brewery-site-harpoon-seaport",
@@ -2831,142 +2812,8 @@
         "previousAnswersUnchanged": true
       }
     ],
-    "nextCuratedBatchId": "boston-jbf-2025-five-2026-11-28-15",
-    "nextCuratedBatch": [
-      {
-        "id": "candidate-boston-equal-measure",
-        "name": "Equal Measure",
-        "category": "bar",
-        "location": {
-          "address": "775 Beacon Street",
-          "city": "Boston",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://www.equalmeasurebos.com/",
-        "feature": "Fenway craft-cocktail lounge adjacent to Eastern Standard; seasonal drinks and refined snacks.",
-        "recognitions": [
-          {
-            "organization": "James Beard Foundation",
-            "year": 2025,
-            "awardType": "jbf_semifinalist",
-            "category": "Best New Bar",
-            "result": "semifinalist",
-            "recipient": "Equal Measure, Boston, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
-            "relationship": "Named bar-level recognition; not proof of attendance."
-          }
-        ],
-        "screeningTier": "james_beard_venue_semifinalist"
-      },
-      {
-        "id": "candidate-brookline-merai",
-        "name": "Merai",
-        "category": "bar",
-        "location": {
-          "address": "14 Harvard Street",
-          "city": "Brookline",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://www.meraibar.com/",
-        "feature": "Thai-influenced cocktail bar with playful snacks and an intimate dive-bar atmosphere.",
-        "recognitions": [
-          {
-            "organization": "James Beard Foundation",
-            "year": 2025,
-            "awardType": "jbf_finalist",
-            "category": "Best New Bar",
-            "result": "finalist",
-            "recipient": "Merai, Brookline, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/2025-james-beard-awards-restaurant-and-chef-nominees",
-            "relationship": "Named bar-level finalist; not a win or proof of attendance."
-          }
-        ],
-        "screeningTier": "james_beard_venue_finalist"
-      },
-      {
-        "id": "candidate-boston-select-oyster-bar",
-        "name": "Select Oyster Bar",
-        "category": "dining",
-        "location": {
-          "address": "50 Gloucester Street",
-          "city": "Boston",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://www.selectboston.com/",
-        "feature": "Back Bay raw bar with New England oysters, crudo and Mediterranean-inspired seafood.",
-        "recognitions": [
-          {
-            "organization": "James Beard Foundation",
-            "year": 2025,
-            "awardType": "jbf_semifinalist",
-            "category": "Best Chef: Northeast",
-            "result": "semifinalist",
-            "recipient": "Michael Serpa, Select Oyster, Boston, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
-            "relationship": "Chef-in-post recognition, not a restaurant award or evidence of a visit."
-          }
-        ],
-        "screeningTier": "james_beard_chef_semifinalist"
-      },
-      {
-        "id": "candidate-lynn-nightshade-noodle-bar",
-        "name": "Nightshade Noodle Bar",
-        "category": "dining",
-        "location": {
-          "address": "73 Exchange Street",
-          "city": "Lynn",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://nightshadenoodlebar.com/",
-        "feature": "French-Vietnamese tasting menus, creative seafood and noodles, tropical interior.",
-        "recognitions": [
-          {
-            "organization": "James Beard Foundation",
-            "year": 2025,
-            "awardType": "jbf_semifinalist",
-            "category": "Best Chef: Northeast",
-            "result": "semifinalist",
-            "recipient": "Rachel Miller, Nightshade Noodle Bar, Lynn, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
-            "relationship": "Individual chef recognition associated with this restaurant."
-          }
-        ],
-        "screeningTier": "james_beard_chef_semifinalist"
-      },
-      {
-        "id": "candidate-cambridge-urban-hearth",
-        "name": "Urban Hearth",
-        "category": "dining",
-        "location": {
-          "address": "1281 Cambridge Street",
-          "city": "Cambridge",
-          "region": "Massachusetts",
-          "country": "USA"
-        },
-        "website": "https://www.urbanhearth.net/",
-        "feature": "Seasonal New England farm-to-table restaurant, relocated to Inman Square in June 2026 from North Cambridge.",
-        "recognitions": [
-          {
-            "organization": "James Beard Foundation",
-            "year": 2025,
-            "awardType": "jbf_finalist",
-            "category": "Best Chef: Northeast",
-            "result": "finalist",
-            "recipient": "Erin Miller, Urban Hearth, Cambridge, MA",
-            "sourceUrl": "https://www.jamesbeard.org/stories/2025-james-beard-awards-restaurant-and-chef-nominees",
-            "relationship": "2025 chef finalist while Urban Hearth operated at 2263 Massachusetts Avenue; current location is a 2026 relocation, not the award-era site."
-          }
-        ],
-        "screeningTier": "james_beard_chef_finalist",
-        "venueScope": "metro_brand",
-        "formerAddress": "2263 Massachusetts Avenue, Cambridge, MA",
-        "relocationSource": "https://www.urbanhearth.net/about/"
-      }
-    ],
+    "nextCuratedBatchId": null,
+    "nextCuratedBatch": [],
     "lastCompletedBatchId": "boston-jbf-2026-five-2026-11-28-14"
   }
 }

@@ -1608,6 +1608,21 @@
       "sourceId": "candidate-cape-cod-fishermens-view-sandwich",
       "venueScope": "Restaurant in Sandwich, not merely the adjacent seafood market.",
       "locationAttribution": "Official restaurant address and user-confirmed restaurant identity; exact date unknown."
+    },
+    {
+      "id": "venue-muddy-charles-pub-mit-walker-memorial",
+      "name": "The Muddy Charles Pub",
+      "city": "Cambridge",
+      "region": "Massachusetts",
+      "country": "USA",
+      "neighborhood": "MIT campus / Walker Memorial",
+      "address": "142 Memorial Drive",
+      "location": {
+        "lat": 42.3751,
+        "lng": -71.10561,
+        "precision": "city-centroid",
+        "sourceUrl": "https://www.geonames.org/4931972/cambridge.html"
+      }
     }
   ],
   "records": [
@@ -9699,6 +9714,55 @@
         ],
         "reviewedOn": "2026-11-28",
         "verifiedForPublication": true
+      }
+    },
+    {
+      "id": "bar-muddy-charles-pub-mit-date-unknown",
+      "type": "bar",
+      "title": "The Muddy Charles Pub",
+      "venueId": "venue-muddy-charles-pub-mit-walker-memorial",
+      "status": "confirmed",
+      "favorite": false,
+      "visit": {
+        "date": null,
+        "year": null,
+        "possibleYears": [],
+        "label": "Confirmed MIT campus pub visit · date unknown",
+        "precision": "unknown",
+        "source": "Direct user confirmation November 28, 2026: reported visiting an MIT campus pub, then identified it as Muddy Charles.",
+        "evidenceType": "direct_user_confirmation",
+        "attendanceCertainty": "confirmed_exact_venue_date_unknown"
+      },
+      "summary": "I visited the Muddy Charles Pub in MIT’s Walker Memorial in Cambridge.",
+      "memory": {
+        "headline": "A pub inside MIT’s Walker Memorial",
+        "teaser": "I visited the Muddy Charles Pub on MIT’s campus.",
+        "story": "I visited the Muddy Charles Pub in Walker Memorial, on MIT’s campus in Cambridge.",
+        "period": "Date unknown",
+        "source": "Direct user confirmation November 28, 2026: reported visiting an MIT campus pub, then identified it as Muddy Charles."
+      },
+      "recognitions": [],
+      "guide": {
+        "distinction": "not_verified",
+        "stars": 0,
+        "sourceUrl": null
+      },
+      "sourceUrl": "https://muddy.mit.edu/",
+      "editorial": {
+        "awardQualified": false,
+        "officialFeature": false,
+        "featuredException": false,
+        "publicInclusionRequested": true,
+        "collection": "confirmed_bar_visitor_candidate",
+        "basis": "direct_user_confirmation"
+      },
+      "curation": {
+        "status": "confirmed_visitor_candidate_pending_story_review",
+        "basis": "direct_user_attendance_regardless_of_award",
+        "evidenceUrls": [
+          "https://muddy.mit.edu/"
+        ],
+        "verifiedForPublication": false
       }
     }
   ],

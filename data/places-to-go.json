@@ -4776,6 +4776,218 @@
         }
       ],
       "notes": "Future intent only; preserve each individual chef or beverage professional award scope. Exclude from confirmed visitor collection."
+    },
+    {
+      "id": "want-to-visit-boston-equal-measure",
+      "candidateId": "candidate-boston-equal-measure",
+      "name": "Equal Measure",
+      "category": "bar",
+      "venueType": "bar",
+      "status": "want_to_visit",
+      "visitStatus": "not_visited",
+      "addedOn": "2026-11-28",
+      "metroArea": "Greater Boston",
+      "venueScope": "exact_site",
+      "location": {
+        "address": "775 Beacon Street",
+        "city": "Boston",
+        "region": "Massachusetts",
+        "country": "USA"
+      },
+      "website": "https://www.equalmeasurebos.com/",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "source": {
+        "type": "direct_user_response",
+        "date": "2026-11-28",
+        "quote": "Equal Measure · Wishlist",
+        "context": "Culture Passport Boston Round 15"
+      },
+      "userNote": "I have not visited, but want to go.",
+      "desiredVisitDate": null,
+      "recognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2025,
+          "awardType": "jbf_semifinalist",
+          "category": "Best New Bar",
+          "result": "semifinalist",
+          "recipient": "Equal Measure, Boston, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
+          "relationship": "Named bar-level recognition; not proof of attendance."
+        }
+      ]
+    },
+    {
+      "id": "want-to-visit-brookline-merai",
+      "candidateId": "candidate-brookline-merai",
+      "name": "Merai",
+      "category": "bar",
+      "venueType": "bar",
+      "status": "want_to_visit",
+      "visitStatus": "not_visited",
+      "addedOn": "2026-11-28",
+      "metroArea": "Greater Boston",
+      "venueScope": "exact_site",
+      "location": {
+        "address": "14 Harvard Street",
+        "city": "Brookline",
+        "region": "Massachusetts",
+        "country": "USA"
+      },
+      "website": "https://www.meraibar.com/",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "source": {
+        "type": "direct_user_response",
+        "date": "2026-11-28",
+        "quote": "Merai · Wishlist",
+        "context": "Culture Passport Boston Round 15"
+      },
+      "userNote": "I have not visited, but want to go.",
+      "desiredVisitDate": null,
+      "recognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2025,
+          "awardType": "jbf_finalist",
+          "category": "Best New Bar",
+          "result": "finalist",
+          "recipient": "Merai, Brookline, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/2025-james-beard-awards-restaurant-and-chef-nominees",
+          "relationship": "Named bar-level finalist; not a win or proof of attendance."
+        }
+      ]
+    },
+    {
+      "id": "want-to-visit-boston-select-oyster-bar",
+      "candidateId": "candidate-boston-select-oyster-bar",
+      "name": "Select Oyster Bar",
+      "category": "dining",
+      "venueType": "restaurant",
+      "status": "want_to_visit",
+      "visitStatus": "not_visited",
+      "addedOn": "2026-11-28",
+      "metroArea": "Greater Boston",
+      "venueScope": "exact_site",
+      "location": {
+        "address": "50 Gloucester Street",
+        "city": "Boston",
+        "region": "Massachusetts",
+        "country": "USA"
+      },
+      "website": "https://www.selectboston.com/",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "source": {
+        "type": "direct_user_response",
+        "date": "2026-11-28",
+        "quote": "Select Oyster Bar · Wishlist",
+        "context": "Culture Passport Boston Round 15"
+      },
+      "userNote": "I have not visited, but want to go.",
+      "desiredVisitDate": null,
+      "recognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2025,
+          "awardType": "jbf_semifinalist",
+          "category": "Best Chef: Northeast",
+          "result": "semifinalist",
+          "recipient": "Michael Serpa, Select Oyster, Boston, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
+          "relationship": "Chef-in-post recognition, not a restaurant award or evidence of a visit."
+        }
+      ]
+    },
+    {
+      "id": "want-to-visit-lynn-nightshade-noodle-bar",
+      "candidateId": "candidate-lynn-nightshade-noodle-bar",
+      "name": "Nightshade Noodle Bar",
+      "category": "dining",
+      "venueType": "restaurant",
+      "status": "want_to_visit",
+      "visitStatus": "not_visited",
+      "addedOn": "2026-11-28",
+      "metroArea": "Greater Boston",
+      "venueScope": "exact_site",
+      "location": {
+        "address": "73 Exchange Street",
+        "city": "Lynn",
+        "region": "Massachusetts",
+        "country": "USA"
+      },
+      "website": "https://nightshadenoodlebar.com/",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "source": {
+        "type": "direct_user_response",
+        "date": "2026-11-28",
+        "quote": "Nightshade Noodle Bar · Wishlist",
+        "context": "Culture Passport Boston Round 15"
+      },
+      "userNote": "I have not visited, but want to go.",
+      "desiredVisitDate": null,
+      "recognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2025,
+          "awardType": "jbf_semifinalist",
+          "category": "Best Chef: Northeast",
+          "result": "semifinalist",
+          "recipient": "Rachel Miller, Nightshade Noodle Bar, Lynn, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/the-2025-james-beard-award-semifinalists",
+          "relationship": "Individual chef recognition associated with this restaurant."
+        }
+      ]
+    },
+    {
+      "id": "want-to-visit-cambridge-urban-hearth",
+      "candidateId": "candidate-cambridge-urban-hearth",
+      "name": "Urban Hearth",
+      "category": "dining",
+      "venueType": "restaurant",
+      "status": "want_to_visit",
+      "visitStatus": "not_visited",
+      "addedOn": "2026-11-28",
+      "metroArea": "Greater Boston",
+      "venueScope": "metro_brand",
+      "location": {
+        "address": "1281 Cambridge Street",
+        "city": "Cambridge",
+        "region": "Massachusetts",
+        "country": "USA"
+      },
+      "website": "https://www.urbanhearth.net/",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "source": {
+        "type": "direct_user_response",
+        "date": "2026-11-28",
+        "quote": "Urban Hearth · Wishlist",
+        "context": "Culture Passport Boston Round 15"
+      },
+      "userNote": "I have not visited, but want to go.",
+      "desiredVisitDate": null,
+      "recognitions": [
+        {
+          "organization": "James Beard Foundation",
+          "year": 2025,
+          "awardType": "jbf_finalist",
+          "category": "Best Chef: Northeast",
+          "result": "finalist",
+          "recipient": "Erin Miller, Urban Hearth, Cambridge, MA",
+          "sourceUrl": "https://www.jamesbeard.org/stories/2025-james-beard-awards-restaurant-and-chef-nominees",
+          "relationship": "2025 chef finalist while Urban Hearth operated at 2263 Massachusetts Avenue; current location is a 2026 relocation, not the award-era site."
+        }
+      ],
+      "formerAddress": "2263 Massachusetts Avenue, Cambridge, MA",
+      "relocationSource": "https://www.urbanhearth.net/about/"
     }
   ],
   "interviewConvention": {
