@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-11-29",
+  "updated": "2026-12-08",
   "purpose": "Interview leads only, not evidence of actual visit",
   "periods": {
     "Baltimore": "2018–2021",
@@ -11260,6 +11260,70 @@
       "siteVisited": null,
       "visitDate": null,
       "visitPeriod": null
+    },
+    {
+      "id": "candidate-denver-el-jefe-sunnyside",
+      "area": "Denver Metro",
+      "name": "El Jefe",
+      "venueType": "restaurant",
+      "addressHint": "2450 W 44th Avenue, Denver, CO 80211",
+      "recognition": "Eater Denver curated whole-fish dining guide (2017); 5280 Dining Guide listing. Independent editorial recognition only; no Michelin or James Beard distinction verified.",
+      "recognitionYear": 2017,
+      "awardFamily": "independent_editorial",
+      "visitStatus": "unreviewed",
+      "wantsToVisit": true,
+      "priority": "answered",
+      "researchStatus": "venue_editorial_evidence_screened",
+      "addedOn": "2026-12-08",
+      "sourceUrl": "https://denver.eater.com/maps/best-whole-fish-dishes-denver",
+      "sourceUrls": [
+        "https://www.eljefedenver.com/",
+        "https://denver.eater.com/maps/best-whole-fish-dishes-denver",
+        "https://5280.com/restaurant/el-jefe/"
+      ],
+      "interviewCue": "Farm-to-table regional Mexican restaurant in Sunnyside.",
+      "screening": {
+        "status": "eligible_editorial_candidate_if_attended",
+        "basis": "independent_editorial",
+        "sourceTier": "primary_publisher",
+        "verifiedAt": "2026-12-08",
+        "evidenceUrl": "https://denver.eater.com/maps/best-whole-fish-dishes-denver",
+        "note": "Named venue is included in a curated Eater dining guide and 5280 Dining Guide. Not a formal award."
+      },
+      "eligibility": {
+        "status": "eligible_private_future_wishlist_not_a_visit",
+        "basis": "independent_editorial",
+        "reason": "Direct venue-specific editorial selections under expanded November 2026 eligibility rules.",
+        "screenedOn": "2026-12-08",
+        "verifiedForPublication": false
+      },
+      "recognitions": [
+        {
+          "organization": "Eater Denver",
+          "year": 2017,
+          "category": "Where to Catch Whole Fish in Denver",
+          "result": "editorial selection",
+          "recipient": "El Jefe, Sunnyside",
+          "sourceUrl": "https://denver.eater.com/maps/best-whole-fish-dishes-denver",
+          "relationship": "Venue-specific curated dining recommendation, not a culinary award."
+        },
+        {
+          "organization": "5280",
+          "year": null,
+          "category": "5280 Dining Guide",
+          "result": "editorial listing",
+          "recipient": "El Jefe, Sunnyside",
+          "sourceUrl": "https://5280.com/restaurant/el-jefe/",
+          "relationship": "Venue-specific dining guide; publication year not established; not a culinary award."
+        }
+      ],
+      "wishlistEntryId": "want-to-visit-denver-el-jefe-sunnyside",
+      "answerDate": "2026-12-08",
+      "userAnswer": "El jefe it is",
+      "attendanceEvidence": "Future intent only; no confirmed past attendance.",
+      "confirmedVisitId": null,
+      "visitDate": null,
+      "siteVisited": null
     }
   ],
   "source": {
@@ -11916,12 +11980,12 @@
     },
     "denverMetro": {
       "state": "initial_candidate_screening_complete",
-      "updatedOn": "2026-10-26",
-      "scope": "37 existing Denver Metro restaurant and cocktail bar candidates",
+      "updatedOn": "2026-12-08",
+      "scope": "38 Denver Metro restaurant and cocktail bar candidates",
       "confirmedVisits": 14,
       "notVisited": 19,
       "maybeVisited": 4,
-      "unreviewed": 0,
+      "unreviewed": 1,
       "uncertainLeadsPreserved": [
         "Lucina Eatery & Bar",
         "Marco's Coal-Fired",
