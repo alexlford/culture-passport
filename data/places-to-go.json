@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "classification": "private_research",
   "title": "Places I'd like to go",
-  "updated": "2026-11-29",
+  "updated": "2026-12-08",
   "purpose": "Places Alex explicitly wants to visit, with future intent recorded separately from experience and award-watchlist ledgers.",
   "entries": [
     {
@@ -5346,6 +5346,56 @@
           "relationship": "Named restaurant or exact branch."
         }
       ]
+    },
+    {
+      "id": "want-to-visit-denver-el-jefe-sunnyside",
+      "candidateId": "candidate-denver-el-jefe-sunnyside",
+      "name": "El Jefe",
+      "category": "dining",
+      "venueType": "restaurant",
+      "status": "want_to_visit",
+      "visitStatus": "unreviewed",
+      "addedOn": "2026-12-08",
+      "area": "Denver Metro",
+      "venueScope": "specific_venue",
+      "location": {
+        "address": "2450 W 44th Avenue",
+        "city": "Denver",
+        "region": "Colorado",
+        "country": "USA"
+      },
+      "website": "https://www.eljefedenver.com/",
+      "siteVisited": null,
+      "visitDate": null,
+      "visitPeriod": null,
+      "desiredVisitDate": null,
+      "source": {
+        "type": "direct_user_request",
+        "date": "2026-12-08",
+        "quote": "El jefe it is"
+      },
+      "userNote": "Selected for a future meal; attendance not yet confirmed.",
+      "recognitions": [
+        {
+          "organization": "Eater Denver",
+          "year": 2017,
+          "category": "Where to Catch Whole Fish in Denver",
+          "result": "editorial selection",
+          "recipient": "El Jefe, Sunnyside",
+          "sourceUrl": "https://denver.eater.com/maps/best-whole-fish-dishes-denver",
+          "relationship": "Venue-specific curated dining recommendation, not a culinary award."
+        },
+        {
+          "organization": "5280",
+          "year": null,
+          "category": "5280 Dining Guide",
+          "result": "editorial listing",
+          "recipient": "El Jefe, Sunnyside",
+          "sourceUrl": "https://5280.com/restaurant/el-jefe/",
+          "relationship": "Venue-specific dining guide; publication year not established; not a culinary award."
+        }
+      ],
+      "notes": "Editorially eligible under expanded November 2026 standard. No Michelin or James Beard award verified. Exclude from visitor export and confirmed totals until attendance is confirmed and publication reviewed."
     }
   ],
   "interviewConvention": {
