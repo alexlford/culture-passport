@@ -3,6 +3,7 @@
 // No public deployment, uploads outside private Actions, or background tasks.
 import {chromium} from "playwright";
 import {readFileSync, mkdirSync} from "node:fs";
+import {createHash} from "node:crypto";
 import {spawn} from "node:child_process";
 import path from "node:path";
 
@@ -26,6 +27,12 @@ async function waitForSite(page){
 }
 async function configure(context){
   const leafletDir=path.join(root,"node_modules","leaflet","dist");
+  // A wrong integrity hash makes browsers silently discard the file, which breaks the live map.
+  const mapHtml=readFileSync(path.join(root,"map.html"),"utf8");
+  for(const file of ["leaflet.css","leaflet.js"]){
+    const hash=createHash("sha256").update(readFileSync(path.join(leafletDir,file))).digest("base64");
+    assert(mapHtml.includes(file+'" integrity="sha256-'+hash+'"'),"map.html: wrong integrity hash for "+file+"; expected sha256-"+hash);
+  }
   await context.route(/^https:\/\/unpkg\.com\/leaflet@1\.9\.4\/dist\/leaflet\.(js|css)$/,async route=>{
     const js=route.request().url().endsWith(".js");
     await route.fulfill({status:200,body:readFileSync(path.join(leafletDir,"leaflet."+(js?"js":"css"))),
