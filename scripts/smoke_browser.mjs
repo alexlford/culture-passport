@@ -38,7 +38,7 @@ async function configure(context){
     await route.fulfill({status:200,body:readFileSync(path.join(leafletDir,"leaflet."+(js?"js":"css"))),
       contentType:js?"application/javascript":"text/css"});
   });
-  await context.route(/https:\/\/[^/]*basemaps\.cartocdn\.com\//,route=>route.abort());
+  await context.route(/https:\/\/tile\.openstreetmap\.org\//,route=>route.abort());
   await context.route(/https:\/\/fonts\.(googleapis|gstatic)\.com\//,route=>route.abort());
 }
 async function pageCheck(page,url,ready,viewportName){
@@ -228,7 +228,7 @@ try{
     assert((await page.locator("#record-detail").innerText()).includes("Nov 3, 2023")||(await page.locator("#record-detail").innerText()).includes("November 3, 2023"),"Film festival date was not rendered");
     await page.goto(BASE+"map.html",{waitUntil:"domcontentloaded"});
     await page.locator("#city-list details.city-section").first().waitFor();
-    // Carto tiles are intentionally blocked by the QA harness. The fallback
+    // Basemap tiles are intentionally blocked by the QA harness. The fallback
     // must be visible without obscuring the usable city directory.
     await page.locator(".map-tile-fallback:visible").waitFor({timeout:12000});
     assert(await page.locator(".map-tile-fallback a[href='#city-list']").isVisible(),

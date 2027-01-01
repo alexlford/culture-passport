@@ -460,8 +460,8 @@
         el("p","","The city directory still works. Select a city below to explore your experiences."),
         link("Browse cities ↓","#city-list"));
       let successfulTiles=0,failedTiles=0;
-      const layer=L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
-        {attribution:"&copy; OpenStreetMap contributors &copy; CARTO",maxZoom:18});
+      const layer=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+        {attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',maxZoom:18});
       layer.on("tileload",()=>{successfulTiles+=1;tileFallback.hidden=true;});
       layer.on("tileerror",()=>{
         failedTiles+=1;
