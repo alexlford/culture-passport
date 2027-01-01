@@ -71,7 +71,7 @@ async function pageCheck(page,url,ready,viewportName){
   assert(passportItems.length===5,viewportName+" "+url+": expected five Passport destinations");
   assert(passportItems.filter(item=>item.current==="true").map(item=>item.id).join() === "culture","Wrong current Passport");
   const work=passportItems.find(item=>item.id==="work");
-  assert(work.href===null&&work.text.includes("In development"),"Unpublished Work destination became a link");
+  assert(work.href==="https://work.alexlford.com","Work Passport link is missing");
   assert(passportItems.every(item=>item.height>=44),"Passport touch targets must be at least 44px high");
   const safe=url.split("?")[0].replace(".html","");
   await page.screenshot({path:path.join(screenshots,viewportName+"-"+safe+".png"),fullPage:true,animations:"disabled"});

@@ -3,6 +3,6 @@
   "target": "culture.alexlford.com",
   "approval": "explicit-user-request",
   "publish": "approved-visitor-export-only",
-  "reason": "Publish the explicitly approved Paʻia Fish Market story and the repaired map. The visitor export excludes booking evidence and interview records.",
-  "release_id": "2027-01-01-paia-fish-market-and-map-fix"
+  "reason": "Publish links between all four Passports, as the owner requested. No story content changes.",
+  "release_id": "2027-01-01-link-all-passports"
 }
