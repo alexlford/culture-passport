@@ -1110,9 +1110,9 @@
       "id": "dining-paia-fish-market-front-street-lahaina-date-unknown",
       "title": "Paʻia Fish Market (Front Street)",
       "category": "dining",
-      "status": "pending",
-      "approvedDigest": null,
-      "reviewedOn": null
+      "status": "approved",
+      "approvedDigest": "728bde94d79c6ee0d13fb0685543e950636bb7a0c9fd4bf98232b1c323beabe3",
+      "reviewedOn": "2027-01-01"
     }
   ]
 }
